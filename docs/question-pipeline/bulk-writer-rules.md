@@ -78,4 +78,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Science | 181 written, 161 kept (64/64/33) | 537 |
 | 2026-11-28 | #38 | Geography | 211 written, 205 kept (65/92/48) | 584 |
 | 2026-11-28 | #38 | Music | 200 written, 193 kept (78/89/26) | 665 |
-| 2026-11-28 | #38 | History | 197 (60/78/59), unreviewed | 677 |
+| 2026-11-28 | #38 | History | 197 written, 187 kept (50/92/45) | 667 |
