@@ -24,7 +24,7 @@ STOP = set("the a an of in on to is was which what who whose whom where when how
            "for by with from and or as at this that these those its it be are were has have had his her "
            "their called known name named famous most first one".split())
 
-GENERIC = set("word words language languages english spanish french german latin greek means meaning called which planet country first person world famous where there about".split())
+GENERIC = set("holiday holidays festival month celebrates celebrated state season country city word words language languages english spanish french german latin greek means meaning called which planet country first person world famous where there about".split())
 
 def bulk_path(cat): return RES / f"bulk-{cat.lower().replace(' ', '-')}.json"
 
