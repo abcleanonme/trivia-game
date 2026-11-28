@@ -116,10 +116,17 @@ final class GameCenter: NSObject {
         didSet { defaults.setEncoded(nextSetup, forKey: Self.setupKey) }
     }
 
+    /// Friends removed from Quizio's lists and archived challenges.
+    var tidy: LobbyTidy {
+        didSet { defaults.setEncoded(tidy, forKey: Self.tidyKey) }
+    }
+
     // Friends hub (see GameCenter+Friends.swift).
     var friends: [Friend] = []
     var friendsAccess: FriendsAccess = .unknown
     var boards: [FriendBoard: BoardState] = [:]
+    /// Yesterday's Daily and last week's event (recurring boards only).
+    var previousBoards: [FriendBoard: BoardState] = [:]
     private(set) var isLoading = false
     /// Drives the full-screen challenge cover.
     var activeRound: ChallengeRound?
@@ -150,6 +157,7 @@ final class GameCenter: NSObject {
     private var demoRivals: RivalryBook?
     private static let historyKey = "challenge.history.v1"
     private static let setupKey = "challenge.setup.v1"
+    private static let tidyKey = "lobby.tidy.v1"
     /// Older builds kept a second copy of head-to-head records here. Read
     /// once at launch for its list of counted matches, then removed.
     private static let legacyRivalriesKey = "rivalries.v1"
@@ -165,6 +173,7 @@ final class GameCenter: NSObject {
         history = defaults.decoded(ChallengeHistory.self, forKey: Self.historyKey) ?? ChallengeHistory()
         archive = MatchArchiveFile.load()
         nextSetup = defaults.decoded(ChallengeSetup.self, forKey: Self.setupKey)?.sanitized() ?? .standard
+        tidy = defaults.decoded(LobbyTidy.self, forKey: Self.tidyKey) ?? LobbyTidy()
         pending = defaults.decoded([String: ChallengeTurn].self, forKey: Self.pendingKey, using: .challenge) ?? [:]
         if let legacy = defaults.decoded(LegacyRivalries.self, forKey: Self.legacyRivalriesKey) {
             store.markMatchesCounted(legacy.countedMatchIDs)
@@ -296,7 +305,7 @@ final class GameCenter: NSObject {
         let updated = match.participants.compactMap(\.lastTurnDate).max() ?? match.creationDate
         var item = ChallengeItem(id: match.matchID, opponentID: opponent?.player?.gamePlayerID,
                                  opponentName: name, status: .theirTurn,
-                                 myPoints: data?.turn(for: me)?.points,
+                                 myPoints: data?.turn(for: me)?.points ?? pending[match.matchID]?.points,
                                  theirPoints: others.compactMap(\.points).max(),
                                  updated: updated, setup: data?.setup, seats: seats)
         if let data, !data.isSupported {
@@ -323,6 +332,9 @@ final class GameCenter: NSObject {
                                            opponentID: opponentID, opponentName: name,
                                            outcome: outcome, playedAt: updated))
             }
+        case _ where !myTurn && pending[match.matchID] != nil:
+            // Played already; the score is waiting on this phone for our turn.
+            item.status = .theirTurn
         case _ where mine?.status == .invited && data?.hasPlayed(me) == true:
             // Our score carried over from the head-to-head this group grew
             // out of: nothing to play, just waiting on the others.
@@ -455,8 +467,21 @@ final class GameCenter: NSObject {
             return data
         }
         guard stillOurs else {
-            setPending(nil, for: matchID)
-            throw ChallengeError.notYourTurn
+            let mine = match.participants.first { $0.player?.gamePlayerID == me }
+            let stillIn = match.status != .ended && mine.map {
+                $0.matchOutcome == .none && $0.status != .declined && $0.status != .done
+            } ?? false
+            guard stillIn else {
+                setPending(nil, for: matchID)
+                throw ChallengeError.notYourTurn
+            }
+            // Group match where someone else holds the turn (everyone gets
+            // the invite at once, but Game Center only takes a score from
+            // whoever's turn it is). Keep the score on this phone; it sends
+            // by itself once the turn reaches us.
+            data.record(turn)
+            data.setPlayer(localPlayerInfo, for: me)
+            return data
         }
         data.record(turn)
         data.setPlayer(localPlayerInfo, for: me)
@@ -608,6 +633,40 @@ final class GameCenter: NSObject {
         // Our lobby lists matches; the picker only starts new ones.
         picker.showExistingMatches = false
         present(picker)
+    }
+
+    /// Shows Game Center's own "Add Friends" sheet (send a request by
+    /// name, phone number, email or link). New friends show up in the list
+    /// once they accept.
+    func addFriend() {
+        if isDemo { return }
+        guard auth == .signedIn, let top = topViewController else {
+            errorMessage = "Sign in to Game Center to add friends."
+            return
+        }
+        do {
+            try GKLocalPlayer.local.presentFriendRequestCreator(from: top)
+        } catch {
+            errorMessage = Self.friendly(error, doing: "open Add Friends")
+        }
+    }
+
+    /// Removes finished challenges for good: from Game Center and from the
+    /// lobby. Head-to-head records and history stay.
+    func clear(_ items: [ChallengeItem]) async {
+        let ids = items.filter { $0.isFinished || $0.status == .declined }.map(\.id)
+        guard !ids.isEmpty else { return }
+        if !isDemo {
+            for id in ids {
+                // Already gone on Game Center's side is fine.
+                if let match = try? await GKTurnBasedMatch.load(withID: id) { try? await match.remove() }
+                cache[id] = nil
+            }
+        }
+        let gone = Set(ids)
+        challenges.removeAll { gone.contains($0.id) }
+        tidy.forget(ids)
+        if !isDemo { await refresh() }
     }
 
     // MARK: Helpers
@@ -1023,7 +1082,7 @@ private extension GameCenter {
             ("maya", "Maya", .won, 1_360, 1_020, .standard),
             ("maya", "Maya", .won, 1_180, 1_150, ChallengeSetup(difficulty: .hard)),
             ("maya", "Maya", .lost, 940, 1_210, ChallengeSetup(mode: .speed)),
-            ("sam", "Sam", .lost, 870, 1_190, ChallengeSetup(category: "Science", length: 15)),
+            ("sam", "Sam", .lost, 870, 1_190, ChallengeSetup(categories: ["Science"], length: 15)),
             ("jordan", "Jordan", .tied, 1_000, 1_000, ChallengeSetup(isTimed: false)),
         ]
         for (i, g) in demoGames.enumerated() {

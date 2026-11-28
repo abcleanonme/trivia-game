@@ -169,7 +169,8 @@ private func finishedRound(correct: Int, of total: Int = 10, category: String = 
 @Suite struct EventTests {
     @Test func everyWeekHasAnEventAndHalloweenIsSpooky() {
         #expect(WeeklyEvent.event(on: Day(year: 2026, month: 10, day: 29)).id == "spooky")
-        let ids = Set((0..<10).map { WeeklyEvent.event(on: Day(year: 2027, month: 1, day: 4) + 7 * $0).id })
+        // Weeks before the holiday calendar keep the original rotation.
+        let ids = Set((1...10).map { WeeklyEvent.rotationEvent(week: WeeklyEvent.rotationAnchorWeek - $0).id })
         #expect(ids.count == WeeklyEvent.rotation.count)
     }
 
@@ -249,6 +250,73 @@ private func finishedRound(correct: Int, of total: Int = 10, category: String = 
         #expect(s.results.count == 2)
     }
 
+    @Test func speedMissCostsTimeAndLocksAnswers() {
+        var s = GameSession(questions: (0..<50).map { question($0) }, mode: .speed)
+        s.answer(1) // wrong
+        #expect(s.roundTimeRemaining == GameMode.speedRoundSeconds - GameMode.speedMissPenaltySeconds)
+        #expect(s.isLockedOut)
+        #expect(s.lockedMiss?.choice == 1)
+        #expect(s.index == 0) // the miss stays up during the lockout
+        // Spamming during the lockout does nothing.
+        s.answer(0)
+        s.answer(2)
+        #expect(s.results.count == 1)
+        #expect(!s.canUse(.skip))
+        s.tick(by: 1)
+        #expect(s.isLockedOut)
+        s.tick(by: 0.5)
+        #expect(!s.isLockedOut)
+        #expect(s.lockedMiss == nil)
+        #expect(s.index == 1)
+        #expect(s.phase == .asking)
+        // The round clock kept running through the lockout.
+        #expect(s.roundTimeRemaining == GameMode.speedRoundSeconds - GameMode.speedMissPenaltySeconds - 1.5)
+        s.answer(0)
+        #expect(s.correctCount == 1)
+        #expect(s.index == 2)
+    }
+
+    @Test func speedRoundEndsOnThirdMiss() {
+        var s = GameSession(questions: (0..<50).map { question($0) }, mode: .speed)
+        for _ in 0..<2 {
+            s.answer(1)
+            s.tick(by: GameMode.speedMissLockoutSeconds)
+        }
+        #expect(s.strikesLeft == 1)
+        #expect(s.phase == .asking)
+        s.answer(1)
+        #expect(s.phase == .finished)
+        #expect(s.results.count == 3)
+    }
+
+    @Test func speedMissPenaltyCanEndTheRound() {
+        var s = GameSession(questions: (0..<50).map { question($0) }, mode: .speed)
+        s.tick(by: GameMode.speedRoundSeconds - 3)
+        s.answer(1)
+        #expect(s.roundTimeRemaining == 0)
+        #expect(s.phase == .finished)
+        #expect(!s.isLockedOut)
+    }
+
+    @Test func speedRoundClockRunningOutEndsLockout() {
+        var s = GameSession(questions: (0..<50).map { question($0) }, mode: .speed)
+        s.tick(by: GameMode.speedRoundSeconds - 6)
+        s.answer(1) // 1s left, locked
+        s.tick(by: 1)
+        #expect(s.phase == .finished)
+        #expect(s.lockedMiss == nil)
+    }
+
+    @Test func speedStreakPaysTriple() {
+        #expect(Scoring.multiplier(forStreak: 10, mode: .speed) == 3)
+        #expect(Scoring.multiplier(forStreak: 9, mode: .speed) == 2)
+        #expect(Scoring.multiplier(forStreak: 10) == 2) // Classic stays at x2
+        var s = GameSession(questions: (0..<50).map { question($0) }, mode: .speed)
+        for _ in 0..<10 { s.answer(0) }
+        #expect(s.results.last?.points == 300)
+        #expect(s.results.first?.points == 100)
+    }
+
     @Test func harderQuestionsPayMore() {
         #expect(Scoring.breakdown(timeRemaining: nil, streak: 1, powerUp: nil, difficulty: "easy").total == 100)
         #expect(Scoring.breakdown(timeRemaining: nil, streak: 1, powerUp: nil, difficulty: "medium").total == 125)
@@ -284,6 +352,55 @@ private func finishedRound(correct: Int, of total: Int = 10, category: String = 
         #expect(themes.allSatisfy { $0.motion != nil })
         for theme in themes where theme.unlock != .starter {
             #expect((300...600).contains(theme.price ?? 0))
+        }
+    }
+
+    @Test func styleShopHasLotsInEverySlot() {
+        let minimums: [CosmeticSlot: Int] = [
+            .theme: 25, .sounds: 12, .avatar: 40, .border: 25, .cardShape: 9, .cardBackground: 35,
+            .emblem: 30, .avatarColor: 20, .nameStyle: 10, .sticker: 28, .finish: 12,
+        ]
+        for slot in CosmeticSlot.allCases {
+            #expect(CosmeticCatalog.items(in: slot).count >= minimums[slot] ?? 1, "\(slot)")
+        }
+    }
+
+    @Test func cardItemsStayInPriceRange() {
+        let card: [CosmeticSlot] = [.avatar, .border, .cardShape, .cardBackground, .emblem,
+                                    .avatarColor, .nameStyle, .sticker, .finish]
+        for slot in card {
+            for item in CosmeticCatalog.items(in: slot) where item.price != nil {
+                #expect((60...600).contains(item.price!), "\(item.id)")
+            }
+        }
+    }
+
+    @Test func everyCardStyleIsSold() {
+        let all = CosmeticCatalog.all
+        let patterns: [Cosmetic.Pattern] = [.solid, .stripes, .dots, .grid, .gradient, .checker, .zigzag,
+                                            .waves, .plaid, .stars, .hearts, .argyle, .sprinkles]
+        let shapes: [Cosmetic.Shape] = [.rounded, .ticket, .hexagon, .ribbon, .pill, .tag, .stamp, .slant, .scoop]
+        let letterings: [Cosmetic.Lettering] = [.classic, .rounded, .serif, .typewriter, .wide, .tall,
+                                                .sporty, .newsprint, .arcade, .whisper]
+        let finishes: [Cosmetic.Finish] = [Cosmetic.Finish.none, .gloss, .shine, .holo, .sparkle, .prism, .frost, .aurora]
+        for p in patterns { #expect(all.contains { $0.slot == .cardBackground && $0.pattern == p }, "\(p)") }
+        for s in shapes { #expect(all.contains { $0.shape == s }, "\(s)") }
+        for l in letterings { #expect(all.contains { $0.lettering == l }, "\(l)") }
+        for f in finishes { #expect(all.contains { $0.finish == f }, "\(f)") }
+    }
+
+    @Test func shopShelvesRunFreeThenCheapestThenEarned() {
+        for slot in CosmeticSlot.allCases {
+            let items = CosmeticCatalog.items(in: slot)
+            #expect(items.count == CosmeticCatalog.all.filter { $0.slot == slot }.count)
+            let prices = items.compactMap(\.price)
+            #expect(prices == prices.sorted(), "\(slot)")
+            if let firstPaid = items.firstIndex(where: { $0.price != nil }) {
+                #expect(items[..<firstPaid].allSatisfy { $0.unlock == .starter }, "\(slot)")
+            }
+            if let lastPaid = items.lastIndex(where: { $0.price != nil }) {
+                #expect(items[(lastPaid + 1)...].allSatisfy { $0.price == nil && $0.unlock != .starter }, "\(slot)")
+            }
         }
     }
 
@@ -428,7 +545,10 @@ private func finishedRound(correct: Int, of total: Int = 10, category: String = 
 }
 
 @Suite struct BundledEventTests {
-    static let bank = QuestionBank(merging: [try! BundledBankTests.load("originals"),
+    /// The same files the app loads, events first as in `PlayerStore.eventPool`.
+    static let bank = QuestionBank(merging: [try! BundledBankTests.load("events"),
+                                             try! BundledBankTests.load("originals"),
+                                             try! BundledBankTests.load("originals-ai"),
                                              try! BundledBankTests.load("opentdb")])
 
     @Test(arguments: WeeklyEvent.all.map(\.id))

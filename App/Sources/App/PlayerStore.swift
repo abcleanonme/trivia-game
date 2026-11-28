@@ -5,7 +5,8 @@ import TriviaKit
 /// What the player asked to play. Identifiable so it can drive a cover.
 struct RoundRequest: Identifiable {
     enum Kind {
-        case solo(mode: GameMode, category: String?, difficulty: Difficulty)
+        /// `categories` empty means a mixed round.
+        case solo(mode: GameMode, categories: [String], difficulty: Difficulty)
         /// The Daily for this date (fixed when the round starts, so a round
         /// that runs past midnight still counts for the day it began).
         case daily(Day)
@@ -15,8 +16,8 @@ struct RoundRequest: Identifiable {
     let id = UUID()
     let kind: Kind
 
-    static func classic(category: String?) -> RoundRequest {
-        RoundRequest(kind: .solo(mode: .classic, category: category, difficulty: .mixed))
+    static func classic(categories: [String] = []) -> RoundRequest {
+        RoundRequest(kind: .solo(mode: .classic, categories: categories, difficulty: .mixed))
     }
 
     var isDaily: Bool { if case .daily = kind { true } else { false } }
@@ -35,6 +36,10 @@ final class PlayerStore {
     private(set) var wallet: Wallet
     private(set) var progress: PlayerProgress
     let bank: QuestionBank
+    /// Questions written for one weekly event (`events.json`). Kept out of
+    /// `bank` so they stay fresh for their week instead of turning up in
+    /// everyday rounds.
+    let eventBank: QuestionBank
 
     @ObservationIgnored private let defaults: UserDefaults
     /// Every question the player has been shown, oldest first, so rounds
@@ -50,9 +55,11 @@ final class PlayerStore {
     /// Older builds kept only the last 400 prompts here; read once to migrate.
     private static let legacyRecentKey = "recentPrompts.v1"
 
-    init(defaults: UserDefaults = .standard, bank: QuestionBank = PlayerStore.loadBundledBank()) {
+    init(defaults: UserDefaults = .standard, bank: QuestionBank = PlayerStore.loadBundledBank(),
+         eventBank: QuestionBank = PlayerStore.loadBundledFiles(PlayerStore.bundledEventFiles)) {
         self.defaults = defaults
         self.bank = bank
+        self.eventBank = eventBank
         wallet = defaults.decoded(Wallet.self, forKey: Self.walletKey) ?? .starter
         progress = defaults.decoded(PlayerProgress.self, forKey: Self.progressKey) ?? PlayerProgress()
         if let saved = defaults.decoded(SeenQuestions.self, forKey: Self.seenKey) {
@@ -84,8 +91,8 @@ final class PlayerStore {
     /// already played (one attempt per day).
     func newSession(for request: RoundRequest, relaxed: Bool) -> GameSession? {
         switch request.kind {
-        case .solo(let mode, let category, let difficulty):
-            let round = bank.dealRound(count: mode.questionCount, category: category,
+        case .solo(let mode, let categories, let difficulty):
+            let round = bank.dealRound(count: mode.questionCount, categories: Set(categories),
                                        difficulty: difficulty.tag, seen: seen)
             // The first few are seen even if the app closes mid-round; the
             // rest are recorded as they're shown (see `finish`).
@@ -104,11 +111,11 @@ final class PlayerStore {
         }
     }
 
-    /// An event's questions, matched against the whole bank once per run
-    /// of the app instead of once per round.
+    /// An event's questions (its own tagged ones plus bank matches),
+    /// worked out once per run of the app instead of once per round.
     private func eventPool(_ event: WeeklyEvent) -> QuestionBank {
         if let cached = eventPools[event.id] { return cached }
-        let pool = event.pool(from: bank)
+        let pool = QuestionBank(merging: [event.pool(from: eventBank), event.pool(from: bank)])
         eventPools[event.id] = pool
         return pool
     }
@@ -135,7 +142,7 @@ final class PlayerStore {
     func newChallenge(_ setup: ChallengeSetup = .standard) -> ChallengeData {
         let setup = setup.sanitized()
         let round = bank.dealRound(count: setup.questionCount, reserve: setup.reserveCount,
-                                   category: setup.category, difficulty: setup.difficulty.tag, seen: seen)
+                                   categories: Set(setup.categories), difficulty: setup.difficulty.tag, seen: seen)
         remember(round.questions.prefix(GameRules.questionsPerRound))
         return ChallengeData(setup: setup, questions: round.questions, reserve: round.reserve)
     }
@@ -246,15 +253,21 @@ final class PlayerStore {
     /// AI-drafted), then the Open Trivia DB seed (CC BY-SA 4.0, kept in its
     /// own file; see Credits).
     nonisolated static let bundledBankFiles = ["originals", "originals-ai", "opentdb"]
+    /// Event-only questions, each tagged with its event (see docs/content-updates.md).
+    nonisolated static let bundledEventFiles = ["events"]
 
     nonisolated static func loadBundledBank() -> QuestionBank {
-        let banks = bundledBankFiles.compactMap { name -> QuestionBank? in
+        let merged = loadBundledFiles(bundledBankFiles)
+        return merged.questions.isEmpty ? QuestionBank(questions: Question.samples) : merged
+    }
+
+    nonisolated static func loadBundledFiles(_ names: [String]) -> QuestionBank {
+        let banks = names.compactMap { name -> QuestionBank? in
             guard let url = Bundle.main.url(forResource: name, withExtension: "json"),
                   let data = try? Data(contentsOf: url) else { return nil }
             return try? QuestionBank(jsonData: data)
         }
-        let merged = QuestionBank(merging: banks)
-        return merged.questions.isEmpty ? QuestionBank(questions: Question.samples) : merged
+        return QuestionBank(merging: banks)
     }
 
     static var preview: PlayerStore {
