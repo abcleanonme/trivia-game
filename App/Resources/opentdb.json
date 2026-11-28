@@ -1964,6 +1964,32 @@
 },
 {
 "category": "Games",
+"difficulty": "hard",
+"prompt": "In \"Call Of Duty: Zombies\", what does the game traditionally reward you for completing a boss round?",
+"choices": [
+"Max Ammo",
+"A Pack-A-Punched gun",
+"Death Machine",
+"Monkey Bombs"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "In \"Call Of Duty: Zombies\", what is the name of Samantha Maxis' dog?",
+"choices": [
+"Fluffy",
+"Baxter",
+"Fido",
+"Henry"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
 "difficulty": "medium",
 "prompt": "In \"Call Of Duty: Zombies\", what is the name of the machine that upgrades weapons?",
 "choices": [
@@ -1971,6 +1997,19 @@
 "Wunderfizz",
 "Gersch Device",
 "Mule Kick"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "In \"Call of Duty: Zombies\", what group does Doctor Maxis work for?",
+"choices": [
+"Group 935",
+"Group Reanimate",
+"Group Rezurrection",
+"Division 9"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -2654,12 +2693,38 @@
 {
 "category": "Games",
 "difficulty": "hard",
+"prompt": "In the game \"Sonic the Hedgehog (1991)\" how many chaos emeralds could you collect?",
+"choices": [
+"6",
+"8",
+"7",
+"9"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
 "prompt": "In the game Dark Souls, what is the name of the region you're in for the majority of the game?",
 "choices": [
 "Lordran",
 "Drangleic",
 "Oolacile",
 "Catarina"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "In the game Destiny, who succeeded Peter Dinklage in voicing the protagonist's \"Ghost\"?",
+"choices": [
+"Nolan North",
+"John DiMaggio",
+"Mark Hamill",
+"Troy Baker"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -2712,6 +2777,19 @@
 "Majora's Mask",
 "A Link to the Past",
 "The Wind Waker"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "In the original DOOM (1993) which of the following is NOT a cheat code?",
+"choices": [
+"IDCLIP",
+"IDFA",
+"IDDQD",
+"IDSPISPOPD"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -2972,6 +3050,19 @@
 "Rovio",
 "Zynga",
 "Supercell"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "Psych-Horror \"Eternal Darkness: Sanity's Requiem\", developed by Silicon Knights in 2002, was published by who and on what platform?",
+"choices": [
+"Nintendo® Co. Ltd. | GameCube™",
+"Sony® Computer Entertainment™ Inc. | PlayStation® 2",
+"Microsoft® Game Studios™ | XBox™",
+"Sega® Enterprises Co. Ltd. | Dreamcast™"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -3368,6 +3459,19 @@
 },
 {
 "category": "Games",
+"difficulty": "hard",
+"prompt": "What element does the Zinogre use in Monster Hunter?",
+"choices": [
+"Thunder",
+"Ice",
+"Fire",
+"Water"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
 "difficulty": "easy",
 "prompt": "What game mode was not in the original \"Wii Sports\"?",
 "choices": [
@@ -3453,6 +3557,19 @@
 "Tetratile",
 "Tetris",
 "Tetripiece"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "What is the 4th boss in the 1997 video game \"Crash Bandicoot 2: Cortex Strikes Back\"?",
+"choices": [
+"Dr. N. Gin",
+"Dr. Neo Cortex",
+"Komodo Brothers",
+"Tiny Tiger"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -3967,6 +4084,19 @@
 {
 "category": "Games",
 "difficulty": "hard",
+"prompt": "What was the name of the hero in the 80s animated video game 'Dragon's Lair'?",
+"choices": [
+"Dirk the Daring",
+"Arthur",
+"Sir Toby Belch",
+"Guy of Gisbourne"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
 "prompt": "What was the name of the protagonist in Portal and Portal 2?",
 "choices": [
 "Chell",
@@ -4025,6 +4155,19 @@
 "Have I failed to entertain you?",
 "You're my b*tch!",
 "Maybe your best course...would be to tread lightly."
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "What's the name of the halloween-related Sims 4 Stuff Pack released September 29th, 2015?",
+"choices": [
+"Spooky Stuff",
+"Ghosts n' Ghouls",
+"Nerving Nights",
+"Fearful Frights"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -4311,6 +4454,19 @@
 "Persona",
 "Etrian Odyssey",
 "Sam & Max"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
+"prompt": "Which horror movie had a sequel in the form of a video game released in August 20, 2002?",
+"choices": [
+"The Thing",
+"The Evil Dead",
+"Saw",
+"Alien"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -5007,6 +5163,19 @@
 {
 "category": "Games",
 "difficulty": "hard",
+"prompt": "Who published the 1998 video game Half-Life?",
+"choices": [
+"Sierra On-Line",
+"Valve",
+"Blizzard",
+"EA"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Games",
+"difficulty": "hard",
 "prompt": "Who stars in Brutal Legend?",
 "choices": [
 "Jack Black",
@@ -5409,6 +5578,19 @@
 },
 {
 "category": "General",
+"difficulty": "hard",
+"prompt": "Disney's Haunted Mansion is home to a trio of Hitchhiking Ghosts. Which of these is NOT one of them?",
+"choices": [
+"Harry",
+"Gus",
+"Phineas",
+"Ezra"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "General",
 "difficulty": "medium",
 "prompt": "Earl Grey tea is black tea flavoured with what?",
 "choices": [
@@ -5741,6 +5923,19 @@
 "Bullsquid",
 "Vortigaunt",
 "Facehugger"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "General",
+"difficulty": "hard",
+"prompt": "In a 1994 CBS interview, Microsoft co-founder Bill Gates performed what unusual trick on camera?",
+"choices": [
+"Jumping over an office chair",
+"Jumping backwards over a desk",
+"Standing on his head",
+"Typing on a keyboard during a handstand"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -8523,6 +8718,19 @@
 "Ojos del Salado, Argentina/Chile border",
 "Monte Pissis, Argentina",
 "Huascarán, Peru"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "General",
+"difficulty": "hard",
+"prompt": "Which of the General Mills Corporation's monster cereals was the last to be released in the 1970's?",
+"choices": [
+"Fruit Brute",
+"Count Chocula",
+"Franken Berry",
+"Boo-Berry"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -17136,6 +17344,19 @@
 {
 "category": "Movies",
 "difficulty": "hard",
+"prompt": "Ed Koch, the Mayor of New York in 1984, played himself in which Muppets movie?",
+"choices": [
+"The Muppets Take Manhattan",
+"The Great Muppet Caper",
+"The Muppet Christmas Carol",
+"The Muppet Movie"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
 "prompt": "In \"ALF\", what was ALF's real name?",
 "choices": [
 "Gordon Shumway",
@@ -17772,6 +17993,19 @@
 },
 {
 "category": "Movies",
+"difficulty": "hard",
+"prompt": "The killer in the 1981 film 'My Bloody Valentine' wears what sort of outfit?",
+"choices": [
+"Mining gear",
+"Clown costume",
+"Santa suit",
+"Police uniform"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
 "difficulty": "easy",
 "prompt": "This movie contains the quote, \"Houston, we have a problem.\"",
 "choices": [
@@ -18007,6 +18241,32 @@
 {
 "category": "Movies",
 "difficulty": "hard",
+"prompt": "What is the make and model of the tour vehicles in \"Jurassic Park\" (1993)?",
+"choices": [
+"1992 Ford Explorer XLT",
+"1992 Toyota Land Cruiser",
+"1992 Jeep Wrangler YJ Sahar",
+"Mercedes M-Class"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
+"prompt": "What is the name of the Artificial Intelligence system in the 1983 film, \"WarGames\"?",
+"choices": [
+"War Operation Plan Response",
+"Self Evolving Thought Helix",
+"Master Control Program",
+"West Campus Analog Computer"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
 "prompt": "What is the name of the character Nicolas Cage plays in the movie \"National Treasure?\"",
 "choices": [
 "Benjamin Franklin Gates",
@@ -18084,6 +18344,19 @@
 },
 {
 "category": "Movies",
+"difficulty": "hard",
+"prompt": "What is the name of the supercomputer located in the control room in \"Jurassic Park\" (1993)?",
+"choices": [
+"Thinking Machines CM-5",
+"Cray X-MP",
+"Cray XK7",
+"IBM Blue Gene/Q"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
 "difficulty": "medium",
 "prompt": "What is the oldest Disney film?",
 "choices": [
@@ -18130,6 +18403,19 @@
 "The Fifth Element",
 "Die Hard",
 "Armageddon"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
+"prompt": "What mutated animals act as monsters in the movie 'Night of the Lepus'?",
+"choices": [
+"Rabbits",
+"Dogs",
+"Rats",
+"Bats"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -18227,6 +18513,19 @@
 },
 {
 "category": "Movies",
+"difficulty": "hard",
+"prompt": "What was another suggested name for, the 1985 film, Back to the Future?",
+"choices": [
+"Spaceman From Pluto",
+"Hill Valley Time Travelers",
+"The Time Travelers",
+"The Lucky Man"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
 "difficulty": "easy",
 "prompt": "What was the first James Bond film?",
 "choices": [
@@ -18254,12 +18553,38 @@
 {
 "category": "Movies",
 "difficulty": "hard",
+"prompt": "What was the first monster to appear alongside Godzilla?",
+"choices": [
+"Anguirus",
+"King Kong",
+"Mothra",
+"King Ghidora"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
 "prompt": "What was the last Marx Brothers film to feature Zeppo?",
 "choices": [
 "Duck Soup",
 "A Night at the Opera",
 "A Day at the Races",
 "Monkey Business"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
+"prompt": "What was the name of the actor who played Leatherface in the 1974 horror film, The Texas Chainsaw Massacre?",
+"choices": [
+"Gunnar Hansen",
+"Edwin Neal",
+"John Dugan",
+"Joe Bill Hogan"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -18338,6 +18663,19 @@
 "Packanack",
 "Higgins Haven",
 "Camp Forest Green"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
+"prompt": "Which 1994 film did Roger Ebert famously despise, saying \"I hated hated hated hated hated this movie\".",
+"choices": [
+"North",
+"3 Ninjas Kick Back",
+"The Santa Clause",
+"Richie Rich"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -18442,6 +18780,19 @@
 "Alec Guinness",
 "Hayden Christensen",
 "Liam Neeson"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
+"difficulty": "hard",
+"prompt": "Which actor plays the character \"Tommy Jarvis\" in \"Friday the 13th: The Final Chapter\" (1984)?",
+"choices": [
+"Corey Feldman",
+"Macaulay Culkin",
+"Mel Gibson",
+"Mark Hamill"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -19072,6 +19423,19 @@
 },
 {
 "category": "Movies",
+"difficulty": "hard",
+"prompt": "Who played Baron Victor Frankestein in the 1957 Hammer horror film \"The Curse of Frankenstein\"?",
+"choices": [
+"Peter Cushing",
+"Boris Karloff",
+"Vincent Price",
+"Lon Chaney Jr."
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Movies",
 "difficulty": "medium",
 "prompt": "Who played Batman in the 1997 film \"Batman and Robin\"?",
 "choices": [
@@ -19586,6 +19950,19 @@
 "Black",
 "Blue",
 "Yellow"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Music",
+"difficulty": "hard",
+"prompt": "EDM record label Monstercat is based in which country?",
+"choices": [
+"Canada",
+"United States",
+"Australia",
+"United Kingdom"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -20905,6 +21282,19 @@
 },
 {
 "category": "Music",
+"difficulty": "hard",
+"prompt": "What was the name of the hip hop group Kanye West was a member of in the late 90s?",
+"choices": [
+"The Go-Getters",
+"The Jumpers",
+"The Kickstarters",
+"The Beat-Busters"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Music",
 "difficulty": "medium",
 "prompt": "What was the title of ABBA`s first UK hit single?",
 "choices": [
@@ -21835,6 +22225,19 @@
 "Getting Better",
 "Fixing a Hole",
 "Lucy in the Sky with Diamonds"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Music",
+"difficulty": "hard",
+"prompt": "Which of these songs was released in 1996?",
+"choices": [
+"The Smashing Pumpkins - \"1979\"",
+"Prince - \"1999\"",
+"James Blunt - \"1973\"",
+"David Bowie - \"1984\""
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23322,6 +23725,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "\"Silhouette\", a song performed by the group 'KANA-BOON' is featured as the sixteenth opening of which anime?",
+"choices": [
+"Naruto: Shippūden",
+"One Piece",
+"Naruto",
+"Gurren Lagann"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Comics",
 "difficulty": "easy",
 "prompt": "According to their longtime nickname, what kind of \"duo\" are Batman & Robin?",
@@ -23343,6 +23759,32 @@
 "Springfield",
 "South Park",
 "Langley Falls"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Akatsuki's subclass in \"Log Horizon\" is what?",
+"choices": [
+"Tracker",
+"Assassin",
+"Scribe",
+"Apprentice"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Aoi Miyamori is the production manager of what anime in \"Shirobako\"?",
+"choices": [
+"The Third Aerial Girls Squad",
+"Exodus!",
+"Andes Chucky",
+"Angel Beats!"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23479,6 +23921,19 @@
 },
 {
 "category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Gabe Newell was born in which year?",
+"choices": [
+"1962",
+"1970",
+"1960",
+"1972"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
 "difficulty": "medium",
 "prompt": "Gwyneth Paltrow has a daughter named...?",
 "choices": [
@@ -23486,6 +23941,19 @@
 "Lily",
 "French",
 "Dakota"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "How does the character Dragowizard, Qinus Axia's from the anime \"Buddyfight\" differ between the Japanese and English dubs?",
+"choices": [
+"Different Gender",
+"Different Body Proportions",
+"Different Backstory",
+"Different Appearance"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23499,6 +23967,58 @@
 "61",
 "He's still alive",
 "56"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "If he was still alive, in what year would Elvis Presley celebrate his 100th birthday?",
+"choices": [
+"2035",
+"2030",
+"2040",
+"2045"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Ikki Kurogane is known by what nickname at the beginning of \"Chivalry of a Failed Knight\"?",
+"choices": [
+"Worst One",
+"Another One",
+"Blazer",
+"Princess"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"A Certain Magical Index,\" what is Accelerator able to control?",
+"choices": [
+"Vectors",
+"Velocity",
+"Quantums",
+"Wormholes"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"A Certain Scientific Railgun\", how many \"sisters\" did Accelerator have to kill to achieve the rumored level 6?",
+"choices": [
+"20,000",
+"128",
+"10,000",
+"5,000"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23519,12 +24039,103 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In \"Black Lagoon\", what colour is Rock's tie?",
+"choices": [
+"Teal",
+"Crimson",
+"Dark Brown",
+"Black"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Fairy Tail\", what is the nickname of Natsu Dragneel?",
+"choices": [
+"The Salamander",
+"The Dragon Slayer",
+"The Dragon",
+"The Demon"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Future Diary\", what is the name of Yuno Gasai's Phone Diary?",
+"choices": [
+"Yukiteru Diary",
+"Murder Diary",
+"Escape Diary",
+"Justice Diary"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Highschool DxD\", Koneko Toujou is from what race?",
+"choices": [
+"Nekomata",
+"Kitsune",
+"Human",
+"Kappa"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Highschool DxD\", what is the name of the item some humans are born with?",
+"choices": [
+"Sacred Gear",
+"Imperial Arm",
+"Hallowed Relic",
+"Blessed Artifact"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Highschool of the Dead\", where did Komuro and Saeko establish to meet after the bus explosion?",
+"choices": [
+"Eastern Police Station",
+"The Center Mall",
+"Komuro's House",
+"On The Main Bridge"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In \"Hunter x Hunter\", what are members in Killua's family known for being?",
 "choices": [
 "Assassins",
 "Bandits",
 "Hunters",
 "Ninjas"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Hunter x Hunter\", which of the following is NOT a type of Nen aura?",
+"choices": [
+"Restoration",
+"Emission",
+"Transmutation",
+"Specialization"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23545,12 +24156,51 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In \"JoJo's Bizarre Adventure\", which of the following Stands does NOT have a time-based ability?",
+"choices": [
+"20th Century Boy",
+"Made in Heaven",
+"Star Platinum",
+"The World"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In \"JoJo's Bizarre Adventure: Stardust Crusaders\", what is the last name of the protagonist Jotaro?",
 "choices": [
 "Kujo",
 "Cujoh",
 "Joestar",
 "Higashikata"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Little Witch Academia\", what is Shiny Chariot's alias at Luna Nova Academy?",
+"choices": [
+"Ursula Callistis",
+"Croix Meridies",
+"Miranda Holbrook",
+"Anne Finnelan"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Love Live: School Idol Project\" what pseudonym does Kotori Minami use in her job as a maid?",
+"choices": [
+"Minalinsky",
+"Stanoytchev",
+"Kuznetsov",
+"Aqours"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23569,6 +24219,84 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"One Piece\", what does \"the Pirate King\" mean to the captain of the Straw Hat Pirates?",
+"choices": [
+"Freedom",
+"Promise",
+"Adventure",
+"Friendship"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"One Piece\", which one of the following is NOT an Ancient Weapon?",
+"choices": [
+"Jupiter",
+"Uranus",
+"Poseidon",
+"Pluton"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"One Piece\", who confirms the existence of the legendary treasure, One Piece?",
+"choices": [
+"Edward \"Whitebeard\" Newgate",
+"Former Marine Fleet Admiral Sengoku",
+"Pirate King Gol D Roger",
+"Silvers Rayleigh"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"One Piece\", who is the girl who overcame her enslaved past and became an agent of an army to fight the corrupt government?",
+"choices": [
+"Koala",
+"Boa Hancock",
+"Nico Robin",
+"Emporio Ivankov"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"One Piece,\" what color is Tony Tony Chopper's nose?",
+"choices": [
+"Blue",
+"Black",
+"Grey",
+"Red"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Puella Magi Madoka Magica\", what is the first name of Madoka's younger brother?",
+"choices": [
+"Tatsuya",
+"Montoya",
+"Tomohisa",
+"Minato"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "hard",
 "prompt": "In \"Rick and Morty\", from which dimension do Rick and Morty originate from?",
@@ -23577,6 +24305,19 @@
 "J1977",
 "C-136",
 "C500-a"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Shakugan no Shana\" what was the Shana usually referred as?",
+"choices": [
+"Flame-Haired Burning-Eyed Hunter",
+"Flame Haze",
+"Flame-Haired Burning-Eyed Haze",
+"Shana"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23595,6 +24336,84 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"The Melancholy of Haruhi Suzumiya\" series, the SOS Brigade club leader is unknowingly treated as a(n) __ by her peers.",
+"choices": [
+"God",
+"Alien",
+"Time Traveler",
+"Esper"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"To Love-Ru\", Ren and Run are from what planet?",
+"choices": [
+"Memorze",
+"Deviluke",
+"Mistletoe",
+"Okiwana"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"To Love-Ru\", who is the first to hear of Yami's past from her?",
+"choices": [
+"Rito",
+"Mikan",
+"Lala",
+"Haruna"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"To Love-Ru: Darkness\", which of the girls attempt making a harem for Rito Yuuki?",
+"choices": [
+"Momo Deviluke",
+"Yami (Golden Darkness)",
+"Haruna Sairenji",
+"Mea Kurosaki"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Toriko\", which of the following Heavenly Kings has an enhanced sense of Hearing?",
+"choices": [
+"Zebra",
+"Coco",
+"Sunny",
+"Toriko"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In \"Toriko\", which of the following foods is knowingly compatible with Toriko?",
+"choices": [
+"Poison Potato",
+"Mors Oil",
+"Alpacookie",
+"Parmesansho Fruit"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Comics",
 "difficulty": "hard",
 "prompt": "In 1978, Superman teamed up with what celebrity, to defeat an alien invasion?",
@@ -23603,6 +24422,45 @@
 "Mike Tyson",
 "Sylvester Stallone",
 "Arnold Schwarzenegger"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In 2013, virtual pop-star Hatsune Miku had a sponsorship with which pizza chain?",
+"choices": [
+"Domino's",
+"Papa John's",
+"Pizza Hut",
+"Sabarro's"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In 2014, this new top 100 rapper who featured in \"Computers\" and \"Body Dance\" was arrested in a NYPD sting for murder.",
+"choices": [
+"Bobby Shmurda",
+"DJ Snake",
+"Swae Lee",
+"Young Thug"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In Bionicle, who was formerly a Av-Matoran and is now the Toa of Light?",
+"choices": [
+"Takua",
+"Jaller",
+"Vakama",
+"Tahu"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23623,12 +24481,51 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In Digimon, what is the Japanese name for the final evolutionary stage?",
+"choices": [
+"Ultimate",
+"Mega",
+"Adult",
+"Champion"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In Dragon Ball Z, who was the first character to go Super Saiyan 2?",
 "choices": [
 "Gohan",
 "Goku",
 "Vegeta",
 "Trunks"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In Haikyuu!!, who is not a member of Karasuno VBC?",
+"choices": [
+"Shigeru Yahaba",
+"Tadashi Yamaguchi",
+"Hisashi Kinoshita",
+"Kazuhito Narita"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In JoJo's Bizarre Adventure, which character is able to accelerate time?",
+"choices": [
+"Enrico Pucci",
+"Jotaro Kujo",
+"Jolyne Cujoh",
+"Kujo Jotaro"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23686,6 +24583,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In Pokémon Chronicles, why was Misty afraid of Gyarados?",
+"choices": [
+"She crawled into it's mouth as a baby.",
+"She found it scary.",
+"She was badly injured from it.",
+"It is part Bug."
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "medium",
 "prompt": "In South Park, what is Stan's surname?",
@@ -23727,6 +24637,19 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In the \"Re:Zero\" manga series, which of the following Sin Archbishops eats Rem's existence?",
+"choices": [
+"Ley Batenkaitos",
+"Roy Alphard",
+"Petelgeuse Romanee-Conti",
+"Louis Arneb"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In the \"Sailor Moon\" series, what is Sailor Jupiter's civilian name?",
 "choices": [
 "Makoto Kino",
@@ -23746,6 +24669,84 @@
 "Gungans",
 "Pantorans",
 "Twi'lek"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the \"To Love-Ru\" series, how many Trans-weapons were created?",
+"choices": [
+"3",
+"1",
+"2",
+"4"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the \"Toaru Majutsu no Index\" anime, Touma Kamijou is a level 0 esper that has the ability to do what?",
+"choices": [
+"Dispell any esper or magical powers",
+"Teleport",
+"Make telepathic communications",
+"Create electricity from his own body"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the 2011 TV anime series, \"THE iDOLM@STER\", what was the name of Iori's stuffed toy bunny?",
+"choices": [
+"Charles",
+"Bubsy",
+"Kero",
+"Usagi"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the 2012 animated film \"Wolf Children\", what are the names of the wolf children?",
+"choices": [
+"Ame & Yuki",
+"Hana & Yuki",
+"Ame & Hana",
+"Chuck & Anna"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the 9th Pokemon movie, who is the Prince of the Sea?",
+"choices": [
+"Manaphy",
+"Ash",
+"May",
+"Phantom"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the ADV (English) Dub of the anime \"Ghost Stories\", which character is portrayed as a Pentacostal Christian?",
+"choices": [
+"Momoko Koigakubo",
+"Hajime Aoyama",
+"Satsuki Miyanoshita",
+"Mio Itai"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23803,6 +24804,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the Overlord Anime who was Cocytus made by?",
+"choices": [
+"Warrior Takemikazuchi",
+"Peroroncino",
+"Ulbert Alain Odle",
+"Bukubukuchagama"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "easy",
 "prompt": "In the Pixar film, \"Toy Story\" what was the name of the child who owned the toys?",
@@ -23831,6 +24845,32 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In the anime \"Gintama\" which accessory/article of clothing is the character Shinpachi commonly referred to as?",
+"choices": [
+"Glasses",
+"Nose Ring",
+"T-Shirt",
+"Underwear"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime \"Mr. Osomatsu\", how many brothers does Osomatsu-san have?",
+"choices": [
+"5",
+"6",
+"7",
+"4"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In the anime \"My Hero Academia\", which character is shown with the ability to manipulate gravity?",
 "choices": [
 "Uraraka",
@@ -23850,6 +24890,58 @@
 "Class 3-A",
 "Class 3-B",
 "Class 3-D"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime Black Butler, who is betrothed to be married to Ciel Phantomhive?",
+"choices": [
+"Elizabeth Midford",
+"Rachel Phantomhive",
+"Alexis Leon Midford",
+"Angelina Dalles"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime Initial D, how does Takumi Fujiwara describe a drift?",
+"choices": [
+"'. . . the front tires slide so the car won't face the inside'",
+"'. . . the wheels lose traction, making the car slide sideways'",
+"'. . . the car oversteers through a curve, causing it to turn faster'",
+"'. . . you turn a lot'"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime Noragami who is one of the main protagonists?",
+"choices": [
+"Yukine",
+"Karuha",
+"Mineha",
+"Mayu"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime Seven Deadly Sins what is the name of one of the sins?",
+"choices": [
+"Diane",
+"Sakura",
+"Ayano",
+"Sheska"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23896,12 +24988,142 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "In the anime, \"Super Sonico\", what is Super Sonico's favorite food?",
+"choices": [
+"Macroons",
+"Ice Cream",
+"Pizza",
+"Chips"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the anime, Full Metal Panic!, who is Kaname's best friend?",
+"choices": [
+"Kyoko Tokiwa",
+"Melissa Mao",
+"Ren Mikihara",
+"Teletha \"Tessa\" Testarossa"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the first episode of Yu-Gi-Oh: Duel Monsters, what book is Seto Kaiba seen reading at Domino High School?",
+"choices": [
+"Thus Spoke Zarathustra",
+"Beyond Good and Evil",
+"The Republic",
+"Meditations"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In the series JoJo's Bizarre Adventure, which main character makes the greatest number of recurring appearances?",
+"choices": [
+"Jotaro Kujo",
+"Giorno Giovanna",
+"Joseph Joestar",
+"Josuke Higashikata"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "In the superhero anime, \"One Punch Man\", what is the main protagonist's Hero name?",
 "choices": [
 "Caped Baldy",
 "Strong Fist",
 "Mad Boxer",
 "Justice Puncher"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In what year did \"Bob Ross\" die?",
+"choices": [
+"1995",
+"1986",
+"1989",
+"1997"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In what year did the anime adaptation of \"March Comes In Like A Lion\" air?",
+"choices": [
+"2016",
+"2017",
+"2018",
+"2015"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In what year did the manga \"Ping Pong\" begin serialization?",
+"choices": [
+"1996",
+"2014",
+"2010",
+"2003"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "In which manga did the \"404 Girl\" from 4chan originate from?",
+"choices": [
+"Yotsuba&!",
+"Azumanga Daioh",
+"Lucky Star",
+"Clover"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In which of these TV shows did the chef Gordon Ramsay not appear?",
+"choices": [
+"Auction Hunters",
+"Ramsay's Kitchen Nightmares",
+"Hotel Hell",
+"Hell's Kitchen"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "In which situation was musician John Lennon assassinated?",
+"choices": [
+"Attempting to enter the Dakota Apartments building",
+"During an impromptu walk through Central Park",
+"Signing an autograph outside the Record Plant studio",
+"Waiting outside a music venue in Manhattan following a gig"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23915,6 +25137,32 @@
 "One Piece",
 "Death Note",
 "Fairy Tail"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Krusty is the guild master of which guild in \"Log Horizon\"?",
+"choices": [
+"D. D. D",
+"Silver Sword",
+"West Wind Brigade",
+"Oceanic Systems (Marine Agency)"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Medaka Kurokami from \"Medaka Box\" has what abnormality?",
+"choices": [
+"The End",
+"Perfection",
+"Sandbox",
+"Fairness"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23947,6 +25195,19 @@
 },
 {
 "category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Neil Hamburger is played by which comedian?",
+"choices": [
+"Gregg Turkington",
+"Nathan Fielder",
+"Tim Heidecker",
+"Todd Glass"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
 "difficulty": "medium",
 "prompt": "Nickelodeon is owned by what parent company?",
 "choices": [
@@ -23954,6 +25215,32 @@
 "CBS",
 "FOX",
 "ABC"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Nikki Diamond portrayed which Gladiator in the 1992 TV show \"Gladiators\"?",
+"choices": [
+"Scorpio",
+"Jet",
+"Nightshade",
+"Falcon"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "On what date did the original \"Fruits Basket\" anime air in Japan?",
+"choices": [
+"July 5th, 2001",
+"November 1st, 2006",
+"December 27th, 2001",
+"October 11th, 2001"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -23987,11 +25274,128 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "Satella in \"Re:Zero\" is the witch of what?",
+"choices": [
+"Envy",
+"Pride",
+"Sloth",
+"Wrath"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The \"To Love-Ru\" Manga was started in what year?",
+"choices": [
+"2006",
+"2007",
+"2004",
+"2005"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The character Momonga from the \"Overlord\" series orders his servants to call him by what name?",
+"choices": [
+"Ainz Ooal Gown",
+"Master",
+"Yggdrasil",
+"Kugane Maruyama"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The character Plum from \"No Game No Life\" is of what race?",
+"choices": [
+"Dhampir",
+"Flügel",
+"Imanity",
+"Seiren"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The characters of \"Log Horizon\" are trapped in what game?",
+"choices": [
+"Elder Tale",
+"Sword Art Online",
+"Tower Unite",
+"Yggdrasil"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "The eccentric natural philosopher Tycho Brahe kept what as a pet?",
+"choices": [
+"Moose",
+"Dog",
+"Bear",
+"Goat"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The heroine of \"Humanity Has Declined\" is a mediator between humans and what?",
+"choices": [
+"Fairies",
+"Elves",
+"The Earth",
+"Animals"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The main antagonist of the second part of JoJo's Bizarre Adventure is which of the following?",
+"choices": [
+"Kars",
+"Erina Joestar",
+"Santana",
+"Wired Beck"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "The main protagonist of the fifth part of JoJo's Bizarre Adventure is which of the following?",
 "choices": [
 "Giorno Giovanna",
 "Guido Mista",
 "Jonathan Joestar",
+"Joey JoJo"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The main protagonist of the fourth part of JoJo's Bizarre Adventure is which of the following?",
+"choices": [
+"Josuke Higashikata",
+"Yoshikage kira",
+"Koichi Hirose",
 "Joey JoJo"
 ],
 "correctIndex": 0,
@@ -24006,6 +25410,19 @@
 "Calvin Klein",
 "Calvin Coolidge",
 "Phillip Calvin McGraw"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "The name of Junko Enoshima's imposter at the beginning of Danganronpa: Trigger Happy Havoc is?",
+"choices": [
+"Mukuro Ikusaba",
+"Ryota Mitarai",
+"Ultimate Imposter",
+"Komaru Naegi"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24063,6 +25480,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "The two main characters of \"No Game No Life\", Sora and Shiro, together go by what name?",
+"choices": [
+"Blank",
+"Immanity",
+"Disboard",
+"Warbeasts"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Comics",
 "difficulty": "easy",
 "prompt": "This Marvel superhero is often called \"The man without fear\".",
@@ -24071,6 +25501,19 @@
 "Thor",
 "Wolverine",
 "Hulk"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Cartoons",
+"difficulty": "hard",
+"prompt": "Townsend Coleman provided the voice for which turtle in the original 1987 series of \"Teenage Mutant Ninja Turtles\"?",
+"choices": [
+"Michelangelo",
+"Leonardo",
+"Donatello",
+"Raphael"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24102,6 +25545,97 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What anime studio was in charge of the hit anime \"Made in Abyss\"?",
+"choices": [
+"Kinema Citrus",
+"Trigger",
+"Studio 3hz",
+"8bit"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What are the Three Virtues of Bionicle?",
+"choices": [
+"Unity, Duty, Destiny",
+"Build, Play, Change",
+"Work, Play, Live",
+"Forge, Build, Fight"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What caused Jake Lloyd who played Anakin Skywalker in The Phantom Menace to quit acting?",
+"choices": [
+"Bullying",
+"Criminal Record",
+"Nomination for Worst Actor",
+"Racism"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What caused the titular mascot of Yo-Kai Watch, Jibanyan, to become a yokai?",
+"choices": [
+"Being run over by a truck",
+"Ate one too many chocobars",
+"Through a magical ritual",
+"When he put on the harmaki"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What color is Ryūko Matoi's half of the Scissor Blade in the anime Kill la KIll?",
+"choices": [
+"Red",
+"Green",
+"Blue",
+"Purple"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What colour hair does the main character of the Yu-Gi-Oh! original anime series have?",
+"choices": [
+"Red, black and yellow",
+"Red, yellow and green",
+"Red, black and green",
+"Red, purple and blue"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What does film maker Dan Bell typically focus his films on?",
+"choices": [
+"Abandoned Buildings and Dead Malls",
+"Historic Landmarks",
+"Action Films",
+"Documentaries"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "hard",
 "prompt": "What is Dipper's real name from \"Gravity Falls\"?",
@@ -24110,6 +25644,32 @@
 "Mable Pines",
 "Jason Pines",
 "Mark Pines"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What is Doug Walker's YouTube name?",
+"choices": [
+"The Nostalgia Critic",
+"The Angry Video Game Nerd",
+"AngryJoeShow",
+"The Cinema Snob"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is Gatomon's name in the original Japanese version of Digimon Adventure?",
+"choices": [
+"Tailmon",
+"Pawmon",
+"Catmon",
+"Nekomon"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24136,6 +25696,19 @@
 "Scooter",
 "Scrappy",
 "Shooby"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What is generally considered to be William Shakespeare's birth date?",
+"choices": [
+"April 23rd, 1564",
+"July 4th, 1409",
+"September 29th, 1699",
+"December 1st, 1750"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24180,6 +25753,32 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What is the designation given to the Marvel Cinematic Universe?",
+"choices": [
+"Earth-199999",
+"Earth-616",
+"Earth-10005",
+"Earth-2008"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the last line muttered in the anime film \"The End of Evangelion\"?",
+"choices": [
+"\"How disgusting.\"",
+"\"Idiot, I won't let you kill me!\"",
+"\"Nothing.\"",
+"\"Goddammit, Shinji.\""
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Anime",
 "difficulty": "medium",
 "prompt": "What is the last name of Edward and Alphonse in the Fullmetal Alchemist series.",
@@ -24188,6 +25787,45 @@
 "Ellis",
 "Eliek",
 "Elwood"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of Funny Valentine's stand in Jojo's Bizarre Adventure Part 7, Steel Ball Run?",
+"choices": [
+"Dirty Deeds Done Dirt Cheap",
+"Filthy Acts Done For A Reasonable Price",
+"Civil War",
+"God Bless The USA"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of JoJo's Bizarre Adventure Part 5?",
+"choices": [
+"Vento Aureo",
+"Vento Oreo",
+"Vanto Aureo",
+"Vento Eureo"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of Ryūko Matoi's theme song in the anime Kill la Kill?",
+"choices": [
+"Before My Body Is Dry",
+"Don't Lose Your Way",
+"Till I Die",
+"Suck Your Blood"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24246,6 +25884,45 @@
 },
 {
 "category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the device that allows for infinite energy in the anime \"Dimension W\"?",
+"choices": [
+"Coils",
+"Wires",
+"Collectors",
+"Tesla"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the final villain in the manga series \"Bleach\"?",
+"choices": [
+"Yhwach",
+"Juha Bach",
+"Yuhabah",
+"Juhabach"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the infamous pachinko machine from \"Kaiji\"?",
+"choices": [
+"The Bog",
+"The Devil",
+"The Undefeated",
+"The Dragon"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
 "difficulty": "medium",
 "prompt": "What is the name of the main character of the anime \"One-Punch Man\"?",
 "choices": [
@@ -24253,6 +25930,45 @@
 "Genos",
 "Sonic",
 "King"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the protagonist of the 2017 anime \"Land of the Lustrous\"?",
+"choices": [
+"Phosphophyllite",
+"Watermelon Tourmaline",
+"Cinnabar",
+"Padparadscha"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the school in the anime and manga \"Gosick\"?",
+"choices": [
+"St. Marguerite",
+"St. Augustine",
+"St. Mary",
+"St. Bernadette"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What is the name of the stuffed lion in Bleach?",
+"choices": [
+"Kon",
+"Jo",
+"Urdiu",
+"Chad"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24266,6 +25982,19 @@
 "Steven John Rogers",
 "Steven Peggy Rogers",
 "Steven William Rogers"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What is the real name of \"moot\", founder of the imageboard 4chan?",
+"choices": [
+"Christopher Poole",
+"Mark Zuckerberg",
+"Allison Harvard",
+"Catie Wayne"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24350,6 +26079,19 @@
 },
 {
 "category": "Anime",
+"difficulty": "hard",
+"prompt": "What song plays in the ending credits of the anime \"Ergo Proxy\"?",
+"choices": [
+"Paranoid Android",
+"Sadistic Summer",
+"Bittersweet Symphony",
+"Mad World"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
 "difficulty": "medium",
 "prompt": "What sport is being played in the Anime Eyeshield 21?",
 "choices": [
@@ -24375,6 +26117,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What studio animated Ouran High School Host Club?",
+"choices": [
+"Bones",
+"Production I.G",
+"Kyoto Animation",
+"xebec"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "easy",
 "prompt": "What type of animal is Disney's Bambi?",
@@ -24383,6 +26138,45 @@
 "Elephant",
 "Wolf",
 "Mouse"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What was Ash Ketchum's second Pokemon?",
+"choices": [
+"Caterpie",
+"Charmander",
+"Pikachu",
+"Pidgey"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What was James Coburn's last film role before his death?",
+"choices": [
+"American Gun",
+"Monsters Inc",
+"Texas Rangers",
+"Snow Dogs"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What was studio Trigger's first original long-form animated series for television?",
+"choices": [
+"Kill la Kill",
+"Kiznaiver",
+"Inferno Cop",
+"Gurren Lagann"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24414,6 +26208,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What was the name of Marilyn Monroe's first husband?",
+"choices": [
+"James Dougherty",
+"Joe Dimaggio",
+"Kirk Douglas",
+"Arthur Miller"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Comics",
 "difficulty": "medium",
 "prompt": "What was the name of the first Robin in the Batman comics?",
@@ -24440,6 +26247,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What was the reason for the banning of episode 35 of the \"Pokémon Original Series\" Anime?",
+"choices": [
+"Gun Usage",
+"Flashing Images",
+"Jynx",
+"Strong Violence"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Pop Culture",
 "difficulty": "hard",
 "prompt": "What was the religion of famous singer \"Freddie Mercury\"?",
@@ -24448,6 +26268,123 @@
 "Paganism",
 "Ashurism",
 "Judaism"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year did \"Attack on Titan\" Season 2 begin airing?",
+"choices": [
+"2017",
+"2018",
+"2019",
+"2020"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year did \"Attack on Titan\" first air?",
+"choices": [
+"2013",
+"2014",
+"2012",
+"2015"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year did \"Bishoujo Senshi Sailor Moon\" air in Japan?",
+"choices": [
+"1992",
+"1989",
+"1990",
+"1994"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What year did radio icon Howard Stern start a job at radio station WNBC?",
+"choices": [
+"1982",
+"1985",
+"1984",
+"1995"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year did the anime \"Himouto! Umaru-chan\" air?",
+"choices": [
+"2015",
+"2014",
+"2012",
+"2013"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What year did the popular Vocaloid: Hatsune Miku come out?",
+"choices": [
+"2007",
+"2000",
+"2008",
+"2010"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year does Part 7 of \"JoJo's Bizarre Adventure\" take place in?",
+"choices": [
+"1890",
+"1888",
+"1999",
+"2003"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "What year was \"JoJo's Bizarre Adventure: Phantom Blood\" first released?",
+"choices": [
+"1987",
+"2013",
+"1983",
+"1995"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "What year was O.J. Simpson aquitted of his murder charges?",
+"choices": [
+"1995",
+"1992",
+"1996",
+"1991"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24493,6 +26430,32 @@
 },
 {
 "category": "Comics",
+"difficulty": "hard",
+"prompt": "What's the weakness of american vampires (Scott Snyder's American Vampire)?",
+"choices": [
+"Gold",
+"Sunlight",
+"Wood",
+"Silver"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "When was Elvis Presley born?",
+"choices": [
+"January 8, 1935",
+"December 13, 1931",
+"July 18, 1940",
+"April 17, 1938"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Comics",
 "difficulty": "medium",
 "prompt": "When was Marvel Comics founded?",
 "choices": [
@@ -24500,6 +26463,32 @@
 "1932",
 "1951",
 "1936"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "When was the first episode of Soul Eater released?",
+"choices": [
+"2008",
+"2003",
+"2005",
+"2011"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Where was Kanye West born?",
+"choices": [
+"Atlanta, Georgia",
+"Chicago, Illinois",
+"Los Angeles, California",
+"Detroit, Michigan"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24559,12 +26548,51 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "Which Japanese music group was formed to produce theme music for the anime \"Guilty Crown\"?",
+"choices": [
+"Egoist",
+"Goose house",
+"Babymetal",
+"Garnidelia"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which JoJo's Bizarre Adventure character possesses the Stand named Silver Chariot?",
+"choices": [
+"Jean Pierre Polnareff",
+"Noriaki Kakyoin",
+"Hol Horse",
+"Hermes Costello"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "Which Pokémon and it's evolutions were banned from appearing in a main role after the Episode 38 Incident?",
 "choices": [
 "The Porygon Line",
 "The Pikachu Line",
 "The Elekid Line",
 "The Magby Line"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which Sanrio character was introduced in 1996?",
+"choices": [
+"Pompompurin",
+"My Melody",
+"Badtz-Maru",
+"Kerropi"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24624,12 +26652,129 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "Which animation studio animated \"Hidamari Sketch\"?",
+"choices": [
+"Shaft",
+"Trigger",
+"Kyoto Animation",
+"Production I.G"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio animated \"Psycho Pass\"?",
+"choices": [
+"Production I.G",
+"Kyoto Animation",
+"Shaft",
+"Trigger"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio animated \"To Love-Ru\"?",
+"choices": [
+"Xebec",
+"Trigger",
+"Sunrise",
+"Kyoto Animation"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio animated the 2016 anime \"Mob Psycho 100\"?",
+"choices": [
+"Bones",
+"A-1 Pictures",
+"Shaft",
+"Madhouse"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio produced \"Log Horizon\"?",
+"choices": [
+"Satelite",
+"Sunrise",
+"Xebec",
+"Production I.G"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio produced \"Sword Art Online\"?",
+"choices": [
+"A-1 Pictures",
+"Production I.G",
+"Silver Link",
+"Kyoto Animation"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which animation studio produced the anime adaptation of \"xxxHolic\"?",
+"choices": [
+"Production I.G",
+"Sunrise",
+"Xebec",
+"Kyoto Animation"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which anime did Seiji Kishi NOT direct?",
+"choices": [
+"Another",
+"Humanity Has Declined",
+"Assassination Classroom",
+"Danganronpa: The Animation"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "Which anime heavily features music from the genre \"Eurobeat\"?",
 "choices": [
 "Initial D",
 "Wangan Midnight",
 "Kino no Tabi",
 "Cowboy Bebop"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which band name isn't a Stand in \"JoJo's Bizarre Adventure\"?",
+"choices": [
+"AC/DC",
+"Green Day",
+"Survivor",
+"Red Hot Chili Peppers"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24675,6 +26820,19 @@
 },
 {
 "category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which character in Touhou is able to control dolls?",
+"choices": [
+"Alice Margatroid",
+"Marisa Kirisame",
+"Clownpiece",
+"Flandre Scarlet"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
 "difficulty": "medium",
 "prompt": "Which famous New York Yankees outfielder did Marilyn Monroe marry?",
 "choices": [
@@ -24682,6 +26840,32 @@
 "Tino Martinez",
 "Babe Ruth",
 "Mason Williams"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which of the following anime of the mecha genre began airing in 1982?",
+"choices": [
+"The Super Dimension Fortress Macross",
+"Mobile Suit Gundam",
+"Armored Trooper VOTOMS",
+"Neon Genesis Evangelion"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which of the following countries does \"JoJo's Bizarre Adventure: Stardust Crusaders\" not take place in?",
+"choices": [
+"Philippines",
+"India",
+"Pakistan",
+"Egypt"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24702,12 +26886,38 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "Which of the following manga have the most tankouban volumes?",
+"choices": [
+"Golgo 13",
+"JoJo's Bizarre Adventure",
+"Detective Conan",
+"One Piece"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "Which of the following originated as a manga?",
 "choices": [
 "Akira",
 "Cowboy Bebop",
 "High School DxD",
 "Gurren Lagann"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which of the stands from \"JoJo's Bizarre Adventure\" mimics the likeness of a tomato?",
+"choices": [
+"Pearl Jam",
+"Red Hot Chili Pepper",
+"Cream Starter",
+"Nut King Call"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24817,6 +27027,97 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which of these is not a world in the anime \"Buddyfight\"?",
+"choices": [
+"Ancient Dragon World",
+"Dragon World",
+"Star Dragon World",
+"Darkness Dragon World"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which of these names are not a character of JoJo's Bizarre Adventure?",
+"choices": [
+"JoJo Kikasu",
+"Jean-Pierre Polnareff",
+"George Joestar",
+"Risotto Nero"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which of these people is NOT a part of the Internet comedy group Mega64?",
+"choices": [
+"Jon Jafari",
+"Rocco Botte",
+"Derrick Acosta",
+"Shawn Chatfield"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which one of these Manga titles was not created by Urasawa Naoki?",
+"choices": [
+"My Father's Journal",
+"Billy Bat",
+"20th Century Boys",
+"Monster"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which one of these characters is from \"Legendz : Tale of the Dragon Kings\"?",
+"choices": [
+"Shiron",
+"Jack",
+"Axia",
+"Drum"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which part from the JoJo's Bizarre Adventure manga is about a horse race across America?",
+"choices": [
+"Part 7: Steel Ball Run",
+"Part 6: Stone Ocean",
+"Part 3: Stardust Crusaders",
+"Part 5: Golden Wind"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which person from \"JoJo's Bizarre Adventure\" does NOT house a reference to a band, artist, or song earlier than 1980?",
+"choices": [
+"Giorno Giovanna",
+"Josuke Higashikata",
+"Jolyne Cujoh",
+"Johnny Joestar"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Comics",
 "difficulty": "easy",
 "prompt": "Which planet did Superman come from?",
@@ -24843,6 +27144,71 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which school in Surrey, England did Steve Backshall attend?",
+"choices": [
+"Collingwood College",
+"Tomlinscote School",
+"Kings International College",
+"Lyndhurst School"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which singer provided the voice of Metroid's Mother Brain in the animated series \"Captain N: The Game Master\"?",
+"choices": [
+"Levi Stubbs",
+"Freddie Mercury",
+"Janet Jackson",
+"Joan Jett"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which song was the callsign for Stefan Verdemann's KWFM radio station in Urasawa Naoki's \"Monster\"?",
+"choices": [
+"Over the Rainbow",
+"What a Wonderful World",
+"When You Wish Upon A Star",
+"Singing In The Rain"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which studio animated Afro Samurai?",
+"choices": [
+"Gonzo",
+"Kyoto Animation",
+"xebec",
+"Production I.G"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Which studio animated Soul Eater?",
+"choices": [
+"Bones",
+"Kyoto Animation",
+"xebec",
+"Production I.G"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Anime",
 "difficulty": "hard",
 "prompt": "Which studio made Cowboy Bebop?",
@@ -24864,6 +27230,19 @@
 "Superman",
 "Batman",
 "Spiderman"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Which television show has Dan Gheesling been on?",
+"choices": [
+"Big Brother",
+"Jeopardy",
+"Survivor",
+"The Bachelor"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24921,6 +27300,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who is One Punch Man voiced by in the Japanese version.",
+"choices": [
+"Makoto Furukawa",
+"Zach Aguilar",
+"Kaito Ishikawa",
+"Max Mittelman"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "easy",
 "prompt": "Who is Winnie the Pooh's gloomy donkey friend?",
@@ -24929,6 +27321,19 @@
 "Piglet",
 "Tigger",
 "Kanga"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Who is the \"dumb blonde\" character in Nickelodeon's \"The Loud House\"?",
+"choices": [
+"Leni",
+"Luan",
+"Luna",
+"Lincoln"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -24955,6 +27360,19 @@
 "Mitsuteri Yokoyama",
 "Takao Saito",
 "Yoshihiro Tatsumi"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who is the colossal titan in \"Attack On Titan\"?",
+"choices": [
+"Bertolt Hoover",
+"Reiner",
+"Eren",
+"Sasha"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -25025,6 +27443,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who is the main heroine of the anime, Full Metal Panic!",
+"choices": [
+"Kaname Chidori",
+"Teletha Testarossa",
+"Melissa Mao",
+"Kyoko Tokiwa"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "hard",
 "prompt": "Who is the only voice actor to have a speaking part in all of the Disney Pixar feature films?",
@@ -25051,6 +27482,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Pop Culture",
+"difficulty": "hard",
+"prompt": "Who out of these actresses is the youngest?",
+"choices": [
+"Kiernan Shipka",
+"Ariel Winter",
+"Emma Watson",
+"Bonnie Wright"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "Cartoons",
 "difficulty": "hard",
 "prompt": "Who voice acted the character Hiccup in the movie \"How to Train Your Dragon\"?",
@@ -25072,6 +27516,32 @@
 "Billy Crystal",
 "Adam Sandler",
 "Jim Carrey"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who voices \"Shou Suzuki\" in the English dub of \"Mob Psycho 100\"?",
+"choices": [
+"Casey Mongillo",
+"Ben Diskin",
+"Chris Niosi",
+"David Naughton"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who voices the character \"Reigen\"  in the English dub of \"Mob Psycho 100\"?",
+"choices": [
+"Chris Niosi",
+"Max Mittelman",
+"Kyle McCarley",
+"Casey Mongillo"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -25118,12 +27588,51 @@
 {
 "category": "Anime",
 "difficulty": "hard",
+"prompt": "Who was the Author of the manga Monster Hunter Orage?",
+"choices": [
+"Hiro Mashima",
+"Shin Yamamoto",
+"Keiichi Hikami",
+"Hirohiko Araki"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
 "prompt": "Who was the Director of the 1988 Anime film \"Grave of the Fireflies\"?",
 "choices": [
 "Isao Takahata",
 "Hayao Miyazaki",
 "Satoshi Kon",
 "Sunao Katabuchi"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Comics",
+"difficulty": "hard",
+"prompt": "Who was the first American Vampire (Scott Snyder's American Vampire)?",
+"choices": [
+"Skinner Sweet",
+"Hattie Hargrove",
+"Pearl Jones",
+"James \"Jim\" Book"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "Anime",
+"difficulty": "hard",
+"prompt": "Who was the first Legendary Pokemon to be defeated by Ash Ketchum in the Pokémon anime?",
+"choices": [
+"Articuno",
+"Darkrai",
+"Latios",
+"Regice"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
@@ -29302,6 +31811,19 @@
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
 },
 {
+"category": "Sports",
+"difficulty": "hard",
+"prompt": "Why was The Green Monster at Fenway Park was originally built?",
+"choices": [
+"To prevent viewing games from outside the park.",
+"To make getting home runs harder.",
+"To display advertisements.",
+"To provide extra seating."
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
 "category": "TV",
 "difficulty": "hard",
 "prompt": "Alan Reed is known for providing the voice of which character?",
@@ -30207,6 +32729,19 @@
 "Jimmy Fallon",
 "Saturday Night Live",
 "Larry Rubert"
+],
+"correctIndex": 0,
+"source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
+},
+{
+"category": "TV",
+"difficulty": "hard",
+"prompt": "Which of these voices wasn't a choice for the House AI in \"The Simpsons Treehouse of Horror\" short, House of Whacks?",
+"choices": [
+"George Clooney",
+"Matthew Perry",
+"Dennis Miller",
+"Pierce Brosnan"
 ],
 "correctIndex": 0,
 "source": "Open Trivia Database (opentdb.com), CC BY-SA 4.0"
