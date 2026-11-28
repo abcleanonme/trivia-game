@@ -73,4 +73,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Books | 189 written, 140 kept (52/63/25) | 383 |
 | 2026-11-28 | #38 | Sports | 168 written, 151 kept (60/60/31) | 433 |
 | 2026-11-28 | #38 | TV | 182 written, 180 kept (67/85/28) | 467 |
-| 2026-11-28 | #38 | Tech | 135 (52/47/36), unreviewed | 429 |
+| 2026-11-28 | #38 | Tech | 135 written, 119 kept (53/46/20) | 413 |
