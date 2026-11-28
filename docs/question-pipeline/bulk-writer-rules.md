@@ -56,4 +56,5 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Space | 280 drafted; reviewed: 265 kept (80/132/53) | 341 |
 | 2026-11-28 | #38 | Human Body | 255 drafted; reviewed: 232 kept (85/82/65) | 309 |
 | 2026-11-28 | #38 | Words | 247 drafted; reviewed: 233 kept (85/118/30) | 312 |
-| 2026-11-28 | #38 | Holidays | 234, unreviewed | 313 |
+| 2026-11-28 | #38 | Holidays | 234 (98/100/36), unreviewed | 313 |
+| 2026-11-28 | #38 | Food | 306 (94/159/53), unreviewed | 386 |

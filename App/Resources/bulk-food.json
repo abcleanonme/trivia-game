@@ -1,0 +1,4286 @@
+[
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in mashed potatoes?",
+    "choices": [
+      "Turnips",
+      "Potatoes",
+      "Rice",
+      "Cauliflower"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which nut is used to make marzipan?",
+    "choices": [
+      "Peanut",
+      "Walnut",
+      "Almond",
+      "Cashew"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient of peanut butter?",
+    "choices": [
+      "Almonds",
+      "Butter",
+      "Cashews",
+      "Peanuts"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What type of food is brioche?",
+    "choices": [
+      "Bread",
+      "Cheese",
+      "Sausage",
+      "Soup"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which fruit is the main ingredient in a classic apple crumble?",
+    "choices": [
+      "Pear",
+      "Apple",
+      "Peach",
+      "Plum"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in a traditional French onion soup?",
+    "choices": [
+      "Potatoes",
+      "Leeks",
+      "Onions",
+      "Mushrooms"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a bagel traditionally boiled before?",
+    "choices": [
+      "Being fried",
+      "Being frozen",
+      "Being grilled",
+      "Being baked"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What color is the flesh of a ripe watermelon usually?",
+    "choices": [
+      "Red or pink",
+      "Orange",
+      "Green",
+      "White"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in a traditional falafel?",
+    "choices": [
+      "Lentils",
+      "Chickpeas or fava beans",
+      "Rice",
+      "Ground beef"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in coleslaw?",
+    "choices": [
+      "Lettuce",
+      "Spinach",
+      "Cabbage",
+      "Celery"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which dairy product is made by churning cream?",
+    "choices": [
+      "Yogurt",
+      "Cheese",
+      "Ice cream",
+      "Butter"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What does a baker make?",
+    "choices": [
+      "Bread and cakes",
+      "Furniture",
+      "Shoes",
+      "Candles"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the name for a meal eaten late in the morning, combining breakfast and lunch?",
+    "choices": [
+      "Supper",
+      "Brunch",
+      "Linner",
+      "Tea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call a meal cooked outside on a grill?",
+    "choices": [
+      "Picnic",
+      "Potluck",
+      "Barbecue",
+      "Buffet"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What kind of food is a \"baguette\"?",
+    "choices": [
+      "A type of cheese",
+      "A pastry filled with jam",
+      "A sausage",
+      "A long, thin loaf of bread"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which fruit is famous for being yellow, sour and used in lemonade?",
+    "choices": [
+      "Lemon",
+      "Lime",
+      "Grapefruit",
+      "Pineapple"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient of popcorn's usual topping, butter, made from?",
+    "choices": [
+      "Corn oil",
+      "Milk or cream",
+      "Coconuts",
+      "Eggs"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which meat is traditionally used in a hamburger?",
+    "choices": [
+      "Ham",
+      "Pork",
+      "Ground beef",
+      "Lamb"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a hot dog usually served in?",
+    "choices": [
+      "A tortilla",
+      "A pita",
+      "A bowl",
+      "A bun"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which kitchen tool is used to flip pancakes?",
+    "choices": [
+      "Whisk",
+      "Spatula",
+      "Ladle",
+      "Peeler"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which kitchen tool is used to beat eggs or cream?",
+    "choices": [
+      "Ladle",
+      "Tongs",
+      "Whisk",
+      "Grater"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which kitchen tool is used to shred cheese?",
+    "choices": [
+      "Whisk",
+      "Spatula",
+      "Colander",
+      "Grater"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you use a colander for?",
+    "choices": [
+      "Draining pasta or rinsing food",
+      "Measuring flour",
+      "Beating eggs",
+      "Rolling dough"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call the long, round tool for flattening dough?",
+    "choices": [
+      "Whisk",
+      "Rolling pin",
+      "Ladle",
+      "Peeler"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the name of the large spoon used to serve soup?",
+    "choices": [
+      "Spatula",
+      "Tongs",
+      "Ladle",
+      "Whisk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What kind of fruit is a clementine?",
+    "choices": [
+      "A berry",
+      "A stone fruit",
+      "A melon",
+      "A citrus fruit"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which fruit has a fuzzy brown skin and bright green inside?",
+    "choices": [
+      "Kiwi",
+      "Mango",
+      "Papaya",
+      "Guava"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which red fruit is often mistaken for a vegetable and used in salads?",
+    "choices": [
+      "Radish",
+      "Tomato",
+      "Beetroot",
+      "Red pepper"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which orange vegetable are rabbits famously said to love?",
+    "choices": [
+      "Pumpkin",
+      "Sweet potato",
+      "Carrot",
+      "Squash"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in a traditional apple pie filling?",
+    "choices": [
+      "Pears",
+      "Cherries",
+      "Peaches",
+      "Apples"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which nut grows on a palm tree and has white \"meat\" and water inside?",
+    "choices": [
+      "Coconut",
+      "Walnut",
+      "Pecan",
+      "Macadamia"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which yellow spread is often used as an alternative to butter?",
+    "choices": [
+      "Mayonnaise",
+      "Margarine",
+      "Mustard",
+      "Honey"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in mayonnaise, along with oil?",
+    "choices": [
+      "Milk",
+      "Butter",
+      "Egg yolks",
+      "Flour"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What condiment is made from ground mustard seeds?",
+    "choices": [
+      "Relish",
+      "Ketchup",
+      "Chutney",
+      "Mustard"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What syrup is made from the sap of trees, especially in Canada?",
+    "choices": [
+      "Maple syrup",
+      "Corn syrup",
+      "Honey",
+      "Molasses"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What kind of food is a \"croissant\"?",
+    "choices": [
+      "A type of cheese",
+      "A cold soup",
+      "A buttery, flaky pastry",
+      "A kind of pasta"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call thin, crispy slices of fried potato sold in bags?",
+    "choices": [
+      "Fries",
+      "Hash browns",
+      "Wedges",
+      "Chips (crisps)"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What are \"fries\" called in the United Kingdom?",
+    "choices": [
+      "Chips",
+      "Crisps",
+      "Wedges",
+      "Hash browns"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What are \"potato chips\" called in the United Kingdom?",
+    "choices": [
+      "Chips",
+      "Crisps",
+      "Fries",
+      "Snaps"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Italian ice cream that is denser than regular ice cream?",
+    "choices": [
+      "Sorbet",
+      "Sherbet",
+      "Gelato",
+      "Frozen yogurt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main fruit in a banana split?",
+    "choices": [
+      "Strawberry",
+      "Pineapple",
+      "Cherry",
+      "Banana"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"sundae\"?",
+    "choices": [
+      "Ice cream with toppings",
+      "A Sunday breakfast",
+      "A type of soup",
+      "A sandwich"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What does \"à la mode\" mean on an American dessert menu?",
+    "choices": [
+      "Served hot",
+      "Served with ice cream",
+      "Served with cream cheese",
+      "Without sugar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which drink is made from roasted beans and is often drunk in the morning?",
+    "choices": [
+      "Tea",
+      "Cocoa",
+      "Coffee",
+      "Juice"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"latte\" made with?",
+    "choices": [
+      "Tea and lemon",
+      "Hot chocolate and cream",
+      "Juice and soda",
+      "Espresso and steamed milk"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a cappuccino topped with?",
+    "choices": [
+      "Milk foam",
+      "Whipped cream only",
+      "Ice",
+      "Cinnamon sticks"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What drink is made by mixing hot water with powdered cocoa or melted chocolate?",
+    "choices": [
+      "Coffee",
+      "Hot chocolate",
+      "Tea",
+      "Cider"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call green tea powder used in Japanese tea ceremonies?",
+    "choices": [
+      "Chai",
+      "Rooibos",
+      "Matcha",
+      "Oolong"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is \"chai\" in many parts of the world?",
+    "choices": [
+      "Coffee",
+      "Juice",
+      "Milkshake",
+      "Tea"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What fruit is used to make orange juice?",
+    "choices": [
+      "Oranges",
+      "Lemons",
+      "Mangoes",
+      "Peaches"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which drink is made from blended fruit, often with yogurt or milk?",
+    "choices": [
+      "Soda",
+      "Smoothie",
+      "Lemonade",
+      "Tea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which fizzy drink is made by adding carbon dioxide to water?",
+    "choices": [
+      "Tap water",
+      "Coconut water",
+      "Sparkling water",
+      "Tonic syrup"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for tapas?",
+    "choices": [
+      "Italy",
+      "Greece",
+      "Portugal",
+      "Spain"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the dish moussaka?",
+    "choices": [
+      "Greece",
+      "Turkey",
+      "Italy",
+      "Morocco"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the dish fondue?",
+    "choices": [
+      "Austria",
+      "Switzerland",
+      "Belgium",
+      "Netherlands"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for waffles and chocolate, and claims to have invented fries?",
+    "choices": [
+      "Netherlands",
+      "Denmark",
+      "Belgium",
+      "Austria"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for curry, samosas and naan?",
+    "choices": [
+      "Thailand",
+      "Japan",
+      "Egypt",
+      "India"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for sauerkraut, bratwurst and pretzels?",
+    "choices": [
+      "Germany",
+      "France",
+      "Italy",
+      "Spain"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for burritos and enchiladas?",
+    "choices": [
+      "Spain",
+      "Mexico",
+      "Argentina",
+      "Cuba"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for spring rolls and fried rice?",
+    "choices": [
+      "Mexico",
+      "Italy",
+      "China",
+      "Greece"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for its BBQ dish \"bulgogi\"?",
+    "choices": [
+      "Japan",
+      "Thailand",
+      "Vietnam",
+      "South Korea"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the dish ramen?",
+    "choices": [
+      "Japan",
+      "China",
+      "Korea",
+      "Thailand"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the dessert baklava, also claimed by Greece?",
+    "choices": [
+      "Italy",
+      "Turkey",
+      "Spain",
+      "France"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"smoothie bowl\" most often topped with?",
+    "choices": [
+      "Cheese and crackers",
+      "Meat and gravy",
+      "Fruit and granola",
+      "Rice and beans"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call a person who doesn't eat meat but may eat dairy and eggs?",
+    "choices": [
+      "Vegan",
+      "Pescatarian",
+      "Carnivore",
+      "Vegetarian"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call someone who eats fish but no other meat?",
+    "choices": [
+      "Pescatarian",
+      "Vegan",
+      "Vegetarian",
+      "Flexitarian"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What grain is used to make oatmeal?",
+    "choices": [
+      "Wheat",
+      "Oats",
+      "Rice",
+      "Barley"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which breakfast cereal grain is used to make cornflakes?",
+    "choices": [
+      "Wheat",
+      "Oats",
+      "Corn",
+      "Rice"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in tortillas, in their traditional Mexican form?",
+    "choices": [
+      "Rice",
+      "Potatoes",
+      "Beans",
+      "Corn"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do we call the white part of an egg?",
+    "choices": [
+      "Egg white (albumen)",
+      "Yolk",
+      "Shell",
+      "Membrane"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the name for an egg cooked without its shell in simmering water?",
+    "choices": [
+      "Boiled egg",
+      "Poached egg",
+      "Fried egg",
+      "Scrambled egg"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call eggs that are beaten and cooked while stirring?",
+    "choices": [
+      "Poached eggs",
+      "Deviled eggs",
+      "Scrambled eggs",
+      "Fried eggs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What are \"deviled eggs\"?",
+    "choices": [
+      "Spicy fried eggs",
+      "Eggs cooked in hot sauce",
+      "Raw eggs in a drink",
+      "Hard-boiled eggs with seasoned, mashed yolks"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main meat in a classic club sandwich, alongside bacon?",
+    "choices": [
+      "Turkey or chicken",
+      "Beef",
+      "Tuna",
+      "Salami"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"PB&J\" sandwich?",
+    "choices": [
+      "Pork, bacon and jam",
+      "Peanut butter and jelly",
+      "Pickles, bread and juice",
+      "Pepper, beef and jalapeño"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which type of pasta is shaped like little bow ties?",
+    "choices": [
+      "Penne",
+      "Fusilli",
+      "Farfalle",
+      "Rigatoni"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which pasta is shaped like tubes cut on a slant?",
+    "choices": [
+      "Farfalle",
+      "Spaghetti",
+      "Orzo",
+      "Penne"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which pasta is shaped like spirals?",
+    "choices": [
+      "Fusilli",
+      "Penne",
+      "Linguine",
+      "Ravioli"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What are ravioli?",
+    "choices": [
+      "Long thin noodles",
+      "Pasta pockets with a filling",
+      "Rice balls",
+      "Potato dumplings"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in Italian gnocchi?",
+    "choices": [
+      "Rice",
+      "Corn",
+      "Potato",
+      "Chickpeas"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is \"carbonara\" sauce traditionally made with?",
+    "choices": [
+      "Tomatoes and basil",
+      "Cream and mushrooms",
+      "Garlic and olive oil only",
+      "Eggs, cheese and cured pork"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the cheese typically sprinkled over pasta in Italy, made in Parma?",
+    "choices": [
+      "Parmigiano-Reggiano",
+      "Mozzarella",
+      "Ricotta",
+      "Brie"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What color is cheddar cheese often dyed?",
+    "choices": [
+      "Blue",
+      "Orange",
+      "Green",
+      "Red"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which cheese has holes in it and comes from Switzerland?",
+    "choices": [
+      "Cheddar",
+      "Brie",
+      "Emmental (Swiss cheese)",
+      "Gouda"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What type of cheese is Roquefort?",
+    "choices": [
+      "Soft white cheese",
+      "Hard yellow cheese",
+      "Fresh cheese",
+      "Blue cheese"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the main ingredient in cheesecake besides sugar and eggs?",
+    "choices": [
+      "Cream cheese",
+      "Cottage cheese",
+      "Cheddar",
+      "Butter only"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is cornbread made from?",
+    "choices": [
+      "Rice flour",
+      "Cornmeal",
+      "Potato flour",
+      "Oat flour"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What do you call a small, round, flat cake cooked on a griddle and served with syrup?",
+    "choices": [
+      "Muffin",
+      "Biscuit",
+      "Pancake",
+      "Crumpet"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the name of a grid-patterned cake made in an iron, often eaten for breakfast?",
+    "choices": [
+      "Pancake",
+      "Crêpe",
+      "Scone",
+      "Waffle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"crêpe\"?",
+    "choices": [
+      "A very thin pancake",
+      "A thick muffin",
+      "A fruit salad",
+      "A cheese pie"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is a \"donut\" usually cooked in?",
+    "choices": [
+      "An oven only",
+      "Hot oil (deep-fried)",
+      "Boiling water",
+      "A microwave"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is the sweet, thick topping on a cupcake called?",
+    "choices": [
+      "Gravy",
+      "Syrup",
+      "Frosting (icing)",
+      "Custard"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "What is jello (gelatin dessert) famous for doing?",
+    "choices": [
+      "Fizzing",
+      "Melting instantly",
+      "Glowing",
+      "Wobbling"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "easy",
+    "prompt": "Which salty yeast spread is an Australian favorite on toast?",
+    "choices": [
+      "Nutella",
+      "Vegemite",
+      "Marmite",
+      "Peanut butter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which spice comes from the dried stigmas of a crocus flower?",
+    "choices": [
+      "Turmeric",
+      "Paprika",
+      "Saffron",
+      "Cumin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which spice is made from dried, ground red peppers and is common in Hungarian cooking?",
+    "choices": [
+      "Cayenne",
+      "Sumac",
+      "Turmeric",
+      "Paprika"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which spice is the inner bark of a tree?",
+    "choices": [
+      "Cinnamon",
+      "Nutmeg",
+      "Clove",
+      "Cardamom"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Nutmeg and which other spice come from the same tree?",
+    "choices": [
+      "Clove",
+      "Mace",
+      "Allspice",
+      "Star anise"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which star-shaped spice tastes like licorice?",
+    "choices": [
+      "Clove",
+      "Cardamom",
+      "Star anise",
+      "Fennel seed"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are cloves?",
+    "choices": [
+      "Dried berries",
+      "Tree bark",
+      "Seeds",
+      "Dried flower buds"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which chemical makes chili peppers hot?",
+    "choices": [
+      "Capsaicin",
+      "Caffeine",
+      "Menthol",
+      "Piperine"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which pepper is the dried, ground form of jalapeños smoked over wood?",
+    "choices": [
+      "Cayenne",
+      "Chipotle",
+      "Habanero",
+      "Paprika"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which herb is the main flavor in tzatziki, besides cucumber and garlic?",
+    "choices": [
+      "Basil",
+      "Oregano",
+      "Dill or mint",
+      "Rosemary"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which herb is sometimes said to taste like soap to some people because of their genes?",
+    "choices": [
+      "Parsley",
+      "Basil",
+      "Thyme",
+      "Cilantro (coriander)"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the French term for the basic cooking mix of onion, carrot and celery?",
+    "choices": [
+      "Mirepoix",
+      "Roux",
+      "Bouquet garni",
+      "Sofrito"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"roux\"?",
+    "choices": [
+      "A type of soup",
+      "Flour and fat cooked together to thicken sauces",
+      "A French cheese",
+      "A herb blend"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are the \"holy trinity\" of Cajun cooking?",
+    "choices": [
+      "Garlic, onion and tomato",
+      "Rice, beans and pork",
+      "Onion, celery and bell pepper",
+      "Okra, shrimp and corn"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the Louisiana dish of rice, sausage and seafood, similar to paella?",
+    "choices": [
+      "Gumbo",
+      "Étouffée",
+      "Po' boy",
+      "Jambalaya"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which vegetable is used to thicken traditional gumbo?",
+    "choices": [
+      "Okra",
+      "Corn",
+      "Potato",
+      "Celery"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"po' boy\"?",
+    "choices": [
+      "A Cajun soup",
+      "A Louisiana sandwich on French bread",
+      "A rice dish",
+      "A doughnut"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What square doughnuts topped with powdered sugar are famous in New Orleans?",
+    "choices": [
+      "Churros",
+      "Crullers",
+      "Beignets",
+      "Zeppole"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"shakshuka\"?",
+    "choices": [
+      "A lamb stew",
+      "A cucumber salad",
+      "A sweet pastry",
+      "Eggs poached in a spiced tomato sauce"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"halloumi\"?",
+    "choices": [
+      "A cheese that can be grilled without melting",
+      "A spicy sausage",
+      "A sesame candy",
+      "A flatbread"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which island is halloumi cheese originally from?",
+    "choices": [
+      "Crete",
+      "Cyprus",
+      "Sicily",
+      "Malta"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"tabbouleh\" mainly made of?",
+    "choices": [
+      "Chickpeas and tahini",
+      "Rice and lamb",
+      "Parsley and bulgur wheat",
+      "Eggplant and yogurt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"fattoush\"?",
+    "choices": [
+      "A lentil soup",
+      "A meat pie",
+      "A rice pudding",
+      "A Levantine salad with crispy pita"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pita\" bread famous for having inside?",
+    "choices": [
+      "A pocket",
+      "A cheese filling",
+      "A raisin swirl",
+      "A hard crust"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the North African stew named after the clay pot it's cooked in?",
+    "choices": [
+      "Couscous",
+      "Tagine",
+      "Shakshuka",
+      "Harira"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What spicy chili paste comes from North Africa, especially Tunisia?",
+    "choices": [
+      "Sriracha",
+      "Gochujang",
+      "Harissa",
+      "Sambal"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What red pepper paste is a key ingredient in Korean cooking?",
+    "choices": [
+      "Harissa",
+      "Miso",
+      "Sambal",
+      "Gochujang"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bibimbap\"?",
+    "choices": [
+      "A Korean rice bowl with mixed vegetables and toppings",
+      "A Korean noodle soup",
+      "Korean fried chicken",
+      "A rice cake"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"tteokbokki\"?",
+    "choices": [
+      "Korean dumplings",
+      "Spicy Korean rice cakes",
+      "Korean pancakes",
+      "A seaweed snack"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"banh mi\"?",
+    "choices": [
+      "A Vietnamese noodle soup",
+      "A rice paper roll",
+      "A Vietnamese sandwich on a baguette",
+      "A fish sauce"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"nuoc mam\"?",
+    "choices": [
+      "Rice wine",
+      "A noodle soup",
+      "A chili paste",
+      "Vietnamese fish sauce"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"tom yum\"?",
+    "choices": [
+      "A hot and sour Thai soup",
+      "A Thai curry",
+      "A rice dessert",
+      "A noodle stir-fry"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the main ingredient in Thai green curry's creamy base?",
+    "choices": [
+      "Yogurt",
+      "Coconut milk",
+      "Cream",
+      "Peanut butter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What Thai salad is made from shredded green papaya?",
+    "choices": [
+      "Larb",
+      "Pad see ew",
+      "Som tam",
+      "Massaman"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which Indonesian dish is a type of fried rice?",
+    "choices": [
+      "Rendang",
+      "Satay",
+      "Gado-gado",
+      "Nasi goreng"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"satay\"?",
+    "choices": [
+      "Skewered, grilled meat often served with peanut sauce",
+      "A rice soup",
+      "A coconut dessert",
+      "A noodle dish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"rendang\"?",
+    "choices": [
+      "A shrimp cracker",
+      "A slow-cooked spicy meat dish from Indonesia",
+      "A fried tofu dish",
+      "A fish soup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"laksa\"?",
+    "choices": [
+      "A Japanese dessert",
+      "An Indian bread",
+      "A spicy noodle soup from Southeast Asia",
+      "A Thai salad"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"char siu\"?",
+    "choices": [
+      "A rice porridge",
+      "A fried dumpling",
+      "A tea",
+      "Chinese barbecued pork"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"congee\"?",
+    "choices": [
+      "Rice porridge",
+      "A noodle soup",
+      "A fried bun",
+      "A soy sauce"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is Peking duck famous for?",
+    "choices": [
+      "Being served raw",
+      "Its crispy skin",
+      "Being boiled in milk",
+      "Its spicy sauce"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"xiaolongbao\"?",
+    "choices": [
+      "Fried noodles",
+      "Spring rolls",
+      "Soup dumplings",
+      "Egg tarts"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"mapo tofu\"?",
+    "choices": [
+      "A sweet tofu dessert",
+      "A cold tofu salad",
+      "A fried tofu snack",
+      "A spicy Sichuan tofu dish"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which Chinese province is famous for its numbing, spicy peppercorns?",
+    "choices": [
+      "Sichuan",
+      "Guangdong",
+      "Fujian",
+      "Shandong"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"tempura\"?",
+    "choices": [
+      "Raw fish on rice",
+      "Lightly battered and deep-fried food",
+      "Grilled skewers",
+      "Noodle soup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"teriyaki\"?",
+    "choices": [
+      "A spicy curry",
+      "A fermented bean",
+      "A sweet soy glaze for grilled food",
+      "A rice wine"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"edamame\"?",
+    "choices": [
+      "Seaweed salad",
+      "Pickled ginger",
+      "Rice crackers",
+      "Young soybeans in the pod"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the pink pickled ginger served with sushi called?",
+    "choices": [
+      "Gari",
+      "Nori",
+      "Wasabi",
+      "Ponzu"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the seaweed used to wrap sushi rolls called?",
+    "choices": [
+      "Kombu",
+      "Nori",
+      "Wakame",
+      "Hijiki"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"onigiri\"?",
+    "choices": [
+      "A noodle soup",
+      "A grilled fish",
+      "A Japanese rice ball",
+      "A sweet bean cake"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"mochi\" made from?",
+    "choices": [
+      "Wheat flour",
+      "Tapioca",
+      "Potato starch",
+      "Glutinous rice"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"takoyaki\" balls filled with?",
+    "choices": [
+      "Octopus",
+      "Shrimp",
+      "Cheese",
+      "Red bean paste"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"okonomiyaki\"?",
+    "choices": [
+      "A rice ball",
+      "A savory Japanese pancake",
+      "A tofu soup",
+      "A sushi roll"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"tonkatsu\"?",
+    "choices": [
+      "A pork noodle soup",
+      "Grilled pork skewers",
+      "A breaded, deep-fried pork cutlet",
+      "Pork dumplings"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"dal\" in Indian cooking?",
+    "choices": [
+      "A flatbread",
+      "A yogurt drink",
+      "A rice pudding",
+      "A dish of lentils or split pulses"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"paneer\"?",
+    "choices": [
+      "A fresh Indian cheese",
+      "A flatbread",
+      "A lentil soup",
+      "A spice mix"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"ghee\"?",
+    "choices": [
+      "A spice blend",
+      "Clarified butter",
+      "Yogurt sauce",
+      "Rice flour"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"garam masala\"?",
+    "choices": [
+      "A cooking pot",
+      "A type of rice",
+      "A blend of ground spices",
+      "A chickpea curry"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"lassi\"?",
+    "choices": [
+      "A rice dish",
+      "A spicy pickle",
+      "A fried snack",
+      "A yogurt-based drink"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"biryani\"?",
+    "choices": [
+      "A spiced rice dish with meat or vegetables",
+      "A lentil soup",
+      "A flatbread",
+      "A dessert"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"tandoor\"?",
+    "choices": [
+      "A spice blend",
+      "A clay oven",
+      "A curry",
+      "A bread"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"chutney\"?",
+    "choices": [
+      "A rice cake",
+      "A fried snack",
+      "A sweet or spicy condiment made from fruit or vegetables",
+      "A tea"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"vindaloo\" known for?",
+    "choices": [
+      "Being sweet and mild",
+      "Being served cold",
+      "Being raw",
+      "Being very spicy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pho\" traditionally served with?",
+    "choices": [
+      "Rice noodles in broth",
+      "Wheat noodles stir-fried",
+      "Sticky rice",
+      "Bread"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pozole\"?",
+    "choices": [
+      "A tortilla chip",
+      "A Mexican hominy stew",
+      "A spicy salsa",
+      "A rice pudding"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"mole\" in Mexican cooking?",
+    "choices": [
+      "A raw fish dish",
+      "A corn drink",
+      "A rich sauce often made with chilies and chocolate",
+      "A type of taco"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"tamales\" wrapped in before steaming?",
+    "choices": [
+      "Paper",
+      "Cabbage leaves",
+      "Seaweed",
+      "Corn husks or banana leaves"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"elote\"?",
+    "choices": [
+      "Mexican grilled street corn",
+      "A bean dip",
+      "A tortilla soup",
+      "A chili pepper"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"horchata\"?",
+    "choices": [
+      "A spicy soup",
+      "A sweet rice or nut milk drink",
+      "A corn cake",
+      "A meat stew"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"churro\"?",
+    "choices": [
+      "A Mexican corn drink",
+      "A bean burrito",
+      "A fried dough pastry, often with cinnamon sugar",
+      "A cheese dip"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"dulce de leche\"?",
+    "choices": [
+      "A milk soup",
+      "A cheese",
+      "A rice pudding",
+      "Caramelized sweetened milk"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"chimichurri\"?",
+    "choices": [
+      "An Argentine herb sauce for grilled meat",
+      "A Mexican dessert",
+      "A Peruvian drink",
+      "A Chilean soup"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"empanadas\"?",
+    "choices": [
+      "Rice dishes",
+      "Stuffed, baked or fried pastries",
+      "Grilled meats",
+      "Cold soups"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is an \"arepa\"?",
+    "choices": [
+      "A cocktail",
+      "A Cuban sandwich",
+      "A cornmeal flatbread from Venezuela and Colombia",
+      "A rice dish"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is Brazil's national cocktail, made with cachaça and lime?",
+    "choices": [
+      "Mojito",
+      "Pisco sour",
+      "Margarita",
+      "Caipirinha"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the main spirit in a Pisco Sour?",
+    "choices": [
+      "Pisco",
+      "Rum",
+      "Tequila",
+      "Gin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"ceviche\" \"cooked\" in?",
+    "choices": [
+      "Vinegar only",
+      "Citrus juice",
+      "Hot oil",
+      "Salt water"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"poke,\" a dish from Hawaii?",
+    "choices": [
+      "Roast pork",
+      "Pineapple dessert",
+      "Diced raw fish salad",
+      "Taro paste"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"poi,\" a traditional Hawaiian food made from?",
+    "choices": [
+      "Coconut",
+      "Pineapple",
+      "Breadfruit only",
+      "Taro root"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"spam musubi,\" popular in Hawaii?",
+    "choices": [
+      "Spam on rice wrapped in seaweed",
+      "Spam soup",
+      "Spam pizza",
+      "Spam sandwich"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"haggis\" traditionally cooked in?",
+    "choices": [
+      "A pumpkin",
+      "A sheep's stomach",
+      "A clay pot",
+      "A banana leaf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"black pudding\"?",
+    "choices": [
+      "A chocolate dessert",
+      "A licorice candy",
+      "A blood sausage",
+      "A dark bread"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"Scotch egg\"?",
+    "choices": [
+      "A whisky-flavored egg",
+      "A pickled egg",
+      "An egg sandwich",
+      "A boiled egg wrapped in sausage meat and breadcrumbs"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"Yorkshire pudding\"?",
+    "choices": [
+      "A baked batter, usually served with roast beef",
+      "A sweet custard dessert",
+      "A meat pie",
+      "A bread pudding"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bangers and mash\"?",
+    "choices": [
+      "Fried fish and chips",
+      "Sausages and mashed potatoes",
+      "Beans on toast",
+      "Steak and fries"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"toad in the hole\"?",
+    "choices": [
+      "A frog dish",
+      "A fried egg in bread",
+      "Sausages baked in Yorkshire pudding batter",
+      "A meat pie"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"Cornish pasty\"?",
+    "choices": [
+      "A cream cake",
+      "A fish pie",
+      "A savory pancake",
+      "A baked pastry filled with beef and vegetables"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"shepherd's pie\" traditionally made with?",
+    "choices": [
+      "Lamb",
+      "Beef",
+      "Chicken",
+      "Pork"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"cottage pie\" traditionally made with?",
+    "choices": [
+      "Lamb",
+      "Beef",
+      "Fish",
+      "Chicken"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"spotted dick\"?",
+    "choices": [
+      "A sausage",
+      "A cheese",
+      "A British steamed pudding with dried fruit",
+      "A fried bread"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"Eton mess\"?",
+    "choices": [
+      "A meat stew",
+      "A fish dish",
+      "A trifle with jelly",
+      "Strawberries, cream and meringue"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"trifle\"?",
+    "choices": [
+      "A layered dessert of sponge, custard, fruit and cream",
+      "A fruit cake",
+      "A meat pie",
+      "A cream cheese spread"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pavlova,\" named after a Russian ballerina?",
+    "choices": [
+      "A chocolate cake",
+      "A meringue dessert topped with cream and fruit",
+      "A savory pie",
+      "A frozen custard"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"lamingtons\"?",
+    "choices": [
+      "Meat pies",
+      "Fried fish cakes",
+      "Sponge cake squares coated in chocolate and coconut",
+      "Fruit scones"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"Anzac biscuit\" mainly made from?",
+    "choices": [
+      "Chocolate and nuts",
+      "Cheese and herbs",
+      "Rice and coconut",
+      "Oats and golden syrup"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pierogi\" sometimes filled with, in its classic Polish form?",
+    "choices": [
+      "Potato and cheese",
+      "Chocolate",
+      "Rice and beans",
+      "Fish and chips"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"goulash\" seasoned heavily with?",
+    "choices": [
+      "Curry powder",
+      "Paprika",
+      "Cinnamon",
+      "Oregano"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"schnitzel\"?",
+    "choices": [
+      "A sausage",
+      "A dumpling",
+      "A breaded, fried cutlet",
+      "A cake"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"strudel\"?",
+    "choices": [
+      "A sausage",
+      "A beer",
+      "A cheese",
+      "A layered pastry often filled with apple"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"Sachertorte\"?",
+    "choices": [
+      "A Viennese chocolate cake",
+      "A German sausage",
+      "A Swiss cheese",
+      "An Austrian bread"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"raclette\"?",
+    "choices": [
+      "A French bread",
+      "A Swiss cheese melted and scraped onto food",
+      "A German sausage",
+      "An Italian soup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"ratatouille\"?",
+    "choices": [
+      "A rat-shaped cake",
+      "A cheese dish",
+      "A French vegetable stew",
+      "A fish soup"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bouillabaisse\"?",
+    "choices": [
+      "A beef stew",
+      "A pastry",
+      "A cheese soufflé",
+      "A Provençal fish stew"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which French city is bouillabaisse most associated with?",
+    "choices": [
+      "Marseille",
+      "Paris",
+      "Lyon",
+      "Bordeaux"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"coq au vin\"?",
+    "choices": [
+      "Beef in beer",
+      "Chicken braised in wine",
+      "Duck with oranges",
+      "Fish in butter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"boeuf bourguignon\"?",
+    "choices": [
+      "Beef tartare",
+      "A beef sandwich",
+      "Beef stewed in red wine",
+      "Roast beef with gravy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"quiche\"?",
+    "choices": [
+      "A sweet cake",
+      "A cold soup",
+      "A meat pie with no eggs",
+      "A savory egg-and-cream tart"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"crème brûlée\" known for?",
+    "choices": [
+      "Its caramelized sugar crust",
+      "Its chocolate center",
+      "Being frozen",
+      "Being served flaming"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is a \"soufflé\" known for?",
+    "choices": [
+      "Being frozen",
+      "Rising high in the oven",
+      "Being raw",
+      "Being fried"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"macarons\"?",
+    "choices": [
+      "Coconut cookies",
+      "Pasta shells",
+      "Almond meringue sandwich cookies",
+      "Cheese puffs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pain au chocolat\"?",
+    "choices": [
+      "A chocolate cake",
+      "Hot chocolate",
+      "A chocolate bread pudding",
+      "A chocolate-filled pastry"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"profiterole\"?",
+    "choices": [
+      "A cream-filled choux pastry ball",
+      "A meat pie",
+      "A fruit tart",
+      "A sponge cake"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"risotto\" known for?",
+    "choices": [
+      "Being fried crisp",
+      "Its creamy texture from slowly stirring in broth",
+      "Being served cold",
+      "Being raw"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"osso buco\"?",
+    "choices": [
+      "A pasta shape",
+      "A cheese",
+      "Braised veal shanks",
+      "A dessert"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bruschetta\"?",
+    "choices": [
+      "A pasta sauce",
+      "A pizza type",
+      "A cheese",
+      "Grilled bread topped with tomatoes and garlic"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"panna cotta\"?",
+    "choices": [
+      "A set cream dessert",
+      "A pasta dish",
+      "A bread",
+      "A cured ham"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"cannoli\"?",
+    "choices": [
+      "Stuffed pasta",
+      "Fried pastry tubes filled with sweet ricotta",
+      "A rice ball",
+      "A cured meat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"arancini\"?",
+    "choices": [
+      "Orange sweets",
+      "Pasta shells",
+      "Fried stuffed rice balls",
+      "Almond cookies"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pesto\" traditionally ground with?",
+    "choices": [
+      "A blender",
+      "A grater",
+      "A food mill",
+      "A mortar and pestle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"affogato\"?",
+    "choices": [
+      "Espresso poured over ice cream",
+      "Iced tea",
+      "A cream pastry",
+      "Hot chocolate"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"limoncello\"?",
+    "choices": [
+      "A lemon cake",
+      "An Italian lemon liqueur",
+      "A lemon pasta",
+      "A lemon soda"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"prosecco\"?",
+    "choices": [
+      "A cured meat",
+      "A cheese",
+      "An Italian sparkling wine",
+      "A pasta"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"sangria\"?",
+    "choices": [
+      "A spicy soup",
+      "A bean stew",
+      "A cheese plate",
+      "A Spanish punch of wine and chopped fruit"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"chorizo\"?",
+    "choices": [
+      "A spicy pork sausage",
+      "A cheese",
+      "A bread",
+      "A fish stew"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"manchego\"?",
+    "choices": [
+      "A sausage",
+      "A Spanish sheep's milk cheese",
+      "A pastry",
+      "A dance"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"jamón ibérico\"?",
+    "choices": [
+      "A seafood stew",
+      "A bean soup",
+      "A Spanish cured ham",
+      "A sweet bread"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pastel de nata\"?",
+    "choices": [
+      "A cod dish",
+      "A sweet bread",
+      "A cheese",
+      "A Portuguese custard tart"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bacalhau,\" much loved in Portugal?",
+    "choices": [
+      "Salted cod",
+      "Grilled sardines",
+      "Spicy sausage",
+      "Custard tart"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"smørrebrød\"?",
+    "choices": [
+      "A Danish pastry",
+      "A Danish open-faced sandwich",
+      "A cheese",
+      "A herring dish"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"gravlax\"?",
+    "choices": [
+      "Smoked herring",
+      "Reindeer stew",
+      "Cured salmon",
+      "Rye bread"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"borscht\"'s home country most commonly said to be?",
+    "choices": [
+      "Poland",
+      "Germany",
+      "Finland",
+      "Ukraine"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"blini\"?",
+    "choices": [
+      "Small Russian pancakes",
+      "Dumplings",
+      "Soup",
+      "Pickled herring"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"pelmeni\"?",
+    "choices": [
+      "Russian pancakes",
+      "Russian dumplings",
+      "A beet soup",
+      "A sweet bread"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"khachapuri\"?",
+    "choices": [
+      "Armenian stew",
+      "Turkish coffee",
+      "Georgian cheese-filled bread",
+      "Greek pastry"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"dolma\"?",
+    "choices": [
+      "A sweet pastry",
+      "A grilled kebab",
+      "A yogurt drink",
+      "Stuffed vegetables or grape leaves"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"baba ganoush\"'s cousin made from chickpeas?",
+    "choices": [
+      "Hummus",
+      "Tzatziki",
+      "Falafel",
+      "Tahini"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"kofta\"?",
+    "choices": [
+      "A rice pudding",
+      "Spiced ground-meat balls or patties",
+      "A bread",
+      "A drink"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"doner kebab\" cooked on?",
+    "choices": [
+      "A charcoal grill",
+      "A frying pan",
+      "A vertical rotating spit",
+      "In a clay pot"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"Turkish delight\" also called?",
+    "choices": [
+      "Halva",
+      "Baklava",
+      "Kunefe",
+      "Lokum"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"halva\" usually made from?",
+    "choices": [
+      "Sesame paste (tahini) or semolina",
+      "Chocolate",
+      "Rice",
+      "Corn"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"injera\"?",
+    "choices": [
+      "An Ethiopian coffee",
+      "A spongy Ethiopian flatbread",
+      "A spicy stew",
+      "A grain"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What grain is Ethiopian injera traditionally made from?",
+    "choices": [
+      "Rice",
+      "Wheat",
+      "Teff",
+      "Corn"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"bobotie,\" a national dish of South Africa?",
+    "choices": [
+      "A grilled sausage",
+      "A seafood stew",
+      "A corn porridge",
+      "A spiced minced-meat bake with an egg topping"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"biltong\"?",
+    "choices": [
+      "South African dried, cured meat",
+      "A fried dough",
+      "A fruit drink",
+      "A cornmeal porridge"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"fufu\"?",
+    "choices": [
+      "A spicy soup",
+      "A dough-like staple made from starchy foods like cassava",
+      "A grilled fish",
+      "A drink"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the name of the Spanish rice paella's crispy, toasted bottom layer?",
+    "choices": [
+      "Sofrito",
+      "Tahdig",
+      "Socarrat",
+      "Pegao"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the name of the crispy rice at the bottom of a pot in Persian cooking?",
+    "choices": [
+      "Socarrat",
+      "Nurungji",
+      "Okoge",
+      "Tahdig"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Japanese fish can be deadly if not prepared by a licensed chef?",
+    "choices": [
+      "Fugu (pufferfish)",
+      "Unagi (eel)",
+      "Maguro (tuna)",
+      "Saba (mackerel)"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"kombu\" used for in Japanese cooking?",
+    "choices": [
+      "Wrapping sushi",
+      "Making dashi broth",
+      "Sweetening desserts",
+      "Pickling ginger"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What dried, smoked fish shavings are used to make dashi?",
+    "choices": [
+      "Niboshi only",
+      "Anchovy paste",
+      "Katsuobushi (bonito flakes)",
+      "Smoked salmon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which French cheese is made in caves and is one of the \"big three\" blue cheeses with Gorgonzola and Stilton?",
+    "choices": [
+      "Camembert",
+      "Comté",
+      "Reblochon",
+      "Roquefort"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the hard, nutty cheese from Switzerland used in fondue along with Emmental?",
+    "choices": [
+      "Gruyère",
+      "Cheddar",
+      "Parmesan",
+      "Edam"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What mold gives blue cheese its veins?",
+    "choices": [
+      "Aspergillus",
+      "Penicillium",
+      "Rhizopus",
+      "Botrytis"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the \"noble rot\" mold that sweetens some dessert wines?",
+    "choices": [
+      "Penicillium roqueforti",
+      "Aspergillus oryzae",
+      "Botrytis cinerea",
+      "Saccharomyces"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which fungus, called koji, is used to make sake, soy sauce and miso?",
+    "choices": [
+      "Penicillium roqueforti",
+      "Botrytis cinerea",
+      "Candida",
+      "Aspergillus oryzae"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which chemical reaction browns seared meat and toasted bread?",
+    "choices": [
+      "Maillard reaction",
+      "Caramelization",
+      "Fermentation",
+      "Oxidation"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the process of cooking food sealed in a bag in a precise water bath called?",
+    "choices": [
+      "Confit",
+      "Sous vide",
+      "Flambé",
+      "Braising"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which French \"mother sauce\" is made with milk and a white roux?",
+    "choices": [
+      "Velouté",
+      "Espagnole",
+      "Béchamel",
+      "Hollandaise"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which sauce, made of egg yolks, butter and lemon, tops eggs Benedict?",
+    "choices": [
+      "Béarnaise",
+      "Béchamel",
+      "Aioli",
+      "Hollandaise"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Béarnaise sauce is flavored mainly with which herb?",
+    "choices": [
+      "Tarragon",
+      "Basil",
+      "Thyme",
+      "Dill"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Who is often called the father of modern French cuisine, codifying it in the early 1900s?",
+    "choices": [
+      "Paul Bocuse",
+      "Auguste Escoffier",
+      "Julia Child",
+      "Marie-Antoine Carême"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which American chef wrote \"Mastering the Art of French Cooking\"?",
+    "choices": [
+      "James Beard",
+      "Alice Waters",
+      "Julia Child",
+      "Martha Stewart"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is a \"brigade de cuisine\" system used for?",
+    "choices": [
+      "Grading restaurants",
+      "Cutting vegetables",
+      "Pairing wine",
+      "Organizing kitchen staff by role"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "In a professional kitchen, what is the \"sous-chef\"?",
+    "choices": [
+      "The second in command",
+      "The pastry chef",
+      "The dishwasher",
+      "The sauce chef"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"mise en place\"?",
+    "choices": [
+      "A French dessert",
+      "Having all ingredients prepped and in place before cooking",
+      "A table setting",
+      "A wine pairing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"chiffonade\"?",
+    "choices": [
+      "A dessert",
+      "A kind of chiffon cake",
+      "Cutting leafy herbs into thin ribbons",
+      "A meat sauce"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"julienne\"?",
+    "choices": [
+      "A soup",
+      "A dessert",
+      "A sauce",
+      "Cutting food into thin matchsticks"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What does \"al dente\" mean when cooking pasta?",
+    "choices": [
+      "Firm to the bite",
+      "Very soft",
+      "Cooked in oil",
+      "Served cold"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What does \"blanching\" vegetables mean?",
+    "choices": [
+      "Frying in butter",
+      "Briefly boiling, then plunging in ice water",
+      "Roasting until black",
+      "Pickling overnight"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"deglazing\" a pan?",
+    "choices": [
+      "Cleaning it with soap",
+      "Coating it with oil",
+      "Adding liquid to lift browned bits for a sauce",
+      "Heating it empty"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Indian spice blend, typically with five whole spices, is common in Bengali cooking?",
+    "choices": [
+      "Garam masala",
+      "Chaat masala",
+      "Ras el hanout",
+      "Panch phoron"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which North African spice blend's name means \"head of the shop\"?",
+    "choices": [
+      "Ras el hanout",
+      "Za'atar",
+      "Baharat",
+      "Dukkah"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Middle Eastern spice blend combines thyme, sumac and sesame seeds?",
+    "choices": [
+      "Dukkah",
+      "Za'atar",
+      "Ras el hanout",
+      "Baharat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What tart, deep-red spice is ground from berries and used in fattoush?",
+    "choices": [
+      "Paprika",
+      "Saffron",
+      "Sumac",
+      "Annatto"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which seed gives a natural orange-red color to many foods, including some cheeses?",
+    "choices": [
+      "Saffron",
+      "Paprika",
+      "Turmeric",
+      "Annatto"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Chinese \"five-spice\" ingredient is NOT one of the usual five: star anise, cloves, cinnamon, Sichuan pepper, fennel?",
+    "choices": [
+      "Cumin",
+      "Star anise",
+      "Cloves",
+      "Fennel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What Japanese citrus fruit is prized for its fragrant zest?",
+    "choices": [
+      "Sudachi only",
+      "Yuzu",
+      "Kumquat",
+      "Calamansi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"kimchi\" traditionally fermented in?",
+    "choices": [
+      "Wooden barrels",
+      "Glass bottles",
+      "Earthenware jars (onggi)",
+      "Plastic bags"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the Korean fermented soybean paste, similar to miso, called?",
+    "choices": [
+      "Gochujang",
+      "Ssamjang",
+      "Kochukaru",
+      "Doenjang"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"natto\"?",
+    "choices": [
+      "Fermented soybeans with a sticky texture",
+      "Seaweed paste",
+      "Pickled plum",
+      "Fish roe"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"umeboshi\"?",
+    "choices": [
+      "Rice wine",
+      "Pickled Japanese plum",
+      "Fermented soy",
+      "Seaweed snack"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is the Italian cured pork cheek used in traditional carbonara?",
+    "choices": [
+      "Pancetta",
+      "Prosciutto",
+      "Guanciale",
+      "Speck"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Italian region is the home of Parmigiano-Reggiano, prosciutto di Parma and balsamic vinegar?",
+    "choices": [
+      "Tuscany",
+      "Lombardy",
+      "Piedmont",
+      "Emilia-Romagna"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Italian city is the home of traditional balsamic vinegar?",
+    "choices": [
+      "Modena",
+      "Bologna",
+      "Parma",
+      "Turin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which Italian city is famous for the meat sauce known abroad as \"bolognese\"?",
+    "choices": [
+      "Naples",
+      "Bologna",
+      "Rome",
+      "Milan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the Neapolitan pizza oven traditionally fueled by?",
+    "choices": [
+      "Gas",
+      "Coal",
+      "Wood",
+      "Electricity"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which mushroom, prized and expensive, is often found by trained pigs or dogs?",
+    "choices": [
+      "Morel",
+      "Chanterelle",
+      "Porcini",
+      "Truffle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Italian region is most famous for white truffles?",
+    "choices": [
+      "Piedmont (Alba)",
+      "Sicily",
+      "Puglia",
+      "Veneto"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"beluga\" in the food world?",
+    "choices": [
+      "A cheese",
+      "A prized type of caviar",
+      "A melon",
+      "A chocolate"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is \"foie gras\"?",
+    "choices": [
+      "Truffle paste",
+      "Fish roe",
+      "Fattened duck or goose liver",
+      "Snail butter"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What are \"escargots\"?",
+    "choices": [
+      "Frog legs",
+      "Oysters",
+      "Mushrooms",
+      "Snails"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"tempering\" chocolate?",
+    "choices": [
+      "Mixing it with milk",
+      "Heating and cooling it to make it glossy and snappy",
+      "Freezing it",
+      "Adding salt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which country is the world's largest producer of cocoa beans?",
+    "choices": [
+      "Ghana",
+      "Brazil",
+      "Ivory Coast",
+      "Indonesia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "In which country is coffee believed to have been first discovered?",
+    "choices": [
+      "Yemen",
+      "Brazil",
+      "Turkey",
+      "Ethiopia"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"kopi luwak\"?",
+    "choices": [
+      "Coffee made from beans eaten and passed by civets",
+      "A Vietnamese iced coffee",
+      "A spiced Turkish coffee",
+      "A Hawaiian coffee"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Hawaiian coffee is famous and grown on the Big Island?",
+    "choices": [
+      "Maui Gold",
+      "Kona",
+      "Blue Mountain",
+      "Waimea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Jamaican coffee is one of the most expensive in the world?",
+    "choices": [
+      "Kona",
+      "Arabica Gold",
+      "Blue Mountain",
+      "Yirgacheffe"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which tea is semi-oxidized, between green and black tea?",
+    "choices": [
+      "Matcha",
+      "Earl Grey",
+      "Assam",
+      "Oolong"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Indian tea region is known as the \"Champagne of teas\"?",
+    "choices": [
+      "Darjeeling",
+      "Assam",
+      "Nilgiri",
+      "Kerala"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What South African red \"tea\" is made from a shrub, not tea leaves?",
+    "choices": [
+      "Chamomile",
+      "Rooibos",
+      "Yerba mate",
+      "Hibiscus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"yerba mate\" traditionally sipped through?",
+    "choices": [
+      "A bamboo straw",
+      "A ceramic spout",
+      "A metal straw called a bombilla",
+      "A cup only"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which spirit is made from fermented sugarcane juice and is used in a caipirinha?",
+    "choices": [
+      "Rum",
+      "Pisco",
+      "Mezcal",
+      "Cachaça"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which spirit is distilled from wine and comes in VS, VSOP and XO grades?",
+    "choices": [
+      "Cognac",
+      "Whisky",
+      "Gin",
+      "Rum"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which French region gives its name to an apple brandy?",
+    "choices": [
+      "Armagnac",
+      "Calvados",
+      "Cognac",
+      "Champagne"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What is \"mezcal\" made from?",
+    "choices": [
+      "Sugarcane",
+      "Potatoes",
+      "Agave",
+      "Rice"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "Which Italian bitter red aperitif is used in a Negroni?",
+    "choices": [
+      "Aperol",
+      "Limoncello",
+      "Amaretto",
+      "Campari"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "What three ingredients make a classic Negroni?",
+    "choices": [
+      "Gin, Campari and sweet vermouth",
+      "Rum, lime and mint",
+      "Vodka, coffee liqueur and cream",
+      "Tequila, lime and orange liqueur"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "What is the classic garnish in a martini?",
+    "choices": [
+      "Cherry",
+      "Olive or lemon twist",
+      "Mint sprig",
+      "Orange slice"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which cocktail is made of vodka, ginger beer and lime, served in a copper mug?",
+    "choices": [
+      "Dark 'n' Stormy",
+      "Cosmopolitan",
+      "Moscow Mule",
+      "Bloody Mary"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which cocktail contains vodka and tomato juice?",
+    "choices": [
+      "Screwdriver",
+      "Cosmopolitan",
+      "Sea Breeze",
+      "Bloody Mary"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which cocktail is vodka and orange juice?",
+    "choices": [
+      "Screwdriver",
+      "Tequila Sunrise",
+      "Mimosa",
+      "Bellini"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "medium",
+    "prompt": "Which brunch cocktail mixes champagne and orange juice?",
+    "choices": [
+      "Bellini",
+      "Mimosa",
+      "Kir Royale",
+      "Spritz"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Food",
+    "difficulty": "hard",
+    "prompt": "The Bellini cocktail, invented in Venice, is made with prosecco and which fruit?",
+    "choices": [
+      "Strawberry",
+      "Orange",
+      "Peach",
+      "Raspberry"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
