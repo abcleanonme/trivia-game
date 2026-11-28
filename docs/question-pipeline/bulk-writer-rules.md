@@ -46,10 +46,12 @@ categories that already have lots of hard questions get new easy and medium only
 ## Lessons from review
 
 - Space batch 1 (reviewer): don't label as easy what a casual adult wouldn't know (meteoroid, zenith, agency acronyms). No distractor that is also technically true. No two questions in a batch where one prompt gives away the other's answer, and no same-fact pairs inside a batch. Skip giveaways where the answer is in the prompt.
+- Human Body batch 1 (reviewer): medical terms and "who discovered" facts collide with OpenTDB most, so check them hardest (the checker now prints WARN lines for same-answer matches). Specialist anatomy (villi, cilia, SA node, rods/cones) is hard, not medium.
 
 ## Batch log
 
 | Date | PR | Category | Added (easy/medium/hard) | Category total after |
 |---|---|---|---|---|
 | 2026-11-28 | #38 | Space | 280 drafted; reviewed: 265 kept (80/132/53) | 341 |
-| 2026-11-28 | #38 | Human Body | 255 (88/122/45), unreviewed | 332 |
+| 2026-11-28 | #38 | Human Body | 255 drafted; reviewed: 232 kept (85/82/65) | 309 |
+| 2026-11-28 | #38 | Words | 249, unreviewed | 328 |

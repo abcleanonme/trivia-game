@@ -24,6 +24,8 @@ STOP = set("the a an of in on to is was which what who whose whom where when how
            "for by with from and or as at this that these those its it be are were has have had his her "
            "their called known name named famous most first one".split())
 
+GENERIC = set("word words language languages english spanish french german latin greek means meaning called which planet country first person world famous where there about".split())
+
 def bulk_path(cat): return RES / f"bulk-{cat.lower().replace(' ', '-')}.json"
 
 def load(p):
@@ -73,6 +75,14 @@ def check(batch, existing):
                 for other in by_answer.get(a, []):
                     if w and other and len(w & other) / min(len(w), len(other)) >= 0.6:
                         why.append("likely same fact (same answer, similar wording)"); break
+                else:
+                    # Same answer and a shared topic word: maybe the same fact
+                    # asked another way ("Who discovered penicillin?"). Printed
+                    # as WARN for a human look; not rejected.
+                    for other in by_answer.get(a, []):
+                        shared = {x for x in w & other if len(x) > 4 and x not in GENERIC}
+                        if len(a) > 3 and shared:
+                            print("WARN same answer + shared word", sorted(shared), "|", q["prompt"]); break
         if why: bad.append((q, why))
         else:
             good.append(q); exact.add(key(q)); w, a = fact(q); by_answer[a].append(w)
