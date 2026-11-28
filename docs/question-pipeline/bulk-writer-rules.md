@@ -49,6 +49,8 @@ categories that already have lots of hard questions get new easy and medium only
 - Human Body batch 1 (reviewer): medical terms and "who discovered" facts collide with OpenTDB most, so check them hardest (the checker now prints WARN lines for same-answer matches). Specialist anatomy (villi, cilia, SA node, rods/cones) is hard, not medium.
 - Words batch 1 (reviewer): famous "hard" facts (Rosetta Stone, runes, Norman Conquest, Webster) are medium. Watch for distractors that are also valid answers ("cactuses").
 
+- Holidays and Food batch 1 (reviewer): the biggest loss was giveaways ("main ingredient in apple crumble", "Which holiday honors fathers"). "Main ingredient in X" works only when X doesn't name it; the checker now prints a WARN when an answer word appears in the prompt. Fuzzy repeats of bank/event facts (Eid al-Fitr, Seder, Bastille Day) also slip past the word-overlap check, so search the bank for the answer before keeping a question.
+
 ## Batch log
 
 | Date | PR | Category | Added (easy/medium/hard) | Category total after |
@@ -56,5 +58,6 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Space | 280 drafted; reviewed: 265 kept (80/132/53) | 341 |
 | 2026-11-28 | #38 | Human Body | 255 drafted; reviewed: 232 kept (85/82/65) | 309 |
 | 2026-11-28 | #38 | Words | 247 drafted; reviewed: 233 kept (85/118/30) | 312 |
-| 2026-11-28 | #38 | Holidays | 234 (98/100/36), unreviewed | 313 |
-| 2026-11-28 | #38 | Food | 306 (94/159/53), unreviewed | 386 |
+| 2026-11-28 | #38 | Holidays | 234 drafted; reviewed: 195 kept (61/95/39) | 274 |
+| 2026-11-28 | #38 | Food | 306 drafted; reviewed: 279 kept (76/164/39) | 359 |
+| 2026-11-28 | #38 | Brands | 267, unreviewed | 347 |

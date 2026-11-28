@@ -83,6 +83,12 @@ def check(batch, existing):
                         shared = {x for x in w & other if len(x) > 4 and x not in GENERIC}
                         if len(a) > 3 and shared:
                             print("WARN same answer + shared word", sorted(shared), "|", q["prompt"]); break
+        if not why:
+            # Giveaway: a word of the right answer appears in the prompt.
+            pw = set(norm(q["prompt"]))
+            aw = {x for x in norm(q["choices"][q["correctIndex"]]) if len(x) > 3 and x not in STOP}
+            if aw & pw:
+                print("WARN giveaway? answer word in prompt", sorted(aw & pw), "|", q["prompt"])
         if why: bad.append((q, why))
         else:
             good.append(q); exact.add(key(q)); w, a = fact(q); by_answer[a].append(w)
