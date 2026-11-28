@@ -3,17 +3,21 @@ import TriviaKit
 
 // MARK: Leaderboards
 
-/// Friends-only rankings: today's Daily first, then lifetime stats.
+/// Friends-only rankings for lifetime stats. The Daily and Weekly boards
+/// live on their own tabs.
 struct FriendBoardsView: View {
     @Environment(GameCenter.self) private var gameCenter
-    @SceneStorage("friends.board") private var board: FriendBoard = .daily
+    @SceneStorage("friends.board") private var stored: FriendBoard = .streak
+
+    /// Older builds could remember the Daily board here.
+    private var board: FriendBoard { FriendBoard.lifetime.contains(stored) ? stored : .streak }
 
     var body: some View {
         VStack(alignment: .leading, spacing: Space.m) {
             FlowLayout(spacing: 6) {
-                ForEach(FriendBoard.allCases) { b in
+                ForEach(FriendBoard.lifetime) { b in
                     let on = b == board
-                    Button { board = b } label: {
+                    Button { stored = b } label: {
                         Label(b.shortTitle, systemImage: b.systemImage)
                             .labelStyle(CompactLabelStyle())
                             .font(.footnote.weight(.bold))
@@ -33,13 +37,22 @@ struct FriendBoardsView: View {
             }
             .foregroundStyle(Theme.ink)
 
-            content
+            BoardContent(state: gameCenter.boardState(board), board: board,
+                         emptyMessage: "No friends on this board yet. Challenge someone, and they'll show up once they play.")
         }
         .task(id: board) { await gameCenter.loadBoard(board) }
     }
+}
 
-    @ViewBuilder private var content: some View {
-        switch gameCenter.boards[board] {
+/// A loaded board's rows, or its loading, error or empty state.
+struct BoardContent: View {
+    let state: BoardState?
+    let board: FriendBoard
+    /// Shown when no friends have a score yet.
+    let emptyMessage: String
+
+    var body: some View {
+        switch state {
         case nil, .loading?:
             ProgressView().frame(maxWidth: .infinity).padding(.vertical, Space.xl)
         case .failed(let message)?:
@@ -55,9 +68,7 @@ struct FriendBoardsView: View {
                     if let me = entries.first(where: \.isMe) {
                         Text("You: \(board.format(me.value))").font(.headline)
                     }
-                    Text(board.isDaily
-                         ? "None of your friends have posted today's Daily yet. Play it and share your card to get them going."
-                         : "No friends on this board yet. Challenge someone, and they'll show up once they play.")
+                    Text(emptyMessage)
                         .font(.subheadline)
                         .foregroundStyle(Theme.muted)
                         .fixedSize(horizontal: false, vertical: true)
@@ -73,7 +84,7 @@ struct FriendBoardsView: View {
     }
 }
 
-private struct BoardRow: View {
+struct BoardRow: View {
     let entry: BoardEntry
     let board: FriendBoard
 
@@ -126,6 +137,8 @@ private struct BoardRow: View {
 /// head-to-head, and the latest finished games.
 struct FriendsListView: View {
     @Environment(GameCenter.self) private var gameCenter
+    @State private var removing: Friend?
+    @State private var showingRemoved = false
 
     var body: some View {
         let overall = gameCenter.history.overall
@@ -139,6 +152,8 @@ struct FriendsListView: View {
                     .init(label: "Best", value: overall.bestScore.formatted(), systemImage: "star.fill"),
                 ])
             }
+
+            addFriendButton
 
             if gameCenter.friendsAccess == .notDetermined {
                 findFriendsCard
@@ -161,6 +176,34 @@ struct FriendsListView: View {
                             FriendRow(friend: friend)
                         }
                         .buttonStyle(.plain)
+                        .contextMenu {
+                            Button("Challenge", systemImage: "bolt.fill") { gameCenter.challenge(friendID: friend.id) }
+                            Button("Remove friend", systemImage: "person.badge.minus", role: .destructive) {
+                                removing = friend
+                            }
+                        }
+                        .accessibilityAction(named: "Remove friend") { removing = friend }
+                    }
+                }
+            }
+
+            let removed = gameCenter.removedFriends
+            if !removed.isEmpty {
+                VStack(alignment: .leading, spacing: Space.s) {
+                    CollapsibleHeader(title: "Removed friends", count: removed.count, isOpen: $showingRemoved)
+                    if showingRemoved {
+                        DividedCard(removed) { friend in
+                            HStack(spacing: Space.m) {
+                                PlayerBadge(name: friend.name, size: 32)
+                                Text(friend.name).font(.headline).lineLimit(1)
+                                Spacer(minLength: Space.s)
+                                Button("Restore") { gameCenter.restoreFriend(friend.id) }
+                                    .font(.subheadline.bold())
+                                    .accessibilityLabel("Restore \(friend.name)")
+                            }
+                            .foregroundStyle(Theme.ink)
+                            .padding(.vertical, 10)
+                        }
                     }
                 }
             }
@@ -197,6 +240,24 @@ struct FriendsListView: View {
         }
     }
 
+    private var addFriendButton: some View {
+        Button { gameCenter.addFriend() } label: {
+            Label("Add friend", systemImage: "person.badge.plus")
+                .font(.headline)
+                .frame(maxWidth: .infinity, minHeight: 48)
+        }
+        .buttonStyle(.chunky(fill: Theme.accent, foreground: .white, capsule: true))
+        .accessibilityHint("Send a Game Center friend request by name, phone number or email")
+        .confirmationDialog(removing.map { "Remove \($0.name)?" } ?? "",
+                            isPresented: Binding(get: { removing != nil }, set: { if !$0 { removing = nil } }),
+                            titleVisibility: .visible,
+                            presenting: removing) { friend in
+            Button("Remove friend", role: .destructive) { gameCenter.removeFriend(friend.id) }
+        } message: { _ in
+            Text(removeFriendMessage)
+        }
+    }
+
     private var findFriendsCard: some View {
         HStack(alignment: .top, spacing: Space.m) {
             Image(systemName: "person.2.badge.plus")
@@ -222,6 +283,9 @@ struct FriendsListView: View {
         .card()
     }
 }
+
+/// Game Center doesn't let apps unfriend anyone, so say what removing does.
+private let removeFriendMessage = "They come off your friends list and friend pickers in Quizio. Your record stays, and you can restore them from the bottom of the list. To unfriend them in Game Center too, go to Settings › Game Center › Friends."
 
 private func winRate(_ s: HeadToHeadStats) -> String {
     guard s.played > 0 else { return "–" }
@@ -372,7 +436,9 @@ struct FriendDetailView: View {
     let friend: Friend
 
     @Environment(GameCenter.self) private var gameCenter
+    @Environment(\.dismiss) private var dismiss
     @State private var editingRules = false
+    @State private var confirmingRemove = false
 
     var body: some View {
         let stats = gameCenter.history.stats(against: friend.id)
@@ -425,6 +491,30 @@ struct FriendDetailView: View {
         .navigationTitle(friend.name)
         .navigationBarTitleDisplayMode(.inline)
         .toolbar(.visible, for: .navigationBar)
+        .toolbar {
+            ToolbarItem(placement: .primaryAction) {
+                Menu {
+                    if gameCenter.tidy.isHidden(friend.id) {
+                        Button("Restore friend", systemImage: "person.badge.plus") { gameCenter.restoreFriend(friend.id) }
+                    } else {
+                        Button("Remove friend", systemImage: "person.badge.minus", role: .destructive) {
+                            confirmingRemove = true
+                        }
+                    }
+                } label: {
+                    Image(systemName: "ellipsis.circle")
+                }
+                .accessibilityLabel("More")
+            }
+        }
+        .confirmationDialog("Remove \(friend.name)?", isPresented: $confirmingRemove, titleVisibility: .visible) {
+            Button("Remove friend", role: .destructive) {
+                gameCenter.removeFriend(friend.id)
+                dismiss()
+            }
+        } message: {
+            Text(removeFriendMessage)
+        }
         .sheet(isPresented: $editingRules) {
             ChallengeSetupSheet(startTitle: "Challenge \(friend.name)") {
                 gameCenter.challenge(friendID: friend.id)
@@ -496,8 +586,6 @@ struct ChallengeSetupSheet: View {
     @Environment(PlayerStore.self) private var store
     @Environment(\.dismiss) private var dismiss
 
-    private static let mixed = "Mixed"
-
     var body: some View {
         @Bindable var gameCenter = gameCenter
         NavigationStack {
@@ -544,11 +632,12 @@ struct ChallengeSetupSheet: View {
                     .card()
 
                     VStack(alignment: .leading, spacing: Space.s) {
-                        SectionLabel("Category")
-                        OptionRow(label: "Topic", options: [Self.mixed] + store.bank.categories,
-                                  selection: Binding(get: { gameCenter.nextSetup.category ?? Self.mixed },
-                                                     set: { gameCenter.nextSetup.category = $0 == Self.mixed ? nil : $0 }),
-                                  title: \.self, inverted: true)
+                        SectionLabel("Categories")
+                        Text("Pick as many as you like, or Mixed for everything.")
+                            .font(.caption)
+                            .foregroundStyle(Theme.muted)
+                        CategoryChips(categories: store.bank.playableCategories,
+                                      selection: $gameCenter.nextSetup.categories)
                     }
                     .padding(Theme.cardPadding)
                     .card()
