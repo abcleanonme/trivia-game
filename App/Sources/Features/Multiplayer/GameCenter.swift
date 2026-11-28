@@ -181,6 +181,7 @@ final class GameCenter: NSObject {
         }
         super.init()
         store.onRoundRecorded = { [weak self] kind in self?.postScores(after: kind) }
+        store.onAchievementsChanged = { [weak self] in self?.reportAchievements() }
         if demo { loadDemo() }
     }
 
@@ -216,6 +217,7 @@ final class GameCenter: NSObject {
                 listening = true
             }
             Task { await refresh() }
+            reportAchievements()
         } else {
             auth = .signedOut
         }
@@ -326,8 +328,11 @@ final class GameCenter: NSObject {
             if !isGroup, let outcome, let opponentID = item.opponentID, let data,
                data.isContested(between: me, and: opponentID) {
                 // Both dedupe by match ID, so seeing the match again is a no-op.
+                let margin = data.turn(for: me).flatMap { mine in
+                    data.turn(for: opponentID).map { abs(mine.points - $0.points) }
+                }
                 store.recordMatch(outcome, against: opponentID, name: name,
-                                  matchID: match.matchID, at: updated)
+                                  matchID: match.matchID, at: updated, margin: margin)
                 addToHistory(ChallengeGame(matchID: match.matchID, data: data, me: me,
                                            opponentID: opponentID, opponentName: name,
                                            outcome: outcome, playedAt: updated))

@@ -16,6 +16,7 @@ public struct RoundRewards: Equatable, Sendable {
     public var eventSparks = 0
     public var eventCompleted: WeeklyEvent?
     public var newStamps: [Stamp] = []
+    public var newAchievements: [Achievement] = []
     public var unlocked: [Cosmetic] = []
     public var daily: DailyRecord?
     public var streakChange: DailyStreak.Change?
@@ -27,11 +28,13 @@ public struct RoundRewards: Equatable, Sendable {
     }
 
     public var bonusSparks: Int {
-        dailyBonus + eventSparks + levelUps.reduce(0) { $0 + $1.sparks }
+        dailyBonus + eventSparks + levelUps.reduce(0) { $0 + $1.sparks } + achievementSparks
     }
 
+    public var achievementSparks: Int { newAchievements.reduce(0) { $0 + $1.sparks } }
+
     public var isEmpty: Bool {
-        bonusSparks == 0 && newStamps.isEmpty && unlocked.isEmpty && daily == nil
+        bonusSparks == 0 && newStamps.isEmpty && newAchievements.isEmpty && unlocked.isEmpty && daily == nil
     }
 }
 
@@ -62,6 +65,7 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
     public var inventory = Inventory()
     public var card = PlayerCard()
     public private(set) var stamps: Set<Stamp> = []
+    public internal(set) var achievements = AchievementBook()
 
     public init() {}
 
@@ -145,10 +149,14 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
 
     /// Credits a finished round to every tracker and returns what it earned.
     /// `finished` is false when the player quit (only the Daily records that).
+    /// `date` is when the round ended, for the time-of-day achievements.
     public mutating func record(_ session: GameSession, kind: RoundKind,
-                                finished: Bool = true) -> RoundRewards {
+                                finished: Bool = true, at date: Date = Date()) -> RoundRewards {
         var rewards = RoundRewards()
         let results = session.results
+        notePlayed(session)
+        for r in results { if let used = r.powerUp { noteUsed(used) } }
+        var moments: Set<String> = []
 
         if finished {
             stats.roundsPlayed += 1
@@ -186,6 +194,7 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
             if session.bestStreak >= 10 { earn(.tenStreak, into: &rewards) }
             let fastRight = results.filter { DailyMark($0).fast && $0.correct }.count
             if fastRight >= 5 { earn(.speedDemon, into: &rewards) }
+            moments = AchievementCatalog.moments(in: session, kind: kind, at: date)
         }
 
         switch kind {
@@ -204,6 +213,8 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
                     earn(.dailyStreak(step), into: &rewards)
                 }
                 if stats.dailiesPlayed >= 100 { earn(.hundredDailies, into: &rewards) }
+                // Sunday, with the Saturday before it played too.
+                if day.weekday == 6, dailies[day + -1]?.finished == true { moments.insert("weekendWarrior") }
             }
             record.streak = streak.current(on: day)
             dailies[day] = record
@@ -224,6 +235,7 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
             }
         }
 
+        rewards.newAchievements = checkAchievements(moments: moments, at: date)
         rewards.sparks += rewards.bonusSparks
         return rewards
     }
@@ -255,7 +267,7 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
     // Tolerant decoding: fields added in later versions start empty instead
     // of wiping a saved profile.
     private enum CodingKeys: String, CodingKey {
-        case stats, streak, dailies, masteryCorrect, events, rivals, reports, inventory, card, stamps
+        case stats, streak, dailies, masteryCorrect, events, rivals, reports, inventory, card, stamps, achievements
     }
 
     public init(from decoder: any Decoder) throws {
@@ -271,6 +283,7 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
         inventory = try c.decodeIfPresent(Inventory.self, forKey: .inventory) ?? Inventory()
         card = try c.decodeIfPresent(PlayerCard.self, forKey: .card) ?? PlayerCard()
         stamps = try c.decodeIfPresent(Set<Stamp>.self, forKey: .stamps) ?? []
+        achievements = try c.decodeIfPresent(AchievementBook.self, forKey: .achievements) ?? AchievementBook()
         // Stamp rewards added to the catalog after the stamp was earned.
         for item in CosmeticCatalog.all {
             if case .stamp(let stamp) = item.unlock, stamps.contains(stamp) { inventory.grant(item.id) }
@@ -289,5 +302,6 @@ public struct PlayerProgress: Codable, Equatable, Sendable {
         try c.encode(inventory, forKey: .inventory)
         try c.encode(card, forKey: .card)
         try c.encode(stamps, forKey: .stamps)
+        try c.encode(achievements, forKey: .achievements)
     }
 }

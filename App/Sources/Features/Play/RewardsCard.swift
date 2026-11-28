@@ -1,7 +1,7 @@
 import SwiftUI
 import TriviaKit
 
-/// End-of-round list of level-ups, event progress, stamps and unlocks.
+/// End-of-round list of level-ups, event progress, achievements, stamps and unlocks.
 struct RewardsCard: View {
     let rewards: RoundRewards
 
@@ -13,6 +13,9 @@ struct RewardsCard: View {
             }
             if rewards.eventSparks > 0 {
                 line("flag.fill", "Event milestone", "+\(rewards.eventSparks) Sparks")
+            }
+            ForEach(rewards.newAchievements) { item in
+                line(item.systemImage, item.name, "Achievement · +\(item.sparks) Sparks")
             }
             ForEach(rewards.newStamps) { stamp in
                 line(stamp.systemImage, stamp.name, stamp.title.map { "New title: \($0)" } ?? "New stamp")

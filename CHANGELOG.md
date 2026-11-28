@@ -5,6 +5,11 @@ also in `scripts/testflight-notes.txt` (pasted into TestFlight "What to Test").
 
 ## Next build
 
+ACHIEVEMENTS
+- 26 new achievements on Profile → Achievements, each with a progress bar and a Sparks reward (25 to 250): milestones for rounds, right answers, Survival and Speed Round, skill ones like Photo Finish and Comeback Kid, and fun ones like Night Owl, Weekend Warrior and Nail-biter. One is hidden.
+- Anything you already reached unlocks (and pays) the first time you open the app.
+- They also show in Game Center.
+
 GROUP MATCHES
 - Fixed "Couldn't send your score" in group matches. If you play before it's your turn, your score is saved and joins the group by itself when the turn gets to you.
 
