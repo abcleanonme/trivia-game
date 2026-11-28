@@ -1,0 +1,3698 @@
+[
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What pedal do you press to make a car go faster?",
+    "choices": [
+      "Accelerator",
+      "Brake",
+      "Clutch",
+      "Parking brake"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What lights on a car blink to show you are turning?",
+    "choices": [
+      "Headlights",
+      "Turn signals (indicators)",
+      "Fog lights",
+      "Brake lights"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What does a car's horn do?",
+    "choices": [
+      "Turns on the lights",
+      "Opens the trunk",
+      "Makes a loud warning sound",
+      "Starts the engine"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the front window of a car?",
+    "choices": [
+      "Sunroof",
+      "Rear window",
+      "Side mirror",
+      "Windshield (windscreen)"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do windshield wipers clear away?",
+    "choices": [
+      "Rain and snow",
+      "Dust only",
+      "Bugs only",
+      "Fog inside the car"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the storage space at the back of a car in the US?",
+    "choices": [
+      "Hood",
+      "Trunk",
+      "Glovebox",
+      "Dashboard"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do the British call a car's trunk?",
+    "choices": [
+      "Bonnet",
+      "Bumper",
+      "Boot",
+      "Wing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do the British call a car's hood?",
+    "choices": [
+      "Boot",
+      "Fender",
+      "Dashboard",
+      "Bonnet"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What type of vehicle carries goods long distances on highways, with a cab and a trailer?",
+    "choices": [
+      "Semi-truck (articulated lorry)",
+      "Minivan",
+      "Pickup truck",
+      "Convertible"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do the British call a truck?",
+    "choices": [
+      "Wagon",
+      "Lorry",
+      "Van",
+      "Hauler"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a car with a folding or removable roof called?",
+    "choices": [
+      "Sedan",
+      "Hatchback",
+      "Convertible",
+      "Coupe"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a car with a rear door that opens upward, including the back window, called?",
+    "choices": [
+      "Sedan",
+      "Coupe",
+      "Convertible",
+      "Hatchback"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a two-door car with a fixed roof, often sporty, called?",
+    "choices": [
+      "Coupe",
+      "Sedan",
+      "Minivan",
+      "Wagon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a car that runs on both gasoline and electricity?",
+    "choices": [
+      "Diesel",
+      "Hybrid",
+      "Convertible",
+      "Turbo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a car that runs only on batteries?",
+    "choices": [
+      "Hybrid",
+      "Diesel",
+      "Electric vehicle (EV)",
+      "Gas guzzler"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Where do you charge an electric car?",
+    "choices": [
+      "At a gas pump",
+      "At a car wash",
+      "At a toll booth",
+      "At a charging station"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What does a \"tow truck\" do?",
+    "choices": [
+      "Pulls broken-down or illegally parked vehicles",
+      "Delivers fuel",
+      "Carries garbage",
+      "Plows snow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle collects household trash?",
+    "choices": [
+      "Dump truck",
+      "Garbage truck",
+      "Fire truck",
+      "Ice cream truck"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle has a long ladder and carries firefighters?",
+    "choices": [
+      "Ambulance",
+      "Tow truck",
+      "Fire truck",
+      "Police car"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle is used to clear snow from roads?",
+    "choices": [
+      "Bulldozer",
+      "Forklift",
+      "Tractor",
+      "Snowplow"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle is used on farms to pull plows?",
+    "choices": [
+      "Tractor",
+      "Forklift",
+      "Bulldozer",
+      "Crane"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle lifts pallets in a warehouse?",
+    "choices": [
+      "Crane",
+      "Forklift",
+      "Bulldozer",
+      "Backhoe"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What heavy vehicle with a big blade pushes dirt?",
+    "choices": [
+      "Forklift",
+      "Cement mixer",
+      "Bulldozer",
+      "Dump truck"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle has a rotating drum to keep concrete from setting?",
+    "choices": [
+      "Dump truck",
+      "Tanker",
+      "Garbage truck",
+      "Cement mixer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a bicycle built for two riders?",
+    "choices": [
+      "Tandem",
+      "Unicycle",
+      "Tricycle",
+      "Recumbent"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the part of a bike you sit on?",
+    "choices": [
+      "Handlebar",
+      "Pedal",
+      "Saddle (seat)",
+      "Chain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What part of a bicycle connects the pedals to the back wheel?",
+    "choices": [
+      "The spokes",
+      "The brake cable",
+      "The kickstand",
+      "The chain"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the thin rods connecting a wheel's hub to its rim?",
+    "choices": [
+      "Spokes",
+      "Axles",
+      "Gears",
+      "Pistons"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the stand that holds a parked bike upright?",
+    "choices": [
+      "Handlebar",
+      "Kickstand",
+      "Fender",
+      "Sprocket"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call small extra wheels used when learning to ride a bike?",
+    "choices": [
+      "Side wheels",
+      "Baby wheels",
+      "Training wheels",
+      "Balance rims"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a \"moped\"?",
+    "choices": [
+      "A large truck",
+      "A sailboat",
+      "A type of train",
+      "A small motorized bicycle or scooter"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do motorcycle riders wear on their heads for safety?",
+    "choices": [
+      "Helmet",
+      "Cap",
+      "Visor only",
+      "Bandana"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What vehicle flies using spinning rotor blades on top?",
+    "choices": [
+      "Airplane",
+      "Helicopter",
+      "Glider",
+      "Blimp"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a plane with no engine that rides air currents?",
+    "choices": [
+      "Jet",
+      "Biplane",
+      "Glider",
+      "Seaplane"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a plane with two sets of wings, one above the other?",
+    "choices": [
+      "Monoplane",
+      "Glider",
+      "Jet",
+      "Biplane"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a plane that can take off and land on water?",
+    "choices": [
+      "Seaplane",
+      "Jet",
+      "Biplane",
+      "Glider"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the person who flies an airplane?",
+    "choices": [
+      "Captain of the ship",
+      "Pilot",
+      "Conductor",
+      "Navigator only"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Who usually serves food and gives safety instructions on a passenger plane?",
+    "choices": [
+      "Pilots",
+      "Air traffic controllers",
+      "Flight attendants",
+      "Baggage handlers"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Who uses radar to guide planes taking off and landing?",
+    "choices": [
+      "Flight attendants",
+      "Pilots",
+      "Mechanics",
+      "Air traffic controllers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the area where planes take off and land?",
+    "choices": [
+      "Runway",
+      "Terminal",
+      "Hangar",
+      "Gate"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Where are airplanes stored and repaired?",
+    "choices": [
+      "Terminal",
+      "Hangar",
+      "Runway",
+      "Tower"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the front part of a plane where the pilots sit?",
+    "choices": [
+      "Cabin",
+      "Galley",
+      "Cockpit",
+      "Hold"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the part of the plane where luggage goes?",
+    "choices": [
+      "Cockpit",
+      "Galley",
+      "Overhead bin only",
+      "Cargo hold"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What large lighter-than-air craft flies over sports stadiums with ads?",
+    "choices": [
+      "Blimp",
+      "Glider",
+      "Jet",
+      "Helicopter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the person who drives a train?",
+    "choices": [
+      "Conductor only",
+      "Engineer",
+      "Pilot",
+      "Captain"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What does a train's \"caboose\" refer to?",
+    "choices": [
+      "The engine",
+      "The dining car",
+      "The last car on a freight train",
+      "The ticket booth"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the metal tracks a train runs on?",
+    "choices": [
+      "Lanes",
+      "Runways",
+      "Wires",
+      "Rails"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What did old steam trains burn for power?",
+    "choices": [
+      "Coal or wood",
+      "Gasoline",
+      "Batteries",
+      "Natural gas only"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a train that runs on a single rail, often elevated?",
+    "choices": [
+      "Tram",
+      "Monorail",
+      "Subway",
+      "Funicular"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a streetcar that runs on rails in city streets?",
+    "choices": [
+      "Monorail",
+      "Bus",
+      "Tram (trolley)",
+      "Ferry"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the London Underground's nickname?",
+    "choices": [
+      "The Metro",
+      "The Subway",
+      "The Loop",
+      "The Tube"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the Paris subway system called?",
+    "choices": [
+      "The Métro",
+      "The Tube",
+      "The U-Bahn",
+      "The Underground"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a boat that carries people and cars across water on a regular route?",
+    "choices": [
+      "Yacht",
+      "Ferry",
+      "Canoe",
+      "Tugboat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a small, powerful boat that pushes or pulls big ships in a harbor?",
+    "choices": [
+      "Ferry",
+      "Barge",
+      "Tugboat",
+      "Dinghy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a flat-bottomed boat used to carry heavy loads on rivers and canals?",
+    "choices": [
+      "Yacht",
+      "Kayak",
+      "Catamaran",
+      "Barge"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of boat has two parallel hulls?",
+    "choices": [
+      "Catamaran",
+      "Canoe",
+      "Kayak",
+      "Submarine"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of boat is paddled with a double-bladed paddle?",
+    "choices": [
+      "Canoe",
+      "Kayak",
+      "Rowboat",
+      "Gondola"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of boat is paddled with a single-bladed paddle and is open on top?",
+    "choices": [
+      "Kayak",
+      "Yacht",
+      "Canoe",
+      "Raft"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a luxury pleasure boat for wealthy owners called?",
+    "choices": [
+      "Barge",
+      "Trawler",
+      "Tug",
+      "Yacht"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of ship carries planes and lets them take off at sea?",
+    "choices": [
+      "Aircraft carrier",
+      "Destroyer",
+      "Submarine",
+      "Tanker"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of ship carries oil in huge quantities?",
+    "choices": [
+      "Ferry",
+      "Tanker",
+      "Trawler",
+      "Yacht"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of fishing boat drags a large net behind it?",
+    "choices": [
+      "Ferry",
+      "Tug",
+      "Trawler",
+      "Barge"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the giant floating hotel that takes vacationers on holidays called?",
+    "choices": [
+      "Ferry",
+      "Freighter",
+      "Barge",
+      "Cruise ship"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call the heavy metal object dropped to keep a ship in place?",
+    "choices": [
+      "Anchor",
+      "Rudder",
+      "Mast",
+      "Keel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the tall pole that holds a ship's sails?",
+    "choices": [
+      "Keel",
+      "Mast",
+      "Rudder",
+      "Bow"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What part of a ship steers it, under the water at the back?",
+    "choices": [
+      "Keel",
+      "Mast",
+      "Rudder",
+      "Anchor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is a ship's kitchen called?",
+    "choices": [
+      "Mess",
+      "Bridge",
+      "Hold",
+      "Galley"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the area where a ship's captain steers and commands?",
+    "choices": [
+      "The bridge",
+      "The galley",
+      "The hold",
+      "The deck below"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a sailor's bed that hangs between two points?",
+    "choices": [
+      "Bunk",
+      "Hammock",
+      "Cot",
+      "Berth"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you call a speed of one nautical mile per hour?",
+    "choices": [
+      "A league",
+      "A fathom",
+      "A knot",
+      "A mile"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is an \"SUV\" designed for, by its name?",
+    "choices": [
+      "Speed and ultra-performance",
+      "Suburban use only",
+      "Super ultra vans",
+      "Sport and utility"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What measures how far a car has traveled in total?",
+    "choices": [
+      "Odometer",
+      "Speedometer",
+      "Tachometer",
+      "Fuel gauge"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you inflate to the right pressure to keep a car safe?",
+    "choices": [
+      "Seats",
+      "Tires",
+      "Mirrors",
+      "Bumpers"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What protects passengers by inflating in a crash?",
+    "choices": [
+      "Seatbelts",
+      "Bumpers",
+      "Airbags",
+      "Crumple zones"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What do you wear across your body in a car for safety?",
+    "choices": [
+      "Helmet",
+      "Harness vest",
+      "Life jacket",
+      "Seatbelt"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which famous car is \"Herbie\" in the Disney movies?",
+    "choices": [
+      "A Mini Cooper",
+      "A Volkswagen Beetle",
+      "A Ford Mustang",
+      "A Fiat 500"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of car is \"Lightning McQueen\" in the movie Cars?",
+    "choices": [
+      "A tow truck",
+      "A police car",
+      "A race car",
+      "A taxi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "In \"Cars,\" what kind of vehicle is Mater?",
+    "choices": [
+      "A fire truck",
+      "A race car",
+      "A bus",
+      "A tow truck"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "In the \"Harry Potter\" books, what flying car did Ron and Harry crash into the Whomping Willow?",
+    "choices": [
+      "A Ford Anglia",
+      "A Morris Minor",
+      "A Volkswagen Beetle",
+      "A Mini Cooper"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What kind of vehicle is Thomas in \"Thomas & Friends\"?",
+    "choices": [
+      "A bus",
+      "A tank engine (train)",
+      "A tugboat",
+      "A helicopter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which famous British spy usually drives an Aston Martin?",
+    "choices": [
+      "Jason Bourne",
+      "Austin Powers",
+      "James Bond",
+      "Ethan Hunt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What car is the \"Batmobile\" driven by?",
+    "choices": [
+      "Superman",
+      "Spider-Man",
+      "Iron Man",
+      "Batman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Flintstones' car powered by?",
+    "choices": [
+      "Their feet",
+      "A dinosaur",
+      "A stone engine",
+      "Steam"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Volvo and Saab?",
+    "choices": [
+      "Norway",
+      "Sweden",
+      "Denmark",
+      "Finland"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Renault, Peugeot and Citroën?",
+    "choices": [
+      "Italy",
+      "Belgium",
+      "France",
+      "Spain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Rolls-Royce, Bentley and Aston Martin?",
+    "choices": [
+      "Germany",
+      "Italy",
+      "United States",
+      "United Kingdom"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Toyota, Honda and Nissan?",
+    "choices": [
+      "Japan",
+      "South Korea",
+      "China",
+      "Thailand"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which company makes the Model S, 3, X and Y cars?",
+    "choices": [
+      "Rivian",
+      "Tesla",
+      "Lucid",
+      "Polestar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which car company makes the Charger and Challenger muscle cars?",
+    "choices": [
+      "Ford",
+      "Chevrolet",
+      "Plymouth",
+      "Dodge"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which car company makes the Golf and the Jetta?",
+    "choices": [
+      "Volkswagen",
+      "Audi",
+      "Seat",
+      "Skoda"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which car company makes the Cooper?",
+    "choices": [
+      "Fiat",
+      "Mini",
+      "Smart",
+      "Austin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which company makes the Gold Wing and CBR motorcycles?",
+    "choices": [
+      "Yamaha",
+      "Suzuki",
+      "Honda",
+      "Kawasaki"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which aircraft maker builds the A380, the world's largest passenger jet?",
+    "choices": [
+      "Boeing",
+      "Embraer",
+      "Bombardier",
+      "Airbus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which American company makes the 737 airliner?",
+    "choices": [
+      "Boeing",
+      "Airbus",
+      "Lockheed",
+      "Cessna"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "easy",
+    "prompt": "Which company makes small private planes like the 172 Skyhawk?",
+    "choices": [
+      "Boeing",
+      "Cessna",
+      "Airbus",
+      "Lear"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Italian motorcycle maker has a red \"desmo\" heritage and is owned by Audi?",
+    "choices": [
+      "Aprilia",
+      "MV Agusta",
+      "Ducati",
+      "Moto Guzzi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which British motorcycle brand makes the Bonneville?",
+    "choices": [
+      "Norton",
+      "BSA",
+      "Royal Enfield",
+      "Triumph"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which motorcycle brand, founded in Britain, is now built in India and famous for the Bullet?",
+    "choices": [
+      "Royal Enfield",
+      "Triumph",
+      "Norton",
+      "BSA"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Japanese motorcycle brand shares a name with a famous piano and music company?",
+    "choices": [
+      "Kawasaki",
+      "Yamaha",
+      "Suzuki",
+      "Honda"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the name of the world's most famous 24-hour sports car race, held in France?",
+    "choices": [
+      "Daytona 500",
+      "Monaco Grand Prix",
+      "24 Hours of Le Mans",
+      "Indianapolis 500"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous American race is held on Memorial Day weekend at a speedway in Indiana?",
+    "choices": [
+      "Daytona 500",
+      "Brickyard 400",
+      "Sebring 12 Hours",
+      "Indianapolis 500"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which NASCAR race is known as \"The Great American Race\"?",
+    "choices": [
+      "Daytona 500",
+      "Indianapolis 500",
+      "Coca-Cola 600",
+      "Talladega 500"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Formula 1 race is held on the streets of a tiny country on the French Riviera?",
+    "choices": [
+      "French Grand Prix",
+      "Monaco Grand Prix",
+      "Italian Grand Prix",
+      "Spanish Grand Prix"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do race officials wave to signal the winner crossing the finish line?",
+    "choices": [
+      "A red flag",
+      "A green flag",
+      "A checkered flag",
+      "A yellow flag"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "In auto racing, what does a yellow flag usually mean?",
+    "choices": [
+      "Race over",
+      "Go",
+      "Return to pits",
+      "Caution, no passing"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "In racing, what is the \"pit stop\" for?",
+    "choices": [
+      "Changing tires and refueling",
+      "Ending the race",
+      "Starting the race",
+      "Waving flags"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the \"pole position\" in a race?",
+    "choices": [
+      "The last place",
+      "The front starting spot",
+      "The pit lane",
+      "The finish line"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is \"drafting\" in racing?",
+    "choices": [
+      "Drawing the race track",
+      "Changing gears",
+      "Following closely behind to reduce air drag",
+      "Braking late"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does \"horsepower\" measure?",
+    "choices": [
+      "Top speed",
+      "Fuel economy",
+      "Weight",
+      "Engine power"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does a tachometer measure?",
+    "choices": [
+      "Engine revolutions per minute",
+      "Speed",
+      "Distance",
+      "Fuel level"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does \"RPM\" stand for?",
+    "choices": [
+      "Rotations per mile",
+      "Revolutions per minute",
+      "Rapid power motion",
+      "Racing performance meter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does the \"turbo\" in a turbocharged engine use to spin?",
+    "choices": [
+      "Electricity",
+      "The fan belt",
+      "Exhaust gases",
+      "Water"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does a car's catalytic converter do?",
+    "choices": [
+      "Cools the engine",
+      "Charges the battery",
+      "Boosts power",
+      "Reduces harmful exhaust emissions"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does a car's radiator do?",
+    "choices": [
+      "Cools the engine",
+      "Heats the cabin only",
+      "Stores fuel",
+      "Charges the battery"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does an alternator do?",
+    "choices": [
+      "Starts the engine",
+      "Charges the battery while the engine runs",
+      "Cools the brakes",
+      "Steers the wheels"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What kind of engine ignites fuel by compression instead of a spark plug?",
+    "choices": [
+      "Gasoline",
+      "Rotary",
+      "Diesel",
+      "Electric motor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which carmaker is famous for the rotary (Wankel) engine in cars like the RX-7?",
+    "choices": [
+      "Toyota",
+      "Honda",
+      "Subaru",
+      "Mazda"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is a \"V8\" engine?",
+    "choices": [
+      "An engine with eight cylinders in a V shape",
+      "An engine with eight valves",
+      "A version 8 software",
+      "An eight-speed gearbox"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does \"ABS\" stand for in car brakes?",
+    "choices": [
+      "Automatic brake setting",
+      "Anti-lock braking system",
+      "Advanced braking support",
+      "Axle balance system"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is a car with \"four-wheel drive\" able to do?",
+    "choices": [
+      "Steer with all four wheels",
+      "Drive with four people only",
+      "Send power to all four wheels",
+      "Brake with four pads"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is a \"manual transmission\" also called in the US?",
+    "choices": [
+      "Automatic",
+      "CVT",
+      "Overdrive",
+      "Stick shift"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does \"MPG\" stand for?",
+    "choices": [
+      "Miles per gallon",
+      "Motor power gauge",
+      "Maximum pedal grip",
+      "Miles per gear"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do you call a car's front or rear protective bar?",
+    "choices": [
+      "Fender",
+      "Bumper",
+      "Grille",
+      "Spoiler"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the wing-like part on the back of sports cars that pushes them down for grip?",
+    "choices": [
+      "Grille",
+      "Fender",
+      "Spoiler",
+      "Bumper"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What part of a car lets it bounce smoothly over bumps?",
+    "choices": [
+      "Exhaust",
+      "Transmission",
+      "Radiator",
+      "Suspension"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which car is often called the best-selling car model of all time?",
+    "choices": [
+      "Toyota Corolla",
+      "Volkswagen Beetle",
+      "Ford F-150",
+      "Honda Civic"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which small Italian car is a classic, relaunched in 2007 with a retro look?",
+    "choices": [
+      "Fiat Panda",
+      "Fiat 500",
+      "Alfa Romeo Giulia",
+      "Lancia Ypsilon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which classic British small car was designed by Alec Issigonis in 1959?",
+    "choices": [
+      "Morris Minor",
+      "Austin Healey",
+      "Mini",
+      "Triumph Spitfire"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which classic French car with a corrugated look was nicknamed the \"tin snail\"?",
+    "choices": [
+      "Renault 4",
+      "Peugeot 205",
+      "Citroën DS",
+      "Citroën 2CV"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which East German car with a plastic body became a symbol of the fall of the Berlin Wall?",
+    "choices": [
+      "Trabant",
+      "Wartburg",
+      "Lada",
+      "Skoda"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Russian car brand made the \"Niva\" and the boxy \"2107\"?",
+    "choices": [
+      "Volga",
+      "Lada",
+      "Moskvitch",
+      "GAZ"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Jeep originally served as a famous vehicle in which war?",
+    "choices": [
+      "World War I",
+      "Vietnam War",
+      "World War II",
+      "Korean War"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which military vehicle replaced the Jeep in the US Army in the 1980s?",
+    "choices": [
+      "Bradley",
+      "Stryker",
+      "M113",
+      "Humvee"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What civilian vehicle was based on the Humvee?",
+    "choices": [
+      "Hummer",
+      "Jeep Gladiator",
+      "Land Rover Defender",
+      "Ford Bronco"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which British off-road vehicle has been made since 1948 and is famous in Africa and the outback?",
+    "choices": [
+      "Range Rover Sport",
+      "Land Rover Defender",
+      "Jeep Wrangler",
+      "Toyota Hilux"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which tough Toyota pickup was famously \"destroyed\" but kept running on the TV show Top Gear?",
+    "choices": [
+      "Tacoma",
+      "Tundra",
+      "Hilux",
+      "Land Cruiser"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What car-themed TV show was hosted by Jeremy Clarkson, Richard Hammond and James May?",
+    "choices": [
+      "Fifth Gear",
+      "Wheeler Dealers",
+      "Pimp My Ride",
+      "Top Gear"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does the Mercedes-Benz logo's three-pointed star represent?",
+    "choices": [
+      "Land, sea and air",
+      "Three founders",
+      "Three factories",
+      "Three gears"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which car company's logo has a horse because it's named after a city with horses on its crest?",
+    "choices": [
+      "Ferrari",
+      "Porsche",
+      "Mustang",
+      "Lamborghini"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which German city is Porsche based in, whose coat of arms has a horse?",
+    "choices": [
+      "Munich",
+      "Wolfsburg",
+      "Stuttgart",
+      "Ingolstadt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "In which German city is Volkswagen headquartered?",
+    "choices": [
+      "Stuttgart",
+      "Munich",
+      "Berlin",
+      "Wolfsburg"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "In which German city is BMW headquartered?",
+    "choices": [
+      "Munich",
+      "Stuttgart",
+      "Wolfsburg",
+      "Cologne"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which US city is nicknamed \"Motor City\"?",
+    "choices": [
+      "Chicago",
+      "Detroit",
+      "Cleveland",
+      "Indianapolis"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What were the \"Big Three\" US carmakers in Detroit?",
+    "choices": [
+      "Ford, Tesla and GM",
+      "Chrysler, Jeep and Dodge",
+      "GM, Ford and Chrysler",
+      "GM, Toyota and Ford"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Who is often credited with building the first true automobile in 1885-86?",
+    "choices": [
+      "Henry Ford",
+      "Gottlieb Daimler",
+      "Ferdinand Porsche",
+      "Karl Benz"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Scottish inventor developed the first practical pneumatic tire for bicycles?",
+    "choices": [
+      "John Boyd Dunlop",
+      "Charles Goodyear",
+      "André Michelin",
+      "Robert Thomson"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Who discovered vulcanization, making rubber tough enough for tires?",
+    "choices": [
+      "John Dunlop",
+      "Charles Goodyear",
+      "Harvey Firestone",
+      "Édouard Michelin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which American founded a tire company and was friends with Henry Ford and Thomas Edison?",
+    "choices": [
+      "Charles Goodyear",
+      "Frank Seiberling",
+      "Harvey Firestone",
+      "John Dunlop"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Who flew the first solo nonstop flight across the Atlantic in 1927?",
+    "choices": [
+      "Amelia Earhart",
+      "Howard Hughes",
+      "Wiley Post",
+      "Charles Lindbergh"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the name of Charles Lindbergh's plane?",
+    "choices": [
+      "Spirit of St. Louis",
+      "Enola Gay",
+      "Kitty Hawk",
+      "Flyer"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Who was the first woman to fly solo across the Atlantic, in 1932?",
+    "choices": [
+      "Bessie Coleman",
+      "Amelia Earhart",
+      "Harriet Quimby",
+      "Jacqueline Cochran"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Where did the Wright brothers make their first powered flight?",
+    "choices": [
+      "Dayton, Ohio",
+      "Cape Canaveral",
+      "Kitty Hawk, North Carolina",
+      "San Diego"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which pilot first broke the sound barrier in 1947?",
+    "choices": [
+      "Neil Armstrong",
+      "Howard Hughes",
+      "John Glenn",
+      "Chuck Yeager"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the name of the rocket plane that first broke the sound barrier?",
+    "choices": [
+      "Bell X-1",
+      "X-15",
+      "SR-71",
+      "Spirit of St. Louis"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What does \"Mach 1\" mean?",
+    "choices": [
+      "Twice the speed of sound",
+      "The speed of sound",
+      "The speed of light",
+      "1,000 mph"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the \"black box\" on an airplane?",
+    "choices": [
+      "The engine control",
+      "A safe for valuables",
+      "A flight recorder",
+      "The pilot's lunchbox"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which American spy plane, the \"Blackbird,\" was the fastest jet-powered aircraft?",
+    "choices": [
+      "U-2",
+      "F-22",
+      "B-2",
+      "SR-71"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which American stealth bomber looks like a flying wing?",
+    "choices": [
+      "B-2 Spirit",
+      "B-52",
+      "F-117",
+      "B-1"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which WWII British fighter plane is famous from the Battle of Britain?",
+    "choices": [
+      "Mustang",
+      "Spitfire",
+      "Zero",
+      "Messerschmitt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Japanese fighter plane was famous in World War II?",
+    "choices": [
+      "Spitfire",
+      "Corsair",
+      "Mitsubishi Zero",
+      "Stuka"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which German WWII dive bomber had a siren called the \"Jericho Trumpet\"?",
+    "choices": [
+      "Messerschmitt",
+      "Focke-Wulf",
+      "Heinkel",
+      "Stuka"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which double-decker Airbus jet has been the world's largest passenger airliner?",
+    "choices": [
+      "Airbus A380",
+      "Boeing 747",
+      "Airbus A350",
+      "Boeing 777"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Brazilian company is a major maker of regional jets?",
+    "choices": [
+      "Bombardier",
+      "Embraer",
+      "Airbus",
+      "Cessna"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Canadian company made the Ski-Doo and also regional jets?",
+    "choices": [
+      "Embraer",
+      "Airbus",
+      "Bombardier",
+      "Cessna"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which supersonic Soviet airliner was nicknamed \"Concordski\"?",
+    "choices": [
+      "Ilyushin Il-62",
+      "Antonov An-225",
+      "Yakovlev Yak-42",
+      "Tupolev Tu-144"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the world's heaviest aircraft, a Soviet cargo plane destroyed in 2022?",
+    "choices": [
+      "Antonov An-225 Mriya",
+      "Boeing 747 Dreamlifter",
+      "Airbus Beluga",
+      "Lockheed C-5"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the name of the bulging Airbus plane that carries aircraft parts?",
+    "choices": [
+      "Dreamlifter",
+      "Beluga",
+      "Super Guppy",
+      "Mriya"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which country's high-speed train is called the TGV?",
+    "choices": [
+      "Germany",
+      "Spain",
+      "France",
+      "Italy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which country's high-speed train is called the ICE?",
+    "choices": [
+      "France",
+      "Netherlands",
+      "Austria",
+      "Germany"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which country's high-speed train is called the AVE?",
+    "choices": [
+      "Spain",
+      "Portugal",
+      "Italy",
+      "France"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What technology lets the Shanghai Maglev train float above its track?",
+    "choices": [
+      "Air cushions",
+      "Magnetic levitation",
+      "Rubber tires",
+      "Jet engines"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous train route crosses Russia from Moscow to Vladivostok?",
+    "choices": [
+      "Orient Express",
+      "Silk Road Express",
+      "Trans-Siberian Railway",
+      "Baikal Line"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the name of the luxury train that runs between Cape Town and Pretoria?",
+    "choices": [
+      "Rovos Rail Gold",
+      "Ghan",
+      "Indian Pacific",
+      "Blue Train"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which Australian train crosses the continent from Adelaide to Darwin?",
+    "choices": [
+      "The Ghan",
+      "Indian Pacific",
+      "Overland",
+      "Spirit of Queensland"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous American rail line was completed with a golden spike in 1869?",
+    "choices": [
+      "Union Railroad",
+      "The First Transcontinental Railroad",
+      "Pacific Express",
+      "Amtrak"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Where was the golden spike driven to complete the Transcontinental Railroad?",
+    "choices": [
+      "Omaha, Nebraska",
+      "Sacramento",
+      "Promontory Summit, Utah",
+      "Denver"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the US national passenger railroad called?",
+    "choices": [
+      "Union Pacific",
+      "BNSF",
+      "Greyhound",
+      "Amtrak"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous steam locomotive holds the speed record for steam, 126 mph in 1938?",
+    "choices": [
+      "Mallard",
+      "Flying Scotsman",
+      "Rocket",
+      "Big Boy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous British steam locomotive was the first to officially reach 100 mph?",
+    "choices": [
+      "Mallard",
+      "Flying Scotsman",
+      "Rocket",
+      "City of Truro"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which city has the largest subway system by number of stations?",
+    "choices": [
+      "London",
+      "Tokyo",
+      "New York City",
+      "Moscow"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which bus company uses a running dog as its logo?",
+    "choices": [
+      "Megabus",
+      "Trailways",
+      "FlixBus",
+      "Greyhound"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which German company runs green intercity buses across Europe?",
+    "choices": [
+      "FlixBus",
+      "Eurolines",
+      "Megabus",
+      "BlaBlaCar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Titanic's sister ship that served for over 20 years?",
+    "choices": [
+      "Britannic",
+      "Olympic",
+      "Lusitania",
+      "Carpathia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which British ocean liner was sunk by a German U-boat in 1915?",
+    "choices": [
+      "Titanic",
+      "Britannic",
+      "Lusitania",
+      "Mauretania"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which ship rescued Titanic survivors?",
+    "choices": [
+      "Californian",
+      "Olympic",
+      "Lusitania",
+      "Carpathia"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which famous ocean liner, now a hotel in Long Beach, California, crossed the Atlantic from 1936?",
+    "choices": [
+      "Queen Mary",
+      "Queen Elizabeth 2",
+      "Normandie",
+      "United States"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the name of Ferdinand Magellan's ship that completed the first circumnavigation?",
+    "choices": [
+      "Trinidad",
+      "Victoria",
+      "Santa María",
+      "Golden Hind"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the name of Columbus's flagship?",
+    "choices": [
+      "Niña",
+      "Pinta",
+      "Santa María",
+      "Mayflower"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was Francis Drake's ship on his round-the-world voyage?",
+    "choices": [
+      "Victory",
+      "Endeavour",
+      "Mary Rose",
+      "Golden Hind"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which ship was Admiral Nelson's flagship at Trafalgar, still preserved in Portsmouth?",
+    "choices": [
+      "HMS Victory",
+      "HMS Beagle",
+      "HMS Bounty",
+      "Mary Rose"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which ship carried Charles Darwin on his voyage to the Galápagos?",
+    "choices": [
+      "HMS Endeavour",
+      "HMS Beagle",
+      "HMS Victory",
+      "HMS Bounty"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "On which ship did a famous mutiny occur in 1789 against Captain Bligh?",
+    "choices": [
+      "HMS Beagle",
+      "HMS Victory",
+      "HMS Bounty",
+      "Mary Rose"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which US warship is nicknamed \"Old Ironsides\"?",
+    "choices": [
+      "USS Missouri",
+      "USS Arizona",
+      "USS Enterprise",
+      "USS Constitution"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "On which US battleship did Japan formally surrender in 1945?",
+    "choices": [
+      "USS Missouri",
+      "USS Arizona",
+      "USS Enterprise",
+      "USS Constitution"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was the world's first nuclear-powered submarine?",
+    "choices": [
+      "USS Seawolf",
+      "USS Nautilus",
+      "Kursk",
+      "HMS Dreadnought"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "In \"20,000 Leagues Under the Sea,\" what is Captain Nemo's submarine called?",
+    "choices": [
+      "Neptune",
+      "Octopus",
+      "Nautilus",
+      "Seaview"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do the letters \"HMS\" stand for on British ships?",
+    "choices": [
+      "Home Marine Service",
+      "Harbor Military Ship",
+      "High Mast Sail",
+      "His/Her Majesty's Ship"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do you call the bottom spine of a ship's hull?",
+    "choices": [
+      "Keel",
+      "Rudder",
+      "Mast",
+      "Bow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is the \"Plimsoll line\" on a ship?",
+    "choices": [
+      "The anchor chain",
+      "A mark showing the safe loading level",
+      "The front railing",
+      "The radio antenna"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "Which canal connects the Atlantic and Pacific Oceans?",
+    "choices": [
+      "Suez Canal",
+      "Kiel Canal",
+      "Panama Canal",
+      "Erie Canal"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What giant container ship blocked the Suez Canal in 2021?",
+    "choices": [
+      "Ever Given",
+      "Ever Ace",
+      "Maersk Alabama",
+      "Evergreen Star"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do you call a large hovering boat that rides on a cushion of air?",
+    "choices": [
+      "Hydrofoil",
+      "Hovercraft",
+      "Catamaran",
+      "Airboat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do you call a flat boat pushed by a huge fan, used in swamps like the Everglades?",
+    "choices": [
+      "Hovercraft",
+      "Jet ski",
+      "Airboat",
+      "Pontoon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What do you call the paddle-wheel boats famous on the Mississippi River?",
+    "choices": [
+      "Ferries",
+      "Barges",
+      "Tugboats",
+      "Steamboats (paddle steamers)"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is a \"junk\"?",
+    "choices": [
+      "A traditional Chinese sailing ship",
+      "A pile of scrap boats",
+      "A rowboat",
+      "A Viking ship"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What is a \"dhow\"?",
+    "choices": [
+      "A Chinese river barge",
+      "A traditional Arab sailing boat",
+      "A Viking longship",
+      "An Inuit kayak"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What were Viking ships called?",
+    "choices": [
+      "Galleons",
+      "Junks",
+      "Longships",
+      "Triremes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What was an ancient Greek warship with three rows of oars called?",
+    "choices": [
+      "Galleon",
+      "Longship",
+      "Caravel",
+      "Trireme"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What large, multi-decked sailing ship carried Spanish treasure from the Americas?",
+    "choices": [
+      "Galleon",
+      "Caravel",
+      "Frigate",
+      "Clipper"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What were the fast 19th-century sailing ships that raced tea from China called?",
+    "choices": [
+      "Galleons",
+      "Clippers",
+      "Schooners",
+      "Frigates"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "medium",
+    "prompt": "What famous British tea clipper is preserved in Greenwich, London?",
+    "choices": [
+      "Thermopylae",
+      "Golden Hind",
+      "Cutty Sark",
+      "Victory"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "The Mercedes brand name came from the daughter of which businessman?",
+    "choices": [
+      "Gottlieb Daimler",
+      "Karl Benz",
+      "Wilhelm Maybach",
+      "Emil Jellinek"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which engineer invented the three-point seatbelt at Volvo?",
+    "choices": [
+      "Nils Bohlin",
+      "Béla Barényi",
+      "Ralph Nader",
+      "Ingvar Kamprad"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Who wrote \"Unsafe at Any Speed,\" criticizing car safety?",
+    "choices": [
+      "Lee Iacocca",
+      "Ralph Nader",
+      "Rachel Carson",
+      "Upton Sinclair"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Chevrolet car was criticized in \"Unsafe at Any Speed\"?",
+    "choices": [
+      "Corvette",
+      "Bel Air",
+      "Corvair",
+      "Impala"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Ford car became a famous business failure in the late 1950s?",
+    "choices": [
+      "Pinto",
+      "Falcon",
+      "Thunderbird",
+      "Edsel"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which executive led the development of the Ford Mustang and later saved Chrysler?",
+    "choices": [
+      "Lee Iacocca",
+      "Henry Ford II",
+      "Alfred Sloan",
+      "John DeLorean"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which GM executive shaped the modern car company with yearly model changes?",
+    "choices": [
+      "Henry Ford",
+      "Alfred Sloan",
+      "Walter Chrysler",
+      "Billy Durant"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What did the Ford Model T famously come in, according to Henry Ford's quip?",
+    "choices": [
+      "\"Every color of the rainbow\"",
+      "\"Red, white or blue\"",
+      "\"Any color so long as it is black\"",
+      "\"Only green\""
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which car is the best-selling vehicle in the United States for over 40 years?",
+    "choices": [
+      "Toyota Camry",
+      "Honda Civic",
+      "Chevrolet Silverado",
+      "Ford F-Series"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which car won the first-ever European Car of the Year award in 1964?",
+    "choices": [
+      "Rover P6 2000",
+      "Mini",
+      "Citroën DS",
+      "Fiat 500"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Italian design house created the shapes of many Ferraris and was founded by Battista Farina?",
+    "choices": [
+      "Bertone",
+      "Pininfarina",
+      "Italdesign",
+      "Zagato"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Italian designer drew the Lamborghini Countach?",
+    "choices": [
+      "Giorgetto Giugiaro",
+      "Sergio Pininfarina",
+      "Marcello Gandini",
+      "Battista Farina"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which car company makes the Chiron hypercar?",
+    "choices": [
+      "Koenigsegg",
+      "Pagani",
+      "McLaren",
+      "Bugatti"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "In which country is the Pagani hypercar company based?",
+    "choices": [
+      "Italy",
+      "Argentina",
+      "Spain",
+      "Sweden"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which British supercar, the F1, held the production car speed record in the 1990s?",
+    "choices": [
+      "Jaguar XJ220",
+      "McLaren F1",
+      "Aston Martin DB7",
+      "Lotus Esprit"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Who designed the McLaren F1 road car?",
+    "choices": [
+      "Adrian Newey",
+      "Colin Chapman",
+      "Gordon Murray",
+      "Ian Callum"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Who founded Lotus Cars?",
+    "choices": [
+      "Bruce McLaren",
+      "Enzo Ferrari",
+      "Frank Williams",
+      "Colin Chapman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Australian driver won the F1 title in a car of his own make in 1966?",
+    "choices": [
+      "Jack Brabham",
+      "Alan Jones",
+      "Mark Webber",
+      "Bruce McLaren"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which famous racing circuit in Belgium includes the Eau Rouge corner?",
+    "choices": [
+      "Zolder",
+      "Spa-Francorchamps",
+      "Monza",
+      "Silverstone"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Italian race circuit is known as the \"Temple of Speed\"?",
+    "choices": [
+      "Imola",
+      "Mugello",
+      "Monza",
+      "Misano"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which German race track loop is nicknamed \"The Green Hell\"?",
+    "choices": [
+      "Hockenheimring",
+      "Sachsenring",
+      "Lausitzring",
+      "Nürburgring Nordschleife"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What do the winners of the Indianapolis 500 traditionally drink?",
+    "choices": [
+      "Milk",
+      "Champagne",
+      "Orange juice",
+      "Water"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which aircraft was the first jet airliner to enter service, in 1952?",
+    "choices": [
+      "Boeing 707",
+      "de Havilland Comet",
+      "Douglas DC-8",
+      "Sud Caravelle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Boeing jet, introduced in 1958, launched the jet age for US airlines?",
+    "choices": [
+      "Boeing 727",
+      "Boeing 737",
+      "Boeing 707",
+      "Boeing 747"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Boeing jet is nicknamed the \"Dreamliner\"?",
+    "choices": [
+      "Boeing 777",
+      "Boeing 767",
+      "Boeing 757",
+      "Boeing 787"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which airliner is the best-selling family of all time by orders, rivaling the 737?",
+    "choices": [
+      "Airbus A320",
+      "Boeing 777",
+      "Airbus A330",
+      "Embraer E-Jet"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Douglas airliner of the 1930s revolutionized air travel and served in WWII as the C-47?",
+    "choices": [
+      "DC-6",
+      "DC-3",
+      "DC-9",
+      "DC-10"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which German airship company gave its name to rigid airships?",
+    "choices": [
+      "Hindenburg",
+      "Parseval",
+      "Zeppelin",
+      "Schütte-Lanz"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which brothers made the first public manned hot-air balloon flight in 1783?",
+    "choices": [
+      "The Wright brothers",
+      "The Lumière brothers",
+      "The Grimm brothers",
+      "The Montgolfier brothers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which German glider pioneer was called the \"Glider King\" before the Wrights' flight?",
+    "choices": [
+      "Otto Lilienthal",
+      "Ferdinand von Zeppelin",
+      "Hugo Junkers",
+      "Claude Dornier"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What was the first plane to fly around the world nonstop without refueling, in 1986?",
+    "choices": [
+      "Spirit of St. Louis",
+      "Rutan Voyager",
+      "Solar Impulse",
+      "GlobalFlyer"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which solar-powered plane flew around the world from 2015 to 2016?",
+    "choices": [
+      "Helios",
+      "Sunseeker",
+      "Solar Impulse 2",
+      "Zephyr"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which American aviator was the first Black woman to earn a pilot's license, in 1921?",
+    "choices": [
+      "Amelia Earhart",
+      "Mae Jemison",
+      "Willa Brown",
+      "Bessie Coleman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which famous all-Black WWII fighter group were nicknamed the \"Red Tails\"?",
+    "choices": [
+      "Tuskegee Airmen",
+      "Flying Tigers",
+      "Doolittle Raiders",
+      "Black Sheep Squadron"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What were the American volunteer pilots who flew for China before Pearl Harbor called?",
+    "choices": [
+      "Red Tails",
+      "Flying Tigers",
+      "Night Witches",
+      "Black Sheep"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What were the Soviet women bomber pilots of WWII nicknamed by the Germans?",
+    "choices": [
+      "Red Valkyries",
+      "Iron Ladies",
+      "Night Witches",
+      "Sky Wolves"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which railway opened in 1825 as the first public railway using steam locomotives?",
+    "choices": [
+      "Liverpool and Manchester Railway",
+      "Great Western Railway",
+      "Baltimore and Ohio Railroad",
+      "Stockton and Darlington Railway"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which engineer built the Great Western Railway and the SS Great Britain?",
+    "choices": [
+      "Isambard Kingdom Brunel",
+      "George Stephenson",
+      "Thomas Telford",
+      "Robert Stephenson"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What is the standard track gauge used by most of the world's railways?",
+    "choices": [
+      "1,000 mm",
+      "1,435 mm (4 ft 8.5 in)",
+      "1,520 mm",
+      "1,676 mm"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Japanese bullet train line opened in 1964 between Tokyo and Osaka?",
+    "choices": [
+      "Sanyō Shinkansen",
+      "Tōhoku Shinkansen",
+      "Tōkaidō Shinkansen",
+      "Hokuriku Shinkansen"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Union Pacific steam engines were among the largest ever built?",
+    "choices": [
+      "Challenger",
+      "Mallard",
+      "Flying Scotsman",
+      "Big Boy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What is the world's longest railway tunnel, opened in Switzerland in 2016?",
+    "choices": [
+      "Gotthard Base Tunnel",
+      "Channel Tunnel",
+      "Seikan Tunnel",
+      "Simplon Tunnel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which bridge-tunnel links Denmark and Sweden?",
+    "choices": [
+      "Great Belt Bridge",
+      "Øresund Bridge",
+      "Storebælt Tunnel",
+      "Fehmarn Link"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What was the world's first iron-hulled, screw-propeller ocean steamship, launched in 1843?",
+    "choices": [
+      "SS Great Western",
+      "SS Great Eastern",
+      "SS Great Britain",
+      "RMS Titanic"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What was the name of the British battleship of 1906 that made all earlier battleships obsolete?",
+    "choices": [
+      "HMS Victory",
+      "HMS Hood",
+      "HMS Warrior",
+      "HMS Dreadnought"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which German battleship was sunk in 1941 after a famous chase?",
+    "choices": [
+      "Bismarck",
+      "Tirpitz",
+      "Graf Spee",
+      "Scharnhorst"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which British battlecruiser was sunk by the Bismarck in 1941?",
+    "choices": [
+      "HMS Prince of Wales",
+      "HMS Hood",
+      "HMS Repulse",
+      "HMS Rodney"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Japanese battleship was the largest ever built, sunk in 1945?",
+    "choices": [
+      "Musashi",
+      "Nagato",
+      "Yamato",
+      "Mikasa"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What was the name of the Swedish warship that sank on its maiden voyage in 1628 and is now in a museum?",
+    "choices": [
+      "Kronan",
+      "Mary Rose",
+      "Wasa Royal",
+      "Vasa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which Tudor warship of Henry VIII was raised from the sea in 1982?",
+    "choices": [
+      "Mary Rose",
+      "Golden Hind",
+      "Victory",
+      "Great Harry"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "Which polar ship of Ernest Shackleton was found on the seafloor in 2022?",
+    "choices": [
+      "Terra Nova",
+      "Endurance",
+      "Discovery",
+      "Fram"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What was the name of Amundsen's polar ship, now in a museum in Oslo?",
+    "choices": [
+      "Gjøa",
+      "Endurance",
+      "Fram",
+      "Maud"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Vehicles",
+    "difficulty": "hard",
+    "prompt": "What is the name of Thor Heyerdahl's balsa raft that crossed the Pacific in 1947?",
+    "choices": [
+      "Ra",
+      "Tigris",
+      "Fram",
+      "Kon-Tiki"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
