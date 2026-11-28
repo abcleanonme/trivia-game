@@ -158,7 +158,9 @@ private func finishedRound(correct: Int, of total: Int = 10, category: String = 
     @Test func levelUpPaysSparksAndBadgeAtFive() {
         var p = PlayerProgress()
         p.masteryCorrect["Science"] = 495
-        let rewards = p.record(finishedRound(correct: 6), kind: .solo)
+        // Midday, so no time-of-day achievement adds Sparks.
+        let noon = Calendar.current.date(bySettingHour: 12, minute: 0, second: 0, of: Date())!
+        let rewards = p.record(finishedRound(correct: 6), kind: .solo, at: noon)
         #expect(rewards.levelUps == [.init(category: "Science", level: 5)])
         #expect(rewards.newStamps.contains(.mastery(category: "Science", level: 5)))
         #expect(p.titles.contains("Science Buff"))

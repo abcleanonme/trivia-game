@@ -1,7 +1,7 @@
 import SwiftUI
 import TriviaKit
 
-/// You: Player Card, Daily streak, records, category mastery, stamps and
+/// You: Player Card, Daily streak, records, category mastery, achievements, stamps and
 /// head-to-head records with friends.
 struct ProfileView: View {
     @Environment(PlayerStore.self) private var store
@@ -83,24 +83,21 @@ struct ProfileView: View {
                     }
                 }
 
-                section("Stamps") {
-                    if p.stamps.isEmpty {
-                        Text("Stamps come from big moments: a perfect round, a 7-day Daily streak, level 5 in a category.")
-                            .font(.subheadline)
-                            .foregroundStyle(Theme.muted)
-                    } else {
-                        FlowLayout(spacing: 8) {
-                            ForEach(p.stamps.sorted { $0.name < $1.name }) { stamp in
-                                Label(stamp.name, systemImage: stamp.systemImage)
-                                    .font(.footnote.weight(.semibold))
-                                    .foregroundStyle(Theme.ink)
-                                    .padding(.horizontal, 12)
-                                    .padding(.vertical, 8)
-                                    .background(Theme.pill.fill(Theme.card))
-                                    .overlay(Theme.pill.stroke(Theme.ink, lineWidth: 1.5))
+                section("Achievements") {
+                    NavigationLink { AchievementsView() } label: {
+                        AchievementsSummary(unlocked: p.achievements.count, total: AchievementCatalog.all.count)
+                            .overlay(alignment: .trailing) {
+                                Image(systemName: "chevron.right").font(.footnote.bold())
+                                    .foregroundStyle(Theme.muted).padding(.trailing, Theme.cardPadding)
+                                    .accessibilityHidden(true)
                             }
-                        }
                     }
+                    .buttonStyle(.plain)
+                    .accessibilityHint("Shows every achievement and stamp")
+                }
+
+                section("Stamps") {
+                    StampList(stamps: p.stamps)
                 }
 
                 section("Friends") {

@@ -187,6 +187,7 @@ extension GameCenter {
     /// event round, and the lifetime boards. Cheap to call often.
     func postScores(after kind: RoundKind?) {
         guard !isDemo, auth == .signedIn else { return }
+        reportAchievements()
         let progress = store.progress
         let today = store.today
         var posts: [(FriendBoard, Int, Int)] = []

@@ -49,6 +49,9 @@ final class PlayerStore {
     /// Called after a solo, Daily or event round is credited, so Game
     /// Center can post the new scores to friends' leaderboards.
     @ObservationIgnored var onRoundRecorded: (@MainActor (RoundKind) -> Void)?
+    /// Called when achievements unlock outside a round (shop, friend
+    /// match), so Game Center can show them too.
+    @ObservationIgnored var onAchievementsChanged: (@MainActor () -> Void)?
     private static let walletKey = "wallet.v1"
     private static let progressKey = "progress.v1"
     private static let seenKey = "seenQuestions.v1"
@@ -72,6 +75,9 @@ final class PlayerStore {
             seen = migrated
         }
         applyTheme()
+        // Achievements added in an update: pay out whatever older play
+        // already earned.
+        unlockAchievements()
     }
 
     // MARK: Today
@@ -151,6 +157,8 @@ final class PlayerStore {
     /// than most players reach, so only the ones shown count.
     func finishChallenge(_ session: GameSession) {
         remember(session.shownQuestions[...])
+        progress.notePlayed(session)
+        unlockAchievements()
     }
 
     private func remember(_ questions: ArraySlice<Question>) {
@@ -162,7 +170,10 @@ final class PlayerStore {
 
     @discardableResult
     func buy(_ cosmetic: Cosmetic) -> Bool {
+        let before = wallet.sparks
         guard progress.inventory.buy(cosmetic.id, with: &wallet) else { return false }
+        progress.noteSpent(before - wallet.sparks)
+        unlockAchievements()
         progress.inventory.equip(cosmetic.id)
         SoundEffects.shared.play(.purchase)
         saveWallet()
@@ -205,10 +216,11 @@ final class PlayerStore {
 
     /// For the multiplayer layer: record a finished friend match. Each
     /// match ID counts once, however often Game Center reports it.
+    /// `margin` is how many points the match was decided by, when known.
     func recordMatch(_ outcome: ChallengeOutcome, against friendID: String, name: String,
-                     matchID: String, at date: Date) {
+                     matchID: String, at date: Date, margin: Int? = nil) {
         guard progress.recordMatch(outcome, against: friendID, name: name, matchID: matchID, at: date) != nil else { return }
-        saveProgress()
+        unlockAchievements(moments: AchievementCatalog.moments(afterMatch: outcome, margin: margin))
     }
 
     /// Carries over which matches older builds already counted.
@@ -227,6 +239,7 @@ final class PlayerStore {
         guard wallet.count(of: powerUp) > 0, session.canUse(powerUp) else { return false }
         session.use(powerUp)
         wallet.consume(powerUp)
+        progress.noteUsed(powerUp)
         saveWallet()
         return true
     }
@@ -235,9 +248,26 @@ final class PlayerStore {
     /// afford the offer or it would go over the stock limit.
     @discardableResult
     func buy(_ offer: PowerUpOffer) -> Bool {
+        let before = wallet.sparks
         guard wallet.buy(offer) else { return false }
+        progress.noteSpent(before - wallet.sparks)
         saveWallet()
+        unlockAchievements()
         return true
+    }
+
+    /// Unlocks achievements reached outside a round's summary, pays their
+    /// Sparks and saves. Rounds unlock theirs in `finish`.
+    @discardableResult
+    private func unlockAchievements(moments: Set<String> = []) -> [Achievement] {
+        let earned = progress.checkAchievements(moments: moments)
+        if !earned.isEmpty {
+            wallet.earn(sparks: earned.reduce(0) { $0 + $1.sparks })
+            saveWallet()
+            onAchievementsChanged?()
+        }
+        saveProgress()
+        return earned
     }
 
     func award(sparks: Int) {

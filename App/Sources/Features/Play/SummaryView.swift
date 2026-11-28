@@ -92,7 +92,7 @@ struct SummaryView: View {
                 .accessibilityElement(children: .combine)
                 .staggeredAppear(4, step: 0.12)
 
-                if let rewards, !(rewards.levelUps.isEmpty && rewards.newStamps.isEmpty
+                if let rewards, !(rewards.levelUps.isEmpty && rewards.newStamps.isEmpty && rewards.newAchievements.isEmpty
                                   && rewards.unlocked.isEmpty && rewards.eventSparks == 0) {
                     RewardsCard(rewards: rewards)
                         .staggeredAppear(5, step: 0.12)
