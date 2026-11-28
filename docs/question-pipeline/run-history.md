@@ -18,6 +18,7 @@ The writer and reviewer tasks each append a row per run. Rules live in writer-ru
 | 2026-11-22 | #24 | 150 (Books and Nature, oldest first) | #24: 379 kept (8 fixed, 92 relabeled easier), 21 duplicates removed. Backlog: 128 kept (7 fixed, 19 relabeled), 22 removed (18 duplicates, 4 minutiae or giveaways). 458 backlog questions still unreviewed. |
 | 2026-11-25 | #29 | 150 (Nature and Sports, oldest first), stacked on #25 | #29: 388 kept (3 fixed, 10 relabeled), 12 duplicates removed. Backlog: 136 kept (5 fixed, 35 relabeled, mostly down to easier), 14 removed (7 duplicates, 7 minutiae or ambiguous). 308 backlog questions still unreviewed. |
 | 2026-11-28 | #29 and #33 folded onto main | Last 308 (Tech, TV, Pop Culture, a few Cartoons and Sports) | Backlog: 272 kept (8 fixed, 46 relabeled, 42 moved to the right category: animated to Cartoons, video games to Games, pre-2022 Pop Culture to TV/Music/Movies), 36 removed (24 duplicates of bank or event facts, 12 giveaways or minutiae). originals-ai.json now has no unreviewed entries. |
+| 2026-11-28 | OpenTDB hard re-rate | All 3,062 hard opentdb.json questions | 788 kept as hard, 207 relabeled medium, 27 relabeled easy, 2,040 removed (813 of them Games minutiae such as item stats and release years; the rest obscure studio/voice-actor/date trivia, a few factually wrong or outdated, e.g. Cleveland as the only non-consecutive president, Rooney as England's top scorer). opentdb.json 4,483 -> 2,443. |
 
 ## Notes for future runs
 
