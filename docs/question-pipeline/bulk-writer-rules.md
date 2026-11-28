@@ -69,4 +69,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Pop Culture | 166 written, 151 kept (63/59/29) | 333 |
 | 2026-11-28 | #38 | Art | 197 written, 194 kept (57/90/47) | 386 |
 | 2026-11-28 | #38 | Nature | 271 written, 260 kept (87/131/42) | 475 |
-| 2026-11-28 | #38 | Books | 189 (59/77/53), unreviewed | 432 |
+| 2026-11-28 | #38 | Books | 189 written, 140 kept (52/63/25) | 383 |
