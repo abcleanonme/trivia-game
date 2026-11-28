@@ -1,0 +1,2354 @@
+[
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "How many players are on a baseball team on the field when defending?",
+    "choices": [
+      "10",
+      "11",
+      "9",
+      "8"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "How many players are on an ice hockey team on the ice, including the goalie?",
+    "choices": [
+      "5",
+      "7",
+      "8",
+      "6"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "How many balls give a batter a walk in baseball?",
+    "choices": [
+      "3",
+      "4",
+      "5",
+      "2"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you call getting the ball in the hole with one shot in golf?",
+    "choices": [
+      "Ace birdie",
+      "Hole in one",
+      "Double eagle",
+      "Chip shot"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you call a serve the opponent can't touch in tennis?",
+    "choices": [
+      "A let",
+      "A fault",
+      "A volley",
+      "An ace"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do players sweep the ice in front of a sliding stone?",
+    "choices": [
+      "Ice hockey",
+      "Bobsled",
+      "Speed skating",
+      "Curling"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What sport is the Tour de France?",
+    "choices": [
+      "Running",
+      "Car racing",
+      "Cycling",
+      "Horse racing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What color jersey does the leader of the Tour de France wear?",
+    "choices": [
+      "Green",
+      "Red",
+      "Polka-dot",
+      "Yellow"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport has a \"home run\"?",
+    "choices": [
+      "Cricket",
+      "Baseball",
+      "Soccer",
+      "Golf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What is the name of the championship series of Major League Baseball?",
+    "choices": [
+      "The Super Bowl",
+      "The Big Series",
+      "The Pennant",
+      "The World Series"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What trophy does the NHL champion win?",
+    "choices": [
+      "The Stanley Cup",
+      "The Larry O'Brien Trophy",
+      "The Lombardi Trophy",
+      "The Grey Cup"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "How often are the Summer Olympics held?",
+    "choices": [
+      "Every two years",
+      "Every four years",
+      "Every year",
+      "Every five years"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What medal is given for first place at the Olympics?",
+    "choices": [
+      "Silver",
+      "Bronze",
+      "Platinum",
+      "Gold"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport would you perform a \"triple axel\"?",
+    "choices": [
+      "Gymnastics",
+      "Figure skating",
+      "Diving",
+      "Skiing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do athletes use a pommel horse and balance beam?",
+    "choices": [
+      "Track and field",
+      "Equestrian",
+      "Gymnastics",
+      "Diving"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do you try to knock down your opponent within rounds?",
+    "choices": [
+      "Boxing",
+      "Wrestling",
+      "Judo",
+      "Fencing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do competitors fight with swords?",
+    "choices": [
+      "Kendo",
+      "Fencing",
+      "Judo",
+      "Archery"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do you shoot arrows at a target?",
+    "choices": [
+      "Darts",
+      "Shooting",
+      "Archery",
+      "Biathlon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do riders jump horses over fences?",
+    "choices": [
+      "Polo",
+      "Dressage",
+      "Rodeo",
+      "Show jumping"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport uses a bat, wickets and a pitch?",
+    "choices": [
+      "Cricket",
+      "Baseball",
+      "Hockey",
+      "Lacrosse"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In soccer, which player can use their hands?",
+    "choices": [
+      "The striker",
+      "The goalkeeper",
+      "The captain",
+      "The defender"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What card does a soccer referee show to send a player off?",
+    "choices": [
+      "Yellow card",
+      "Green card",
+      "Red card",
+      "Blue card"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you call it when a player scores three goals in one game?",
+    "choices": [
+      "A triple",
+      "A treble shot",
+      "A three-peat",
+      "A hat trick"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "How often is the FIFA World Cup held?",
+    "choices": [
+      "Every two years",
+      "Every four years",
+      "Every three years",
+      "Every five years"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which Argentine soccer star played most of his career at Barcelona?",
+    "choices": [
+      "Diego Maradona",
+      "Sergio Agüero",
+      "Ángel Di María",
+      "Lionel Messi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which NBA star is nicknamed \"King James\"?",
+    "choices": [
+      "Michael Jordan",
+      "LeBron James",
+      "James Harden",
+      "Kevin Durant"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which NBA team did Kobe Bryant play his whole career for?",
+    "choices": [
+      "Chicago Bulls",
+      "Boston Celtics",
+      "Los Angeles Lakers",
+      "Miami Heat"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which team did Michael Jordan win six titles with?",
+    "choices": [
+      "Los Angeles Lakers",
+      "Boston Celtics",
+      "Detroit Pistons",
+      "Chicago Bulls"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which golfer is nicknamed \"Tiger\"?",
+    "choices": [
+      "Tiger Woods",
+      "Phil Mickelson",
+      "Rory McIlroy",
+      "Jack Nicklaus"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sprinter is famous for his \"Lightning Bolt\" pose?",
+    "choices": [
+      "Carl Lewis",
+      "Usain Bolt",
+      "Tyson Gay",
+      "Yohan Blake"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which country is Usain Bolt from?",
+    "choices": [
+      "USA",
+      "Trinidad and Tobago",
+      "Jamaica",
+      "Bahamas"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which tennis sisters have both been world No. 1?",
+    "choices": [
+      "Venus and Serena Williams",
+      "The Radwańska sisters",
+      "The Bryan sisters",
+      "The Pliskova sisters"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which boxer said he could \"float like a butterfly, sting like a bee\"?",
+    "choices": [
+      "Mike Tyson",
+      "Muhammad Ali",
+      "Joe Frazier",
+      "George Foreman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Wayne Gretzky famous for?",
+    "choices": [
+      "Baseball",
+      "Basketball",
+      "Ice hockey",
+      "Golf"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Tom Brady famous for?",
+    "choices": [
+      "Baseball",
+      "Basketball",
+      "Ice hockey",
+      "American football"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Simone Biles famous for?",
+    "choices": [
+      "Gymnastics",
+      "Swimming",
+      "Track and field",
+      "Figure skating"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Babe Ruth famous for?",
+    "choices": [
+      "Football",
+      "Baseball",
+      "Boxing",
+      "Golf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Pelé famous for?",
+    "choices": [
+      "Basketball",
+      "Tennis",
+      "Soccer",
+      "Boxing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is Shaquille O'Neal famous for?",
+    "choices": [
+      "Football",
+      "Baseball",
+      "Wrestling",
+      "Basketball"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What is the playing area in boxing called?",
+    "choices": [
+      "A ring",
+      "A court",
+      "A pitch",
+      "A rink"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you call the playing area in tennis?",
+    "choices": [
+      "A pitch",
+      "A court",
+      "A field",
+      "A rink"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you call the area where ice hockey is played?",
+    "choices": [
+      "A court",
+      "A pitch",
+      "A rink",
+      "A diamond"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What shape is a baseball infield often called?",
+    "choices": [
+      "A circle",
+      "A square",
+      "A triangle",
+      "A diamond"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In American football, what do you call the area where touchdowns are scored?",
+    "choices": [
+      "The end zone",
+      "The red zone",
+      "The goal box",
+      "The pocket"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What is the name of the stick used to hit the ball in golf?",
+    "choices": [
+      "A bat",
+      "A club",
+      "A racket",
+      "A mallet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What do you use to hit the ball in tennis?",
+    "choices": [
+      "A paddle",
+      "A bat",
+      "A racket",
+      "A club"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do you \"spike\" and \"set\"?",
+    "choices": [
+      "Basketball",
+      "Tennis",
+      "Badminton",
+      "Volleyball"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which water sport uses a board to ride waves?",
+    "choices": [
+      "Surfing",
+      "Rowing",
+      "Kayaking",
+      "Diving"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What kind of racing is the Indianapolis 500?",
+    "choices": [
+      "Horse racing",
+      "Bike racing",
+      "Car racing",
+      "Boat racing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is played in the NBA?",
+    "choices": [
+      "Baseball",
+      "Football",
+      "Hockey",
+      "Basketball"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What does NFL stand for?",
+    "choices": [
+      "North Football League",
+      "National Football League",
+      "National Field League",
+      "New Football League"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport is played in the Premier League?",
+    "choices": [
+      "Rugby",
+      "Cricket",
+      "Basketball",
+      "Soccer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "In which sport do you throw darts at a board?",
+    "choices": [
+      "Archery",
+      "Darts",
+      "Bowling",
+      "Shuffleboard"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "What is the highest belt color in many karate styles?",
+    "choices": [
+      "Red",
+      "Brown",
+      "Black",
+      "Gold"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which country invented the martial art of taekwondo?",
+    "choices": [
+      "South Korea",
+      "Japan",
+      "China",
+      "Thailand"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which sport features \"Formula 1\" racing?",
+    "choices": [
+      "Motorcycle racing",
+      "Car racing",
+      "Boat racing",
+      "Bike racing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which winter sport uses a sled and has athletes sliding headfirst?",
+    "choices": [
+      "Luge",
+      "Bobsled",
+      "Skeleton",
+      "Curling"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "easy",
+    "prompt": "Which skiing event involves jumping off a huge ramp?",
+    "choices": [
+      "Slalom",
+      "Downhill",
+      "Moguls",
+      "Ski jumping"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How long is a marathon in kilometers, roughly?",
+    "choices": [
+      "40 km",
+      "45 km",
+      "42.2 km",
+      "38.5 km"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many minutes is a regular NBA game, not counting overtime?",
+    "choices": [
+      "40",
+      "60",
+      "44",
+      "48"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many minutes is a regular soccer match, not counting stoppage time?",
+    "choices": [
+      "90",
+      "80",
+      "100",
+      "120"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many periods are in an ice hockey game?",
+    "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many quarters are in an NFL game?",
+    "choices": [
+      "Two",
+      "Three",
+      "Four",
+      "Six"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many innings are in a standard baseball game?",
+    "choices": [
+      "Seven",
+      "Eight",
+      "Ten",
+      "Nine"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many players are on a volleyball team on the court?",
+    "choices": [
+      "Five",
+      "Six",
+      "Seven",
+      "Four"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "How many Grand Slam tennis tournaments are there each year?",
+    "choices": [
+      "Three",
+      "Five",
+      "Six",
+      "Four"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Grand Slam tournament is played on clay?",
+    "choices": [
+      "French Open",
+      "Wimbledon",
+      "US Open",
+      "Australian Open"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the name of the French Open's famous stadium?",
+    "choices": [
+      "Flushing Meadows",
+      "Melbourne Park",
+      "Roland Garros",
+      "Centre Court"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which tennis player has won the most French Open titles?",
+    "choices": [
+      "Novak Djokovic",
+      "Roger Federer",
+      "Björn Borg",
+      "Rafael Nadal"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which tennis player has won the most men's Grand Slam singles titles?",
+    "choices": [
+      "Novak Djokovic",
+      "Rafael Nadal",
+      "Roger Federer",
+      "Pete Sampras"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Swiss tennis star won eight Wimbledon titles?",
+    "choices": [
+      "Stan Wawrinka",
+      "Roger Federer",
+      "Martina Hingis",
+      "Björn Borg"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Where is the Masters golf tournament played?",
+    "choices": [
+      "Pebble Beach",
+      "St Andrews",
+      "Pinehurst",
+      "Augusta National"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Scottish town is called the \"home of golf\"?",
+    "choices": [
+      "St Andrews",
+      "Carnoustie",
+      "Troon",
+      "Gleneagles"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which team competition pits golfers from the US against Europe?",
+    "choices": [
+      "The Presidents Cup",
+      "The Ryder Cup",
+      "The Walker Cup",
+      "The Solheim Cup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which team has won the most NBA championships, tied with the Lakers?",
+    "choices": [
+      "Chicago Bulls",
+      "Golden State Warriors",
+      "Boston Celtics",
+      "San Antonio Spurs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which NFL team has the \"Cheesehead\" fans?",
+    "choices": [
+      "Chicago Bears",
+      "Minnesota Vikings",
+      "Detroit Lions",
+      "Green Bay Packers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which baseball team plays at Fenway Park?",
+    "choices": [
+      "New York Yankees",
+      "Boston Red Sox",
+      "Chicago Cubs",
+      "Baltimore Orioles"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which baseball team plays at Wrigley Field?",
+    "choices": [
+      "Chicago White Sox",
+      "St. Louis Cardinals",
+      "Chicago Cubs",
+      "Milwaukee Brewers"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which baseball team has won the most World Series titles?",
+    "choices": [
+      "St. Louis Cardinals",
+      "Boston Red Sox",
+      "Los Angeles Dodgers",
+      "New York Yankees"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the green wall in Fenway Park's left field called?",
+    "choices": [
+      "The Green Monster",
+      "The Big Green",
+      "The Emerald Wall",
+      "The Ivy Wall"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Japanese star plays as both pitcher and hitter for the Los Angeles Dodgers?",
+    "choices": [
+      "Ichiro Suzuki",
+      "Yu Darvish",
+      "Shohei Ohtani",
+      "Hideki Matsui"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which country has won the most Olympic gold medals in men's ice hockey?",
+    "choices": [
+      "Canada",
+      "Soviet Union",
+      "USA",
+      "Sweden"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What was the 1980 US Olympic hockey win over the Soviet Union called?",
+    "choices": [
+      "The Cold War Classic",
+      "The Miracle on Ice",
+      "The Lake Placid Upset",
+      "The Big Freeze"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which English soccer club is nicknamed \"the Red Devils\"?",
+    "choices": [
+      "Liverpool",
+      "Arsenal",
+      "Manchester United",
+      "Manchester City"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which English club is nicknamed \"the Gunners\"?",
+    "choices": [
+      "Arsenal",
+      "Chelsea",
+      "Tottenham Hotspur",
+      "West Ham"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Spanish club plays at the Camp Nou?",
+    "choices": [
+      "Real Madrid",
+      "Valencia",
+      "Barcelona",
+      "Espanyol"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which country hosted the 2014 FIFA World Cup?",
+    "choices": [
+      "South Africa",
+      "Germany",
+      "Russia",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which country's women's team has won the most FIFA Women's World Cups?",
+    "choices": [
+      "Germany",
+      "USA",
+      "Norway",
+      "Japan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What do you call a cricket score of 100 runs by one batter?",
+    "choices": [
+      "A ton up",
+      "A hundredth",
+      "A century",
+      "A centurion"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which country invented rugby?",
+    "choices": [
+      "England",
+      "New Zealand",
+      "Wales",
+      "South Africa"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the name of New Zealand's rugby team?",
+    "choices": [
+      "The Wallabies",
+      "The All Blacks",
+      "The Springboks",
+      "The Lions"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the haka?",
+    "choices": [
+      "A kick in rugby",
+      "A type of scrum",
+      "A Māori war dance performed by New Zealand's team",
+      "A team chant from Fiji"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the name of South Africa's rugby team?",
+    "choices": [
+      "The Wallabies",
+      "The All Blacks",
+      "The Pumas",
+      "The Springboks"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which sport uses a \"scrum\" to restart play?",
+    "choices": [
+      "American football",
+      "Rugby",
+      "Lacrosse",
+      "Water polo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which sport uses a long-handled stick with a net to catch and throw a ball?",
+    "choices": [
+      "Field hockey",
+      "Polo",
+      "Lacrosse",
+      "Hurling"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Irish sport uses a stick called a hurley?",
+    "choices": [
+      "Gaelic football",
+      "Shinty",
+      "Camogie",
+      "Hurling"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the main event of sumo wrestling about?",
+    "choices": [
+      "Pushing your opponent out of the ring",
+      "Pinning them for three seconds",
+      "Scoring kicks",
+      "Throwing them twice"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "In which country did sumo wrestling originate?",
+    "choices": [
+      "China",
+      "Japan",
+      "Mongolia",
+      "Korea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which sport has events called the clean and jerk and the snatch?",
+    "choices": [
+      "Wrestling",
+      "Gymnastics",
+      "Weightlifting",
+      "Shot put"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "In track and field, what do you call a race where runners pass a baton?",
+    "choices": [
+      "A sprint",
+      "A hurdle race",
+      "A steeplechase",
+      "A relay"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which track event has runners jump over barriers and water pits?",
+    "choices": [
+      "Steeplechase",
+      "Hurdles",
+      "Relay",
+      "Pentathlon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which event has ten track and field events over two days?",
+    "choices": [
+      "Heptathlon",
+      "Decathlon",
+      "Pentathlon",
+      "Triathlon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What three sports make up a triathlon?",
+    "choices": [
+      "Running, jumping and throwing",
+      "Swimming, rowing and running",
+      "Swimming, cycling and running",
+      "Cycling, skiing and shooting"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which country has won the most Winter Olympic medals?",
+    "choices": [
+      "Norway",
+      "USA",
+      "Germany",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Italian cities hosted the 2026 Winter Olympics?",
+    "choices": [
+      "Rome and Turin",
+      "Venice and Verona",
+      "Milan and Cortina d'Ampezzo",
+      "Florence and Bologna"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which city hosted the 2016 Summer Olympics?",
+    "choices": [
+      "Rio de Janeiro",
+      "London",
+      "Tokyo",
+      "Beijing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which city will host the 2032 Summer Olympics?",
+    "choices": [
+      "Doha",
+      "Brisbane",
+      "Madrid",
+      "Istanbul"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is lit at the opening of each Olympic Games?",
+    "choices": [
+      "The Olympic tree",
+      "A giant candle",
+      "A golden torch",
+      "The Olympic flame"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which F1 driver holds the record for most wins, ahead of Michael Schumacher?",
+    "choices": [
+      "Lewis Hamilton",
+      "Max Verstappen",
+      "Sebastian Vettel",
+      "Ayrton Senna"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which Italian Formula 1 team uses a prancing horse logo?",
+    "choices": [
+      "Lamborghini",
+      "Ferrari",
+      "Alfa Romeo",
+      "Maserati"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which famous street circuit hosts a glamorous Formula 1 race on the French Riviera?",
+    "choices": [
+      "Monza",
+      "Silverstone",
+      "Monaco",
+      "Le Mans"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What flag signals the winner crossing the finish line in car racing?",
+    "choices": [
+      "Checkered flag",
+      "Green flag",
+      "Yellow flag",
+      "White flag"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which flag in racing means a final lap?",
+    "choices": [
+      "Red flag",
+      "White flag",
+      "Black flag",
+      "Blue flag"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is it called when a horse wins the Kentucky Derby, Preakness and Belmont in one year?",
+    "choices": [
+      "Triple Crown",
+      "Grand Slam",
+      "Big Three",
+      "Racing Treble"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which British horse race over big fences is held at Aintree?",
+    "choices": [
+      "The Derby",
+      "The Grand National",
+      "Royal Ascot",
+      "The Gold Cup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What martial art did Bruce Lee develop?",
+    "choices": [
+      "Wing Chun",
+      "Kung fu",
+      "Krav Maga",
+      "Jeet Kune Do"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "What is the name of the top mixed martial arts promotion?",
+    "choices": [
+      "UFC",
+      "WWE",
+      "Bellator",
+      "ONE Championship"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which entertainment company runs WrestleMania?",
+    "choices": [
+      "UFC",
+      "WWE",
+      "AEW",
+      "NWA"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which skateboarder landed the first \"900\" at the X Games in 1999?",
+    "choices": [
+      "Rodney Mullen",
+      "Bob Burnquist",
+      "Shaun White",
+      "Tony Hawk"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which snowboarder won three Olympic golds and is nicknamed \"the Flying Tomato\"?",
+    "choices": [
+      "Shaun White",
+      "Chloe Kim",
+      "Mark McMorris",
+      "Travis Rice"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which NBA player holds the record for most career points?",
+    "choices": [
+      "Kareem Abdul-Jabbar",
+      "Karl Malone",
+      "Kobe Bryant",
+      "LeBron James"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which NBA star is famous for long three-point shots with the Golden State Warriors?",
+    "choices": [
+      "Stephen Curry",
+      "Klay Thompson",
+      "Kevin Durant",
+      "Draymond Green"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "medium",
+    "prompt": "Which female sprinter is known as \"Flo-Jo\"?",
+    "choices": [
+      "Jackie Joyner-Kersee",
+      "Florence Griffith-Joyner",
+      "Wilma Rudolph",
+      "Marion Jones"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which golfer won the Masters in 1997 by a record 12 strokes?",
+    "choices": [
+      "Tiger Woods",
+      "Phil Mickelson",
+      "Ernie Els",
+      "Vijay Singh"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is a golf score of four under par on one hole called?",
+    "choices": [
+      "Albatross",
+      "Eagle",
+      "Condor",
+      "Phoenix"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "In bowling, what do you call three strikes in a row?",
+    "choices": [
+      "A hambone",
+      "A triple",
+      "A strike-out",
+      "A turkey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "In cricket, what do you call a bowler taking three wickets with three balls in a row?",
+    "choices": [
+      "A hat-trick",
+      "A maiden",
+      "A treble",
+      "A golden over"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "In cricket, what is an over with no runs scored called?",
+    "choices": [
+      "A dead over",
+      "A maiden over",
+      "A blank over",
+      "A duck over"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "How many balls are bowled in a standard cricket over?",
+    "choices": [
+      "Five",
+      "Eight",
+      "Six",
+      "Ten"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Australian batter retired with a Test average of 99.94?",
+    "choices": [
+      "Don Bradman",
+      "Ricky Ponting",
+      "Steve Smith",
+      "Allan Border"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Indian batter is nicknamed \"the Little Master\"?",
+    "choices": [
+      "Virat Kohli",
+      "Sachin Tendulkar",
+      "Sunil Gavaskar",
+      "MS Dhoni"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which baseball player hit 762 career home runs, the MLB record?",
+    "choices": [
+      "Hank Aaron",
+      "Babe Ruth",
+      "Alex Rodriguez",
+      "Barry Bonds"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which baseball team broke its \"Curse of the Bambino\" in 2004?",
+    "choices": [
+      "Chicago Cubs",
+      "Boston Red Sox",
+      "New York Yankees",
+      "Cleveland Guardians"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which team broke a 108-year World Series drought in 2016?",
+    "choices": [
+      "Boston Red Sox",
+      "Cleveland Indians",
+      "Chicago Cubs",
+      "Houston Astros"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "In baseball, what is a \"perfect game\"?",
+    "choices": [
+      "A no-hitter with 20 strikeouts",
+      "Winning by 10 runs",
+      "Every batter scores",
+      "No opposing batter reaches base"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is the NBA championship trophy called?",
+    "choices": [
+      "Larry O'Brien Trophy",
+      "Naismith Trophy",
+      "Lombardi Trophy",
+      "Commissioner's Cup"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is the Super Bowl trophy called?",
+    "choices": [
+      "Pete Rozelle Trophy",
+      "Vince Lombardi Trophy",
+      "George Halas Cup",
+      "Walter Camp Trophy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Who invented basketball in 1891?",
+    "choices": [
+      "Abner Doubleday",
+      "Walter Camp",
+      "James Naismith",
+      "William Morgan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What was used as the first basketball hoops?",
+    "choices": [
+      "Laundry bins",
+      "Barrel hoops",
+      "Fishing nets",
+      "Peach baskets"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which NBA player scored 100 points in a single game in 1962?",
+    "choices": [
+      "Wilt Chamberlain",
+      "Bill Russell",
+      "Elgin Baylor",
+      "Jerry West"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Whose silhouette is the NBA logo said to be based on?",
+    "choices": [
+      "Michael Jordan",
+      "Jerry West",
+      "Bill Russell",
+      "Magic Johnson"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is the oldest trophy in professional North American sports?",
+    "choices": [
+      "The Stanley Cup",
+      "The Grey Cup",
+      "The Lombardi Trophy",
+      "The Commissioner's Trophy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is the oldest of tennis's four Grand Slam tournaments?",
+    "choices": [
+      "US Open",
+      "Wimbledon",
+      "French Open",
+      "Australian Open"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which woman tennis player completed a \"Golden Slam\" in 1988?",
+    "choices": [
+      "Martina Navratilova",
+      "Chris Evert",
+      "Monica Seles",
+      "Steffi Graf"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which tennis player won a record nine Wimbledon women's singles titles?",
+    "choices": [
+      "Martina Navratilova",
+      "Serena Williams",
+      "Steffi Graf",
+      "Billie Jean King"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which tennis star beat Bobby Riggs in the 1973 \"Battle of the Sexes\"?",
+    "choices": [
+      "Chris Evert",
+      "Billie Jean King",
+      "Margaret Court",
+      "Evonne Goolagong"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which country has won the most Davis Cup titles?",
+    "choices": [
+      "Australia",
+      "France",
+      "USA",
+      "Spain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which F1 driver won seven world titles, tied with Lewis Hamilton?",
+    "choices": [
+      "Ayrton Senna",
+      "Alain Prost",
+      "Juan Manuel Fangio",
+      "Michael Schumacher"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Brazilian F1 legend died at Imola in 1994?",
+    "choices": [
+      "Ayrton Senna",
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Dutch driver won four straight F1 titles from 2021 to 2024?",
+    "choices": [
+      "Charles Leclerc",
+      "Max Verstappen",
+      "Lando Norris",
+      "Valtteri Bottas"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which cyclist won seven Tour de France titles later stripped for doping?",
+    "choices": [
+      "Miguel Induráin",
+      "Eddy Merckx",
+      "Lance Armstrong",
+      "Chris Froome"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which jersey goes to the best climber in the Tour de France?",
+    "choices": [
+      "Green jersey",
+      "White jersey",
+      "Yellow jersey",
+      "Polka-dot jersey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Kenyan runner became the first to run a marathon distance under two hours, in 2019?",
+    "choices": [
+      "Eliud Kipchoge",
+      "Kelvin Kiptum",
+      "Paul Tergat",
+      "Haile Gebrselassie"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which Swedish pole vaulter has broken the world record many times?",
+    "choices": [
+      "Sergey Bubka",
+      "Renaud Lavillenie",
+      "Sam Kendricks",
+      "Armand Duplantis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which country has won the most Olympic medals overall?",
+    "choices": [
+      "USA",
+      "Soviet Union",
+      "China",
+      "Great Britain"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Who founded the modern Olympic Games?",
+    "choices": [
+      "Avery Brundage",
+      "Juan Antonio Samaranch",
+      "Pierre de Coubertin",
+      "Baron Haussmann"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What do the five Olympic rings represent?",
+    "choices": [
+      "Five ancient Greek sports",
+      "Five founding nations",
+      "Five virtues",
+      "The five inhabited continents"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which famous horse won the US Triple Crown in 1973 with a 31-length Belmont win?",
+    "choices": [
+      "Secretariat",
+      "Seattle Slew",
+      "Affirmed",
+      "American Pharoah"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which horse won the US Triple Crown in 2015, ending a 37-year drought?",
+    "choices": [
+      "Justify",
+      "American Pharoah",
+      "California Chrome",
+      "Funny Cide"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "What is the name of the yacht race trophy, the oldest in international sport?",
+    "choices": [
+      "Admiral's Cup",
+      "Volvo Trophy",
+      "America's Cup",
+      "Vendée Cup"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which boxer fought Muhammad Ali in the \"Rumble in the Jungle\"?",
+    "choices": [
+      "Joe Frazier",
+      "Sonny Liston",
+      "Ken Norton",
+      "George Foreman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which boxer retired undefeated at 50–0?",
+    "choices": [
+      "Rocky Marciano",
+      "Floyd Mayweather Jr.",
+      "Joe Calzaghe",
+      "Andre Ward"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which boxer was the first to win titles in eight weight divisions?",
+    "choices": [
+      "Floyd Mayweather",
+      "Oscar De La Hoya",
+      "Manny Pacquiao",
+      "Sugar Ray Leonard"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which sport's world governing body is FIFA?",
+    "choices": [
+      "Basketball",
+      "Field hockey",
+      "Volleyball",
+      "Soccer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which sport's top European club competition began in 1955 as the European Cup?",
+    "choices": [
+      "Soccer",
+      "Basketball",
+      "Rugby",
+      "Ice hockey"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which country did Johan Cruyff and \"Total Football\" come from?",
+    "choices": [
+      "Belgium",
+      "Germany",
+      "Netherlands",
+      "Spain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which German striker holds the record for most World Cup goals?",
+    "choices": [
+      "Gerd Müller",
+      "Thomas Müller",
+      "Jürgen Klinsmann",
+      "Miroslav Klose"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Sports",
+    "difficulty": "hard",
+    "prompt": "Which English club went unbeaten through the 2003–04 Premier League season?",
+    "choices": [
+      "Manchester United",
+      "Arsenal",
+      "Chelsea",
+      "Liverpool"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]

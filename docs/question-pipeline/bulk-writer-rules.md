@@ -45,6 +45,7 @@ categories that already have lots of hard questions get new easy and medium only
 
 ## Lessons from review
 
+- Books batch 1 (reviewer): most removals were reverse repeats, e.g. "Which Bram Stoker novel features a count?" when the bank already asks "Who wrote Dracula?". The checker now rejects these (an existing answer named in the prompt and this answer named in the existing prompt). Hard should come from opening lines, settings and minor-but-famous details, not author/title flips.
 - Space batch 1 (reviewer): don't label as easy what a casual adult wouldn't know (meteoroid, zenith, agency acronyms). No distractor that is also technically true. No two questions in a batch where one prompt gives away the other's answer, and no same-fact pairs inside a batch. Skip giveaways where the answer is in the prompt.
 - Human Body batch 1 (reviewer): medical terms and "who discovered" facts collide with OpenTDB most, so check them hardest (the checker now prints WARN lines for same-answer matches). Specialist anatomy (villi, cilia, SA node, rods/cones) is hard, not medium.
 - Words batch 1 (reviewer): famous "hard" facts (Rosetta Stone, runes, Norman Conquest, Webster) are medium. Watch for distractors that are also valid answers ("cactuses").
@@ -70,3 +71,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Art | 197 written, 194 kept (57/90/47) | 386 |
 | 2026-11-28 | #38 | Nature | 271 written, 260 kept (87/131/42) | 475 |
 | 2026-11-28 | #38 | Books | 189 written, 140 kept (52/63/25) | 383 |
+| 2026-11-28 | #38 | Sports | 168 (58/65/45), unreviewed | 450 |

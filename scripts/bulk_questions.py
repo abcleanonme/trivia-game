@@ -59,6 +59,20 @@ def problems(q):
     if not 0 <= q["correctIndex"] < len(q["choices"]): out.append("bad correctIndex")
     return out
 
+def reverse_of(q, existing):
+    """True if an existing question asks the same pair the other way round:
+    its answer is named in this prompt and this answer is named in its prompt
+    ("Who wrote Dracula?" vs "Which Bram Stoker novel features a count?")."""
+    a = " ".join(norm(q["choices"][q["correctIndex"]]))
+    p = " " + " ".join(norm(q["prompt"])) + " "
+    if len(a) < 5: return False
+    for o in existing:
+        if "choices" not in o or not 0 <= o.get("correctIndex", -1) < len(o["choices"]): continue
+        b = " ".join(norm(o["choices"][o["correctIndex"]]))
+        if len(b) >= 5 and f" {b} " in p and f" {a} " in " " + " ".join(norm(o["prompt"])) + " ":
+            return True
+    return False
+
 def check(batch, existing):
     exact = {key(q) for q in existing}
     by_answer = collections.defaultdict(list)
@@ -71,6 +85,7 @@ def check(batch, existing):
         if not why:
             k = key(q); w, a = fact(q)
             if k in exact: why.append("duplicate prompt")
+            elif reverse_of(q, existing): why.append("reverse repeat (bank asks it the other way round)")
             else:
                 for other in by_answer.get(a, []):
                     if w and other and len(w & other) / min(len(w), len(other)) >= 0.6:
