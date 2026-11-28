@@ -64,4 +64,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Mythology | 261 drafted; reviewed: 244 kept (47/138/59) | 338 |
 | 2026-11-28 | #38 | Vehicles | 264 written, 251 kept (97/116/38) | 353 |
 | 2026-11-28 | #38 | Comics | 250 written, 244 kept (80/123/41) | 347 |
-| 2026-11-28 | #38 | Cartoons | 265 (110/115/40), unreviewed | 376 |
+| 2026-11-28 | #38 | Cartoons | 265 written, 258 kept (115/105/38) | 369 |
