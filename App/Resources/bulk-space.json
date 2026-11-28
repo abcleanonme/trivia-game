@@ -1,0 +1,3922 @@
+[
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the name of the force that pulls objects toward a planet?",
+    "choices": [
+      "Magnetism",
+      "Gravity",
+      "Friction",
+      "Inertia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet is famous for being covered in thick yellowish clouds of sulfuric acid?",
+    "choices": [
+      "Mars",
+      "Mercury",
+      "Venus",
+      "Uranus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What color does Mars appear in the night sky?",
+    "choices": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Reddish"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "How many planets in our solar system have rings?",
+    "choices": [
+      "Four",
+      "One",
+      "Two",
+      "Six"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet is known as the \"Blue Planet\" because it is mostly covered in water?",
+    "choices": [
+      "Neptune",
+      "Earth",
+      "Uranus",
+      "Venus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a star's explosion that can briefly outshine a whole galaxy?",
+    "choices": [
+      "Solar flare",
+      "Pulsar",
+      "Supernova",
+      "Eclipse"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What shape is the Milky Way galaxy?",
+    "choices": [
+      "Square",
+      "Ring",
+      "Triangle",
+      "Spiral"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Roughly how many days does it take Earth to spin once on its axis?",
+    "choices": [
+      "One",
+      "Seven",
+      "Thirty",
+      "Ten"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the hard outer layer of a planet like Earth called?",
+    "choices": [
+      "Mantle",
+      "Crust",
+      "Core",
+      "Orbit"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the giant ball of hot gas at the center of a solar system?",
+    "choices": [
+      "A comet",
+      "A moon",
+      "A star",
+      "A nebula"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet's name is also the name of a Roman messenger god and a liquid metal?",
+    "choices": [
+      "Mars",
+      "Jupiter",
+      "Pluto",
+      "Mercury"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the imaginary line a planet spins around?",
+    "choices": [
+      "Axis",
+      "Equator",
+      "Orbit",
+      "Meridian"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the season when Earth's Northern Hemisphere tilts toward the Sun?",
+    "choices": [
+      "Winter",
+      "Summer",
+      "Autumn",
+      "Spring"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What causes the seasons on Earth?",
+    "choices": [
+      "The Moon's phases",
+      "Sunspots",
+      "Earth's distance from Mars",
+      "The tilt of Earth's axis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the name of the first crewed spacecraft to land on the Moon, Apollo 11's lander?",
+    "choices": [
+      "Eagle",
+      "Falcon",
+      "Columbia",
+      "Endeavour"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What famous words did Neil Armstrong say when he stepped onto the Moon?",
+    "choices": [
+      "\"Houston, we have a problem\"",
+      "\"That's one small step for man...\"",
+      "\"To infinity and beyond\"",
+      "\"The Eagle has flown\""
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call rocks and dust left over from the formation of the solar system that mostly orbit between Mars and Jupiter?",
+    "choices": [
+      "Comets",
+      "Nebulae",
+      "Quasars",
+      "Asteroids"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the solid center of a planet called?",
+    "choices": [
+      "Crust",
+      "Core",
+      "Atmosphere",
+      "Orbit"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which gas do astronauts need to bring with them to breathe in space?",
+    "choices": [
+      "Helium",
+      "Carbon dioxide",
+      "Neon",
+      "Oxygen"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a space rock while it is still floating in space, before it hits an atmosphere?",
+    "choices": [
+      "Meteoroid",
+      "Meteorite",
+      "Comet tail",
+      "Nebula"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call a moon-shaped object made by people that orbits Earth, like a GPS unit?",
+    "choices": [
+      "Asteroid",
+      "Comet",
+      "Satellite",
+      "Probe star"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What kind of telescope floats above Earth's atmosphere, like Hubble?",
+    "choices": [
+      "Radio dish",
+      "Periscope",
+      "Microscope",
+      "Space telescope"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the very bright, fuzzy band of stars we see across a dark night sky?",
+    "choices": [
+      "The Big Dipper",
+      "The aurora",
+      "The zodiac",
+      "The Milky Way"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "The Northern Lights have another name. What is it?",
+    "choices": [
+      "Aurora borealis",
+      "Aurora australis",
+      "Ursa Major",
+      "Sirius B"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which of these is NOT a planet?",
+    "choices": [
+      "Mars",
+      "The Moon",
+      "Saturn",
+      "Mercury"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the side of the Moon that never faces Earth?",
+    "choices": [
+      "The bright side",
+      "The north side",
+      "The far side",
+      "The inner side"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "How many times does the Moon orbit Earth in about a year?",
+    "choices": [
+      "About 52",
+      "About 365",
+      "About 2",
+      "About 12 to 13"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What does a rocket push out of its engines to move forward?",
+    "choices": [
+      "Hot exhaust gases",
+      "Water",
+      "Electric sparks",
+      "Cold air"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do astronauts call the moment a rocket leaves the launch pad?",
+    "choices": [
+      "Splashdown",
+      "Liftoff",
+      "Docking",
+      "Reentry"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call it when a returning space capsule lands in the ocean?",
+    "choices": [
+      "Touchdown",
+      "Liftoff",
+      "Splashdown",
+      "Docking"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is a group of billions of stars held together by gravity called?",
+    "choices": [
+      "A constellation",
+      "A comet",
+      "A nebula",
+      "A galaxy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the closest large galaxy to the Milky Way?",
+    "choices": [
+      "Andromeda",
+      "Orion",
+      "Sombrero",
+      "Whirlpool"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the time when day and night are about equal length, in spring and autumn?",
+    "choices": [
+      "Solstice",
+      "Equinox",
+      "Eclipse",
+      "Zenith"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the longest day of the year called?",
+    "choices": [
+      "Spring equinox",
+      "Winter solstice",
+      "Summer solstice",
+      "Leap day"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Why do we have a leap year every four years?",
+    "choices": [
+      "The Moon slows down",
+      "To match the Moon's phases",
+      "Because of daylight saving time",
+      "Earth's orbit takes about 365 and a quarter days"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet has a moon called Triton?",
+    "choices": [
+      "Neptune",
+      "Uranus",
+      "Saturn",
+      "Jupiter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the main color of the planet Neptune?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Brown"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is Saturn's most famous feature?",
+    "choices": [
+      "Its red spot",
+      "Its oceans",
+      "Its rings",
+      "Its volcanoes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the small planet-like body Pluto is now classified as?",
+    "choices": [
+      "Moon",
+      "Asteroid",
+      "Comet",
+      "Dwarf planet"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which cartoon-like dwarf planet shares its name with the Roman god of the underworld?",
+    "choices": [
+      "Pluto",
+      "Ceres",
+      "Eris",
+      "Makemake"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call the pattern of stars called the \"Big Dipper\" in the US and \"the Plough\" in the UK?",
+    "choices": [
+      "A galaxy",
+      "An asterism",
+      "A planet",
+      "A nebula"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What would you use to look closely at distant stars and planets?",
+    "choices": [
+      "Microscope",
+      "Stethoscope",
+      "Telescope",
+      "Periscope"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Moon's darker flat areas that early astronomers thought were seas?",
+    "choices": [
+      "Craters",
+      "Rilles",
+      "Highlands",
+      "Maria"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What gives the Moon its pale gray color?",
+    "choices": [
+      "Rock and dust",
+      "Ice",
+      "Water",
+      "Grass"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the temperature in space far from any star like?",
+    "choices": [
+      "Warm",
+      "Extremely cold",
+      "Boiling hot",
+      "About room temperature"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Can sound travel through the vacuum of space?",
+    "choices": [
+      "Yes",
+      "Only loud sounds",
+      "No",
+      "Only near planets"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "In space, what happens to a person's weight compared to Earth when floating in orbit?",
+    "choices": [
+      "They feel twice as heavy",
+      "They feel exactly the same",
+      "They feel heavier at night",
+      "They feel weightless"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do astronauts on the International Space Station sleep in?",
+    "choices": [
+      "Sleeping bags attached to the wall",
+      "Hammocks on the floor",
+      "Water beds",
+      "Regular beds with gravity"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the special training plane that gives people short periods of weightlessness?",
+    "choices": [
+      "\"Sky Hopper\"",
+      "\"Vomit Comet\"",
+      "\"Moon Jumper\"",
+      "\"Star Glider\""
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What type of star is our Sun?",
+    "choices": [
+      "A red giant",
+      "A white dwarf",
+      "A yellow dwarf",
+      "A neutron star"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a person who studies the stars for fun as a hobby?",
+    "choices": [
+      "Astrologer",
+      "Astronaut",
+      "Cosmonaut",
+      "Amateur astronomer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do Russian astronauts usually get called?",
+    "choices": [
+      "Cosmonauts",
+      "Taikonauts",
+      "Spationauts",
+      "Skynauts"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the name of SpaceX's huge reusable rocket designed for trips to the Moon and Mars?",
+    "choices": [
+      "Falcon Heavy Max",
+      "Starship",
+      "Saturn V",
+      "Atlas"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet has a giant storm called the Great Dark Spot spotted by Voyager 2?",
+    "choices": [
+      "Jupiter",
+      "Saturn",
+      "Neptune",
+      "Mars"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the name for the time when the Moon's lit part grows bigger each night?",
+    "choices": [
+      "Waning",
+      "Eclipsing",
+      "Orbiting",
+      "Waxing"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the name for the time when the Moon's lit part shrinks each night?",
+    "choices": [
+      "Waning",
+      "Waxing",
+      "Rising",
+      "Gibbous"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call a full moon that looks bigger because the Moon is closest to Earth?",
+    "choices": [
+      "Blue moon",
+      "Supermoon",
+      "Harvest moon",
+      "Blood moon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is a \"blue moon\" most often used to mean?",
+    "choices": [
+      "A moon that is truly blue",
+      "A moon seen during the day",
+      "A second full moon in one calendar month",
+      "A moon during an eclipse"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Why does the Moon look reddish during a total lunar eclipse?",
+    "choices": [
+      "The Moon heats up",
+      "Mars reflects light on it",
+      "Dust from the Moon glows",
+      "Sunlight bends through Earth's atmosphere"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Is it safe to look directly at the Sun during a partial solar eclipse without eye protection?",
+    "choices": [
+      "No",
+      "Yes",
+      "Only in the morning",
+      "Only with sunglasses"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the ring of light seen around the Moon's edge in a total solar eclipse?",
+    "choices": [
+      "The aurora",
+      "The corona",
+      "The halo moon",
+      "The penumbra ring"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call Jupiter, Saturn, Uranus and Neptune as a group?",
+    "choices": [
+      "The rocky planets",
+      "The dwarf planets",
+      "The inner moons",
+      "The outer planets"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Mercury, Venus, Earth and Mars are known as which type of planets?",
+    "choices": [
+      "Rocky planets",
+      "Gas giants",
+      "Ice giants",
+      "Dwarf planets"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What does \"NASA\" stand for?",
+    "choices": [
+      "North American Space Agency",
+      "National Aeronautics and Space Administration",
+      "National Air and Star Association",
+      "Navy Aerospace Service Agency"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the European space agency called?",
+    "choices": [
+      "EUSA",
+      "ESO",
+      "ESA",
+      "EuroNASA"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the Japanese space agency called?",
+    "choices": [
+      "JSA",
+      "NIPSA",
+      "JPA",
+      "JAXA"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is India's space agency called?",
+    "choices": [
+      "ISRO",
+      "INSA",
+      "IASA",
+      "BSRO"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of Mars's famous giant canyon system?",
+    "choices": [
+      "Grand Canyon of Mars",
+      "Valles Marineris",
+      "Olympus Rift",
+      "Tharsis Gorge"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the robot rover NASA landed on Mars in 1997?",
+    "choices": [
+      "Curiosity",
+      "Spirit",
+      "Sojourner",
+      "Rover One"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "In the night sky, which object is usually the brightest after the Moon?",
+    "choices": [
+      "Sirius",
+      "Mars",
+      "Polaris",
+      "Venus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which yearly meteor shower peaks in August?",
+    "choices": [
+      "Perseids",
+      "Leonids",
+      "Geminids",
+      "Orionids"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the season in which the Northern Hemisphere has its shortest days?",
+    "choices": [
+      "Summer",
+      "Winter",
+      "Spring",
+      "Autumn"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is the point directly above your head in the sky called?",
+    "choices": [
+      "Horizon",
+      "Nadir",
+      "Zenith",
+      "Meridian"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What kind of energy do solar panels on spacecraft collect?",
+    "choices": [
+      "Sunlight",
+      "Wind",
+      "Heat from Earth",
+      "Moonlight"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the line where the sky seems to meet the land or sea?",
+    "choices": [
+      "Zenith",
+      "Horizon",
+      "Equator",
+      "Ecliptic"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the first artificial satellite of the United States, launched in 1958?",
+    "choices": [
+      "Vanguard 2",
+      "Sputnik 2",
+      "Explorer 1",
+      "Telstar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What gives Uranus its blue-green color?",
+    "choices": [
+      "Methane gas",
+      "Iron rust",
+      "Liquid water",
+      "Sulfur"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which famous space shuttle was the first to fly into orbit in 1981?",
+    "choices": [
+      "Challenger",
+      "Columbia",
+      "Discovery",
+      "Atlantis"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "How many people have walked on the Moon?",
+    "choices": [
+      "Two",
+      "Six",
+      "Twelve",
+      "Twenty-four"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet has the most known moons, after a big batch of discoveries announced in 2023?",
+    "choices": [
+      "Jupiter",
+      "Uranus",
+      "Neptune",
+      "Saturn"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of Jupiter's moon that is thought to have a liquid water ocean under its icy crust?",
+    "choices": [
+      "Europa",
+      "Io",
+      "Callisto",
+      "Amalthea"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which moon of Jupiter is the most volcanically active body in the solar system?",
+    "choices": [
+      "Europa",
+      "Io",
+      "Ganymede",
+      "Callisto"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Saturn's moon Enceladus is famous for shooting out what from its south pole?",
+    "choices": [
+      "Lava",
+      "Sand",
+      "Jets of water ice",
+      "Methane rain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Titan, Saturn's largest moon, has lakes made of what?",
+    "choices": [
+      "Water",
+      "Lava",
+      "Liquid nitrogen",
+      "Liquid methane and ethane"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do astronomers call the boundary where the Sun's solar wind meets interstellar space?",
+    "choices": [
+      "Heliopause",
+      "Event horizon",
+      "Oort Cloud",
+      "Kármán line"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the distant shell of icy bodies thought to surround the solar system, home of long-period comets?",
+    "choices": [
+      "Kuiper Belt",
+      "Oort Cloud",
+      "Asteroid Belt",
+      "Van Allen Belt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the largest object in the asteroid belt, now called a dwarf planet?",
+    "choices": [
+      "Vesta",
+      "Eris",
+      "Ceres",
+      "Haumea"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the Kármán line commonly used to mark?",
+    "choices": [
+      "The edge of the solar system",
+      "The Moon's orbit",
+      "The equator of Mars",
+      "The boundary of space"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "At about what altitude is the Kármán line usually set?",
+    "choices": [
+      "100 km (62 miles)",
+      "10 km (6 miles)",
+      "1,000 km (620 miles)",
+      "36,000 km"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What are the zones of charged particles trapped by Earth's magnetic field called?",
+    "choices": [
+      "Kuiper belts",
+      "Van Allen belts",
+      "Oort belts",
+      "Lagrange belts"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet has the strongest magnetic field?",
+    "choices": [
+      "Earth",
+      "Saturn",
+      "Jupiter",
+      "Mercury"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is a \"red dwarf\"?",
+    "choices": [
+      "A red moon",
+      "A dying planet",
+      "A type of comet",
+      "A small, cool, dim star"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call the collapsed core left behind after a Sun-like star dies?",
+    "choices": [
+      "White dwarf",
+      "Neutron star",
+      "Black hole",
+      "Brown dwarf"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What object can form when a very massive star collapses and its gravity becomes so strong that light can't escape?",
+    "choices": [
+      "White dwarf",
+      "Black hole",
+      "Red giant",
+      "Pulsar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is a rapidly spinning neutron star that sends out beams of radio waves called?",
+    "choices": [
+      "Quasar",
+      "Nova",
+      "Pulsar",
+      "Blazar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do astronomers call a \"failed star\" too small to fuse hydrogen like the Sun?",
+    "choices": [
+      "White dwarf",
+      "Red giant",
+      "Blue straggler",
+      "Brown dwarf"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which constellation is shaped like a W or an M in the northern sky?",
+    "choices": [
+      "Cassiopeia",
+      "Orion",
+      "Cygnus",
+      "Leo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The \"Summer Triangle\" is made of Vega, Altair and which other star?",
+    "choices": [
+      "Sirius",
+      "Deneb",
+      "Rigel",
+      "Arcturus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which constellation is known as the Swan and contains the Northern Cross?",
+    "choices": [
+      "Aquila",
+      "Lyra",
+      "Cygnus",
+      "Pegasus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The Pleiades star cluster is also known by what nickname?",
+    "choices": [
+      "The Three Kings",
+      "The Little Dipper",
+      "The Twins",
+      "The Seven Sisters"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which constellation's name means \"the hunter\"?",
+    "choices": [
+      "Orion",
+      "Perseus",
+      "Hercules",
+      "Boötes"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What bright red star marks the heart of the constellation Scorpius?",
+    "choices": [
+      "Aldebaran",
+      "Antares",
+      "Betelgeuse",
+      "Arcturus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The constellation Gemini represents what?",
+    "choices": [
+      "A crab",
+      "A lion",
+      "Twins",
+      "A goat"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which constellation do the stars Castor and Pollux belong to?",
+    "choices": [
+      "Gemini",
+      "Leo",
+      "Taurus",
+      "Virgo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call the apparent path of the Sun across the sky over a year?",
+    "choices": [
+      "Equator",
+      "Ecliptic",
+      "Meridian",
+      "Zenith line"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What causes the tides in Earth's oceans?",
+    "choices": [
+      "Wind",
+      "Earth's spin alone",
+      "Mainly the Moon's gravity",
+      "Underwater volcanoes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What term describes the Moon always showing the same face to Earth?",
+    "choices": [
+      "Retrograde motion",
+      "Precession",
+      "Libration lock",
+      "Tidal locking"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "When the Moon is more than half lit but not full, what is that phase called?",
+    "choices": [
+      "Gibbous",
+      "Crescent",
+      "Quarter",
+      "New"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call the darker outer part of a shadow during an eclipse?",
+    "choices": [
+      "Umbra",
+      "Penumbra",
+      "Corona",
+      "Antumbra"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call it when a planet appears to move backward in the sky for a while?",
+    "choices": [
+      "Precession",
+      "Libration",
+      "Retrograde motion",
+      "Parallax"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do astronomers call the point in a planet's orbit where it is closest to the Sun?",
+    "choices": [
+      "Aphelion",
+      "Apogee",
+      "Zenith",
+      "Perihelion"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the point in the Moon's orbit when it is farthest from Earth called?",
+    "choices": [
+      "Apogee",
+      "Perigee",
+      "Perihelion",
+      "Nadir"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the unit equal to the average distance from Earth to the Sun?",
+    "choices": [
+      "Light-year",
+      "Astronomical unit",
+      "Parsec",
+      "Kilometer-sun"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which space telescope, launched in 2009, searched for Earth-like planets by watching stars dim?",
+    "choices": [
+      "Spitzer",
+      "Chandra",
+      "Kepler",
+      "Herschel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which space probe, launched in 1977, became the first human-made object to reach interstellar space?",
+    "choices": [
+      "Pioneer 10",
+      "Voyager 2",
+      "New Horizons",
+      "Voyager 1"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the famous photo of Earth taken by Voyager 1 from about 6 billion km away?",
+    "choices": [
+      "Pale Blue Dot",
+      "Blue Marble",
+      "Earthrise",
+      "Big Blue"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the famous 1968 photo of Earth rising over the Moon, taken by Apollo 8?",
+    "choices": [
+      "Pale Blue Dot",
+      "Earthrise",
+      "Moonrise",
+      "Blue Dawn"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The \"Blue Marble\" is a famous photo of Earth taken by the crew of which mission?",
+    "choices": [
+      "Apollo 11",
+      "Gemini 4",
+      "Apollo 17",
+      "Skylab 2"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which Apollo mission was the first to orbit the Moon with a crew?",
+    "choices": [
+      "Apollo 10",
+      "Apollo 11",
+      "Apollo 7",
+      "Apollo 8"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the commander of Apollo 13?",
+    "choices": [
+      "Jim Lovell",
+      "Neil Armstrong",
+      "Gene Cernan",
+      "Frank Borman"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the last person to walk on the Moon, during Apollo 17?",
+    "choices": [
+      "Buzz Aldrin",
+      "Gene Cernan",
+      "Pete Conrad",
+      "Harrison Schmitt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What vehicle did Apollo 15, 16 and 17 astronauts drive on the Moon?",
+    "choices": [
+      "Moon Buggy X1",
+      "Lunokhod",
+      "Lunar Roving Vehicle",
+      "Apollo Cart"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the name of the huge rocket that launched the Apollo Moon missions?",
+    "choices": [
+      "Titan II",
+      "Atlas V",
+      "Delta IV",
+      "Saturn V"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the first US space station, launched in 1973?",
+    "choices": [
+      "Skylab",
+      "Mir",
+      "Salyut 1",
+      "Freedom"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the first space station ever launched, by the Soviet Union in 1971?",
+    "choices": [
+      "Mir",
+      "Salyut 1",
+      "Skylab",
+      "Tiangong 1"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is China's space station called?",
+    "choices": [
+      "Shenzhou",
+      "Chang'e",
+      "Tiangong",
+      "Mir 2"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of China's lunar exploration program, named after a Moon goddess?",
+    "choices": [
+      "Tiangong",
+      "Shenzhou",
+      "Yutu Prime",
+      "Chang'e"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "In 2019, China's Chang'e 4 became the first spacecraft to soft-land where?",
+    "choices": [
+      "The far side of the Moon",
+      "The surface of Mars",
+      "An asteroid",
+      "The Moon's north pole"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which country's Chandrayaan-3 landed near the Moon's south pole in 2023?",
+    "choices": [
+      "Japan",
+      "India",
+      "China",
+      "Israel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of NASA's small helicopter that flew on Mars?",
+    "choices": [
+      "Perseverance",
+      "Spirit",
+      "Ingenuity",
+      "Dragonfly"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which two NASA rovers landed on Mars in 2004, with one lasting over 14 years?",
+    "choices": [
+      "Curiosity and Perseverance",
+      "Viking 1 and 2",
+      "Sojourner and Pathfinder",
+      "Spirit and Opportunity"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of SpaceX's spacecraft that carries astronauts to the ISS?",
+    "choices": [
+      "Crew Dragon",
+      "Orion",
+      "Starliner",
+      "Soyuz"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Russian spacecraft that has carried crews to orbit since the 1960s?",
+    "choices": [
+      "Vostok",
+      "Soyuz",
+      "Proton",
+      "Buran"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of NASA's crew capsule for the Artemis Moon missions?",
+    "choices": [
+      "Apollo II",
+      "Dragon",
+      "Orion",
+      "Atlas"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of NASA's giant rocket that launched Artemis I in 2022?",
+    "choices": [
+      "Saturn VI",
+      "Falcon Super Heavy",
+      "Ares X",
+      "Space Launch System"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which space shuttle broke apart shortly after launch in January 1986?",
+    "choices": [
+      "Challenger",
+      "Columbia",
+      "Discovery",
+      "Endeavour"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the teacher on board the space shuttle Challenger in 1986?",
+    "choices": [
+      "Sally Ride",
+      "Christa McAuliffe",
+      "Mae Jemison",
+      "Judith Resnik"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the first American woman in space, in 1983?",
+    "choices": [
+      "Mae Jemison",
+      "Eileen Collins",
+      "Sally Ride",
+      "Peggy Whitson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the first African American woman in space, in 1992?",
+    "choices": [
+      "Sally Ride",
+      "Ellen Ochoa",
+      "Guion Bluford",
+      "Mae Jemison"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which astronaut famously played golf on the Moon during Apollo 14?",
+    "choices": [
+      "Alan Shepard",
+      "John Glenn",
+      "Gus Grissom",
+      "Ed White"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who was the first person to perform a spacewalk, in 1965?",
+    "choices": [
+      "Yuri Gagarin",
+      "Alexei Leonov",
+      "Ed White",
+      "Gherman Titov"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the name of Yuri Gagarin's spacecraft in 1961?",
+    "choices": [
+      "Sputnik 2",
+      "Soyuz 1",
+      "Vostok 1",
+      "Mercury 7"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was NASA's first human spaceflight program, before Gemini and Apollo?",
+    "choices": [
+      "Vanguard",
+      "Explorer",
+      "Skylab",
+      "Mercury"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which NASA program, between Mercury and Apollo, tested docking and spacewalks with two-person crews?",
+    "choices": [
+      "Gemini",
+      "Atlas",
+      "Orion",
+      "Vostok"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the name of the Soviet program that sent unmanned rovers to the Moon in 1970 and 1973?",
+    "choices": [
+      "Luna Rover",
+      "Lunokhod",
+      "Vostok",
+      "Zond Rover"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which space telescope was launched in 1990 and later fixed by astronauts because of a flawed mirror?",
+    "choices": [
+      "Spitzer",
+      "Kepler",
+      "Hubble",
+      "Chandra"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The James Webb Space Telescope mainly observes in which kind of light?",
+    "choices": [
+      "Ultraviolet",
+      "X-rays",
+      "Visible only",
+      "Infrared"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The James Webb Space Telescope's mirror is coated in which metal?",
+    "choices": [
+      "Gold",
+      "Silver",
+      "Platinum",
+      "Copper"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which famous astronomer discovered four large moons of Jupiter in 1610?",
+    "choices": [
+      "Johannes Kepler",
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Tycho Brahe"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which astronomer discovered the planet Uranus in 1781?",
+    "choices": [
+      "Galileo Galilei",
+      "Edmond Halley",
+      "William Herschel",
+      "Clyde Tombaugh"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Who discovered Pluto in 1930?",
+    "choices": [
+      "Edwin Hubble",
+      "Percival Lowell",
+      "Carl Sagan",
+      "Clyde Tombaugh"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which scientist showed that the universe is expanding, with galaxies moving away from us?",
+    "choices": [
+      "Edwin Hubble",
+      "Albert Einstein",
+      "Carl Sagan",
+      "Stephen Hawking"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which astronomer is known for laws describing planets moving in elliptical orbits?",
+    "choices": [
+      "Nicolaus Copernicus",
+      "Johannes Kepler",
+      "Galileo Galilei",
+      "Ptolemy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which scientist hosted the 1980 TV series \"Cosmos: A Personal Voyage\"?",
+    "choices": [
+      "Neil deGrasse Tyson",
+      "Stephen Hawking",
+      "Carl Sagan",
+      "Brian Cox"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which scientist hosted the 2014 TV series \"Cosmos: A Spacetime Odyssey\"?",
+    "choices": [
+      "Carl Sagan",
+      "Bill Nye",
+      "Michio Kaku",
+      "Neil deGrasse Tyson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which physicist wrote the bestselling book \"A Brief History of Time\"?",
+    "choices": [
+      "Stephen Hawking",
+      "Carl Sagan",
+      "Richard Feynman",
+      "Albert Einstein"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the theory that the universe began expanding from an extremely hot, dense state?",
+    "choices": [
+      "Steady State",
+      "Big Bang",
+      "Big Crunch",
+      "String Theory"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "About how old is the universe, according to current estimates?",
+    "choices": [
+      "About 4.5 billion years",
+      "About 6,000 years",
+      "About 13.8 billion years",
+      "About 100 billion years"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "About how old is the solar system?",
+    "choices": [
+      "About 13.8 billion years",
+      "About 1 million years",
+      "About 500 million years",
+      "About 4.6 billion years"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the faint leftover glow from the early universe called?",
+    "choices": [
+      "Cosmic microwave background",
+      "Solar wind",
+      "Zodiacal light",
+      "Dark matter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do scientists call the invisible matter detected only by its gravity?",
+    "choices": [
+      "Antimatter",
+      "Dark matter",
+      "Plasma",
+      "Quark soup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the second brightest star in the night sky, after Sirius?",
+    "choices": [
+      "Polaris",
+      "Vega",
+      "Canopus",
+      "Betelgeuse"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Sirius is in which constellation, nicknamed the \"Dog Star\"?",
+    "choices": [
+      "Canis Minor",
+      "Orion",
+      "Lepus",
+      "Canis Major"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which bright blue-white star is the brightest in the constellation Orion?",
+    "choices": [
+      "Rigel",
+      "Betelgeuse",
+      "Bellatrix",
+      "Saiph"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet's moon Charon is about half the size of the planet itself?",
+    "choices": [
+      "Uranus",
+      "Pluto",
+      "Mars",
+      "Neptune"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is unusual about Uranus's rotation?",
+    "choices": [
+      "It doesn't spin",
+      "It spins once a year",
+      "It spins on its side",
+      "It spins backward on its side"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which planet has a hexagon-shaped storm at its north pole?",
+    "choices": [
+      "Jupiter",
+      "Neptune",
+      "Uranus",
+      "Saturn"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What are Saturn's rings mostly made of?",
+    "choices": [
+      "Ice and rock",
+      "Gas",
+      "Dust from the Sun",
+      "Metal"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which spacecraft became the first to orbit Jupiter, arriving in 1995?",
+    "choices": [
+      "Juno",
+      "Galileo",
+      "Voyager 2",
+      "Pioneer 11"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which NASA spacecraft has orbited Jupiter since 2016?",
+    "choices": [
+      "Galileo",
+      "Cassini",
+      "Juno",
+      "Dawn"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which spacecraft is the only one to have visited Uranus and Neptune?",
+    "choices": [
+      "Voyager 1",
+      "New Horizons",
+      "Pioneer 10",
+      "Voyager 2"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which spacecraft dropped the Huygens probe onto Saturn's moon Titan in 2005?",
+    "choices": [
+      "Cassini",
+      "Galileo",
+      "Voyager 1",
+      "Juno"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What was the name of the European spacecraft that landed a probe on a comet in 2014?",
+    "choices": [
+      "Giotto",
+      "Rosetta",
+      "Philae Prime",
+      "Hayabusa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which NASA mission deliberately crashed into an asteroid in 2022 to test changing its path?",
+    "choices": [
+      "OSIRIS-REx",
+      "Lucy",
+      "DART",
+      "Deep Impact"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which NASA mission collected a sample from asteroid Bennu and returned it to Earth in 2023?",
+    "choices": [
+      "Hayabusa2",
+      "DART",
+      "Psyche",
+      "OSIRIS-REx"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Japan's Hayabusa2 brought back samples from which asteroid?",
+    "choices": [
+      "Ryugu",
+      "Bennu",
+      "Itokawa",
+      "Vesta"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Mars has a thin atmosphere made mostly of what gas?",
+    "choices": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Why does Venus have the hottest surface of any planet?",
+    "choices": [
+      "It is closest to the Sun",
+      "It has active lava oceans",
+      "A runaway greenhouse effect",
+      "Its core is exposed"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the \"Goldilocks zone\" around a star?",
+    "choices": [
+      "The hottest region near a star",
+      "The region inside its corona",
+      "The edge of its solar system",
+      "The region where liquid water could exist"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Which famous equation, E = mc², was published by Albert Einstein?",
+    "choices": [
+      "Mass-energy equivalence",
+      "Law of gravity",
+      "Kepler's third law",
+      "Hubble's law"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the speed of light, roughly?",
+    "choices": [
+      "300 km per second",
+      "300,000 km per second",
+      "30,000 km per hour",
+      "3 million km per second"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "About how far is the Moon from Earth on average?",
+    "choices": [
+      "About 38,000 km",
+      "About 3.8 million km",
+      "About 384,000 km (239,000 miles)",
+      "About 150 million km"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "About how far is Earth from the Sun on average?",
+    "choices": [
+      "About 15 million km",
+      "About 1.5 billion km",
+      "About 384,000 km",
+      "About 150 million km (93 million miles)"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "How many Earths could fit inside the Sun, roughly?",
+    "choices": [
+      "About 1.3 million",
+      "About 1,000",
+      "About 100",
+      "About 13 billion"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What do we call a huge burst of energy and light from the Sun's surface?",
+    "choices": [
+      "Sunspot",
+      "Solar flare",
+      "Solar eclipse",
+      "Corona hole"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "Roughly how long is the Sun's sunspot cycle?",
+    "choices": [
+      "About 1 year",
+      "About 100 years",
+      "About 11 years",
+      "About 3 months"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "The Large and Small Magellanic Clouds are best seen from which hemisphere?",
+    "choices": [
+      "Southern",
+      "Northern",
+      "Both equally",
+      "Neither"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "What is the name of the \"Rocket City\" in Alabama, home to NASA's Marshall Space Flight Center?",
+    "choices": [
+      "Mobile",
+      "Huntsville",
+      "Birmingham",
+      "Tuscaloosa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "NASA's Mission Control for crewed flights is located in which city?",
+    "choices": [
+      "Cape Canaveral",
+      "Pasadena",
+      "Houston",
+      "Washington, D.C."
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "NASA's Jet Propulsion Laboratory, which runs many robotic missions, is near which city?",
+    "choices": [
+      "Houston",
+      "Orlando",
+      "Seattle",
+      "Pasadena"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "medium",
+    "prompt": "From which spaceport in Kazakhstan did Yuri Gagarin launch?",
+    "choices": [
+      "Baikonur Cosmodrome",
+      "Plesetsk",
+      "Vostochny",
+      "Kapustin Yar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the second-largest moon of Neptune, discovered by Voyager 2 in 1989?",
+    "choices": [
+      "Nereid",
+      "Proteus",
+      "Triton",
+      "Larissa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which of Jupiter's Galilean moons is the most heavily cratered?",
+    "choices": [
+      "Io",
+      "Europa",
+      "Callisto",
+      "Ganymede"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which dwarf planet, discovered in 2005, triggered the debate that led to Pluto's reclassification?",
+    "choices": [
+      "Ceres",
+      "Makemake",
+      "Sedna",
+      "Eris"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which spacecraft was the first to orbit and study a dwarf planet, visiting Vesta and then Ceres?",
+    "choices": [
+      "Dawn",
+      "New Horizons",
+      "Juno",
+      "Lucy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the region in space where the gravity of two bodies balances, used to park telescopes like JWST?",
+    "choices": [
+      "Roche limit",
+      "Lagrange point",
+      "Hill sphere",
+      "Event horizon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the \"Roche limit\"?",
+    "choices": [
+      "The edge of the Kuiper Belt",
+      "The fastest speed in an orbit",
+      "The distance within which tides tear a moon apart",
+      "The size limit for white dwarfs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the maximum mass of a white dwarf, about 1.4 solar masses, called?",
+    "choices": [
+      "Roche limit",
+      "Schwarzschild radius",
+      "Hubble constant",
+      "Chandrasekhar limit"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What does the Drake equation estimate?",
+    "choices": [
+      "The number of communicating civilizations in our galaxy",
+      "The age of the universe",
+      "The mass of a black hole",
+      "The speed of galaxies"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "The \"Fermi paradox\" asks which question?",
+    "choices": [
+      "Why the universe is expanding",
+      "Why we haven't found evidence of alien life",
+      "Why the Sun shines",
+      "Why Pluto isn't a planet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the term for the radius of a black hole's event horizon?",
+    "choices": [
+      "Chandrasekhar radius",
+      "Roche radius",
+      "Schwarzschild radius",
+      "Kerr distance"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the first exoplanet found orbiting a Sun-like star, discovered in 1995?",
+    "choices": [
+      "Kepler-22b",
+      "Proxima b",
+      "HD 209458 b",
+      "51 Pegasi b"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "In 2019, the Event Horizon Telescope released the first image of a black hole in which galaxy?",
+    "choices": [
+      "M87",
+      "Andromeda",
+      "The Milky Way",
+      "Sombrero"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which astronomer is credited with discovering pulsars as a graduate student in 1967?",
+    "choices": [
+      "Vera Rubin",
+      "Jocelyn Bell Burnell",
+      "Henrietta Leavitt",
+      "Cecilia Payne"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which astronomer's measurements of galaxy rotation gave key evidence for dark matter?",
+    "choices": [
+      "Henrietta Leavitt",
+      "Annie Jump Cannon",
+      "Vera Rubin",
+      "Caroline Herschel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Henrietta Leavitt discovered a link between brightness and pulsing period in which type of star?",
+    "choices": [
+      "Red dwarfs",
+      "Pulsars",
+      "White dwarfs",
+      "Cepheid variables"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the star classification sequence often remembered with \"Oh Be A Fine Girl/Guy, Kiss Me\"?",
+    "choices": [
+      "O B A F G K M",
+      "A B C D E F G",
+      "M K G F A B O",
+      "O A B F G M K"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What spectral class is our Sun?",
+    "choices": [
+      "O",
+      "G",
+      "M",
+      "B"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the first spacecraft to land softly on another planet, Venus, in 1970?",
+    "choices": [
+      "Mariner 2",
+      "Mars 3",
+      "Venera 7",
+      "Pioneer Venus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which spacecraft made the first successful flyby of Mars in 1965?",
+    "choices": [
+      "Viking 1",
+      "Mars 2",
+      "Pioneer 6",
+      "Mariner 4"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the name of the first spacecraft to successfully land on Mars and operate there, in 1976?",
+    "choices": [
+      "Viking 1",
+      "Mars 3",
+      "Pathfinder",
+      "Phoenix"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which comet broke apart and crashed into Jupiter in 1994?",
+    "choices": [
+      "Hale-Bopp",
+      "Shoemaker-Levy 9",
+      "Hyakutake",
+      "Halley's Comet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which very bright comet was easily visible to the naked eye for about 18 months in 1996-97?",
+    "choices": [
+      "Shoemaker-Levy 9",
+      "Halley's Comet",
+      "Hale-Bopp",
+      "Encke"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the name of the first known interstellar object, found passing through the solar system in 2017?",
+    "choices": [
+      "Borisov",
+      "Sedna",
+      "Arrokoth",
+      "ʻOumuamua"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the Kuiper Belt object New Horizons flew past in 2019, shaped like a snowman?",
+    "choices": [
+      "Arrokoth",
+      "Makemake",
+      "Quaoar",
+      "Haumea"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which dwarf planet has an extremely elongated shape because it spins in about 4 hours?",
+    "choices": [
+      "Ceres",
+      "Haumea",
+      "Eris",
+      "Makemake"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of Pluto's famous heart-shaped region?",
+    "choices": [
+      "Sputnik Heart",
+      "Lowell Plain",
+      "Tombaugh Regio",
+      "Charon Basin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "On which Apollo mission did astronauts first take an \"Earthrise\" photo and read from Genesis on Christmas Eve?",
+    "choices": [
+      "Apollo 10",
+      "Apollo 12",
+      "Apollo 7",
+      "Apollo 8"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which Apollo mission landed so close to the Surveyor 3 probe that astronauts walked to it?",
+    "choices": [
+      "Apollo 12",
+      "Apollo 14",
+      "Apollo 15",
+      "Apollo 16"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Harrison Schmitt, who walked on the Moon in 1972, was the first professional what in space?",
+    "choices": [
+      "Doctor",
+      "Geologist",
+      "Teacher",
+      "Biologist"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which three astronauts died in the 1967 Apollo 1 cabin fire?",
+    "choices": [
+      "Armstrong, Aldrin and Collins",
+      "Shepard, Glenn and Carpenter",
+      "Grissom, White and Chaffee",
+      "Lovell, Haise and Swigert"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which Soviet cosmonaut became the second person to orbit Earth, spending a full day in space in 1961?",
+    "choices": [
+      "Alexei Leonov",
+      "Valentina Tereshkova",
+      "Vladimir Komarov",
+      "Gherman Titov"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which cosmonaut holds the record for the longest single spaceflight, about 437 days aboard Mir?",
+    "choices": [
+      "Valeri Polyakov",
+      "Sergei Krikalev",
+      "Gennady Padalka",
+      "Yuri Romanenko"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the Soviet Union's reusable shuttle called, which flew once uncrewed in 1988?",
+    "choices": [
+      "Energia",
+      "Buran",
+      "Soyuz-S",
+      "Polyus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What was the name of the Soviet rocket program intended to send cosmonauts to the Moon?",
+    "choices": [
+      "R-7",
+      "Proton",
+      "N1",
+      "Energia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Who was the chief designer behind the early Soviet space program, kept secret until his death?",
+    "choices": [
+      "Valentin Glushko",
+      "Konstantin Tsiolkovsky",
+      "Mikhail Yangel",
+      "Sergei Korolev"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which German-American engineer led the design of the Saturn V rocket?",
+    "choices": [
+      "Wernher von Braun",
+      "Robert Goddard",
+      "Hermann Oberth",
+      "Gene Kranz"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Who launched the world's first liquid-fueled rocket in 1926?",
+    "choices": [
+      "Wernher von Braun",
+      "Robert Goddard",
+      "Konstantin Tsiolkovsky",
+      "Hermann Oberth"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Who was NASA's flight director famously linked to the phrase \"Failure is not an option\" during Apollo 13?",
+    "choices": [
+      "Chris Kraft",
+      "Jim Lovell",
+      "Gene Kranz",
+      "Ken Mattingly"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the \"escape velocity\" from Earth, roughly?",
+    "choices": [
+      "About 1.1 km per second",
+      "About 112 km per second",
+      "About 300,000 km per second",
+      "About 11.2 km per second"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What altitude is a geostationary orbit above Earth's equator, roughly?",
+    "choices": [
+      "About 36,000 km",
+      "About 400 km",
+      "About 3,600 km",
+      "About 360,000 km"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "About how high above Earth does the International Space Station orbit?",
+    "choices": [
+      "About 40 km (25 miles)",
+      "About 400 km (250 miles)",
+      "About 4,000 km",
+      "About 36,000 km"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "About how long does the ISS take to orbit Earth once?",
+    "choices": [
+      "About 24 hours",
+      "About 12 hours",
+      "About 90 minutes",
+      "About 9 minutes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the largest volcano on Jupiter's moon Io?",
+    "choices": [
+      "Olympus Mons",
+      "Pele Crater",
+      "Tvashtar Mons",
+      "Loki Patera"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which telescope, launched in 1999, is NASA's flagship X-ray observatory?",
+    "choices": [
+      "Chandra",
+      "Spitzer",
+      "Compton",
+      "Kepler"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of NASA's infrared space telescope that operated from 2003 to 2020?",
+    "choices": [
+      "Chandra",
+      "Spitzer",
+      "Herschel",
+      "Gaia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is the name of the European Space Agency mission that has mapped over a billion stars in the Milky Way?",
+    "choices": [
+      "Planck",
+      "Hipparcos",
+      "Gaia",
+      "Euclid"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What is a \"magnetar\"?",
+    "choices": [
+      "A magnetic planet",
+      "A star made of iron",
+      "A comet with a magnetic tail",
+      "A neutron star with an extremely strong magnetic field"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What do astronomers call the extremely bright core of a distant galaxy powered by a supermassive black hole?",
+    "choices": [
+      "Quasar",
+      "Pulsar",
+      "Nova",
+      "Nebula"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which unit, about 3.26 light-years, comes from \"parallax of one arcsecond\"?",
+    "choices": [
+      "Astronomical unit",
+      "Parsec",
+      "Light-minute",
+      "Megameter"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "Which famous nebula in Taurus is the remains of a supernova seen by Chinese astronomers in 1054?",
+    "choices": [
+      "Orion Nebula",
+      "Ring Nebula",
+      "Crab Nebula",
+      "Horsehead Nebula"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "The \"Pillars of Creation\" are found in which nebula?",
+    "choices": [
+      "Orion Nebula",
+      "Crab Nebula",
+      "Lagoon Nebula",
+      "Eagle Nebula"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "hard",
+    "prompt": "What dark nebula in Orion is famous for its shape like a chess knight?",
+    "choices": [
+      "Horsehead Nebula",
+      "Cat's Eye Nebula",
+      "Eagle Nebula",
+      "Ring Nebula"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the four phases of the Moon's cycle that include \"new\" and \"full\"?",
+    "choices": [
+      "Lunar seasons",
+      "Lunar phases",
+      "Moon tides",
+      "Moon orbits"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet is famous for its beautiful rings and is a favorite for backyard telescopes?",
+    "choices": [
+      "Mercury",
+      "Mars",
+      "Saturn",
+      "Venus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet do astronauts on the ISS circle about 16 times a day?",
+    "choices": [
+      "The Moon",
+      "Mars",
+      "The Sun",
+      "Earth"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What does an astronaut's helmet visor mainly protect against?",
+    "choices": [
+      "Harsh sunlight",
+      "Rain",
+      "Wind",
+      "Insects"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do rockets carry that has to be mixed with fuel to burn in space, since there's no air?",
+    "choices": [
+      "Water",
+      "Oxidizer",
+      "Salt",
+      "Sand"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a scientist's robot vehicle that drives around on another planet?",
+    "choices": [
+      "Lander",
+      "Orbiter",
+      "Rover",
+      "Shuttle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a spacecraft that circles a planet without landing?",
+    "choices": [
+      "Rover",
+      "Lander",
+      "Rocket",
+      "Orbiter"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What does \"ISS\" stand for?",
+    "choices": [
+      "International Space Station",
+      "Interplanetary Space Ship",
+      "Inner Solar System",
+      "Indian Space Service"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What kind of food do astronauts often eat, sealed in pouches?",
+    "choices": [
+      "Fresh pizza",
+      "Dehydrated or packaged food",
+      "Live fish",
+      "Ice cream cones"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What makes stars appear to twinkle?",
+    "choices": [
+      "Stars blinking on and off",
+      "Clouds on the stars",
+      "Earth's moving atmosphere",
+      "The Moon's light"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the dark round holes made by impacts on the Moon?",
+    "choices": [
+      "Volcanoes",
+      "Canyons",
+      "Seas",
+      "Craters"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Does the Moon have its own light?",
+    "choices": [
+      "No, it reflects the Sun's light",
+      "Yes, it glows by itself",
+      "Only when it's full",
+      "Only in winter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which is closer to Earth: the Moon or the Sun?",
+    "choices": [
+      "The Sun",
+      "The Moon",
+      "They're the same distance",
+      "It depends on the season"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do astronauts use a robotic arm on the ISS for?",
+    "choices": [
+      "Steering the station",
+      "Cooking",
+      "Grabbing and moving equipment",
+      "Taking out the trash only"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet's name comes from the Greek god of the sky?",
+    "choices": [
+      "Saturn",
+      "Neptune",
+      "Mercury",
+      "Uranus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet is named after the Roman god of farming and time, father of Jupiter?",
+    "choices": [
+      "Mars",
+      "Saturn",
+      "Uranus",
+      "Mercury"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the bright \"star\" you sometimes see moving steadily across the sky with no blinking lights?",
+    "choices": [
+      "A comet",
+      "A shooting star",
+      "A satellite or space station",
+      "A planet"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is at the very center of most large galaxies, including ours?",
+    "choices": [
+      "A giant star",
+      "A planet",
+      "Empty space",
+      "A supermassive black hole"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call a rocky or icy world that orbits a planet?",
+    "choices": [
+      "A moon",
+      "A star",
+      "A galaxy",
+      "A comet"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the starting area where rockets are launched?",
+    "choices": [
+      "Runway",
+      "Launch pad",
+      "Dock",
+      "Station deck"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "How many stars are in our solar system?",
+    "choices": [
+      "Two",
+      "Eight",
+      "One",
+      "Hundreds"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do we call the giant clouds of gas and dust in space that often look colorful in photos?",
+    "choices": [
+      "Galaxies",
+      "Planets",
+      "Moons",
+      "Nebulae"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the time of the day when the Sun disappears below the horizon?",
+    "choices": [
+      "Sunset",
+      "Sunrise",
+      "Noon",
+      "Eclipse"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do astronauts on the ISS see about 16 times every day?",
+    "choices": [
+      "A comet",
+      "A sunrise",
+      "A full moon",
+      "An eclipse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which famous telescope is named after astronomer Edwin Hubble?",
+    "choices": [
+      "James Webb Space Telescope",
+      "Kepler Space Telescope",
+      "Hubble Space Telescope",
+      "Spitzer"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planets are known as \"ice giants\"?",
+    "choices": [
+      "Jupiter and Saturn",
+      "Mars and Venus",
+      "Mercury and Pluto",
+      "Uranus and Neptune"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What is a \"space probe\"?",
+    "choices": [
+      "A crewed space station",
+      "An uncrewed spacecraft sent to explore",
+      "A type of star",
+      "A telescope on Earth"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call people who travel to space as paying tourists?",
+    "choices": [
+      "Cosmic pilots",
+      "Star sailors",
+      "Space tourists",
+      "Rocket guests"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which company founded by Jeff Bezos builds the New Shepard rocket?",
+    "choices": [
+      "SpaceX",
+      "Virgin Galactic",
+      "Rocket Lab",
+      "Blue Origin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which company founded by Richard Branson flies tourists to the edge of space in a spaceplane?",
+    "choices": [
+      "Virgin Galactic",
+      "Blue Origin",
+      "SpaceX",
+      "Boeing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What are the three main types of galaxies by shape?",
+    "choices": [
+      "Round, square and flat",
+      "Spiral, elliptical and irregular",
+      "Big, medium and small",
+      "Red, blue and yellow"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet would you weigh the most on, because of its strong gravity?",
+    "choices": [
+      "Mercury",
+      "Mars",
+      "Jupiter",
+      "Pluto"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What kind of planet is Earth?",
+    "choices": [
+      "Gas giant",
+      "Ice giant",
+      "Dwarf planet",
+      "Rocky planet"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Why are there no winds or rain to erase the astronauts' footprints on the Moon?",
+    "choices": [
+      "The Moon has almost no atmosphere",
+      "It is always night there",
+      "The ground is frozen",
+      "The Moon is too small to spin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "Which planet is famous for being the only one known to support life?",
+    "choices": [
+      "Mars",
+      "Earth",
+      "Venus",
+      "Europa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you see in the sky during a meteor shower?",
+    "choices": [
+      "A giant comet",
+      "The Moon turning red",
+      "Many shooting stars",
+      "Stars disappearing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Space",
+    "difficulty": "easy",
+    "prompt": "What do you call the instrument with a big curved dish that listens to signals from space?",
+    "choices": [
+      "Satellite phone",
+      "Microscope",
+      "Antenna tower",
+      "Radio telescope"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]

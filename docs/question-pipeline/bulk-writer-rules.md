@@ -1,0 +1,50 @@
+# Bulk question writer rules
+
+Separate from the weekly writer (writer-rules.md). Goal (Dillon, 2026-11-28): every category
+reaches about **1,000 questions**, roughly equal across categories, so players can stick to the
+categories they like. Thinnest categories first.
+
+## Where bulk questions live
+
+- One file per category: `App/Resources/bulk-<category>.json` (lowercase, spaces to dashes:
+  `bulk-human-body.json`). The app loads every one that exists after the other bank files
+  (`QuestionBank.bulkFileNames`), so a new file needs no code change.
+- Same schema as originals-ai.json: category, difficulty, prompt, choices, correctIndex,
+  source `"Quizio original (AI-drafted, bulk)"`, reviewed. The writer always sets
+  `"reviewed": false`; only the reviewer sets true.
+- `python3 scripts/bulk_questions.py add <Category> <draft>` checks a draft against the whole bank
+  (including events.json and every other bulk file), rejects schema problems and duplicates, and
+  appends the rest. `stats` prints counts per category and difficulty.
+
+## Targets per category
+
+About 40% easy, 40% medium, 20% hard (Dillon: lean easy/medium, and hard must really be hard).
+For 1,000 total that is about 400 / 400 / 200 including what the category already has, so
+categories that already have lots of hard questions get new easy and medium only.
+
+- easy: most adults know it or can work it out.
+- medium: a casual fan, or a good guess between plausible options.
+- hard: genuinely tough but about a well-known subject; something an enthusiast knows.
+  Never trivia-nerd minutiae: exact dates, stats, model numbers, minor characters, release days.
+
+## Writing
+
+- 4 choices, exactly one defensibly right, distractors of the same type, no "all/none of the above",
+  no trick wording, nothing likely to change soon (records, "current", living people's ages).
+- Only facts you are highly confident in. Dedupe by fact, not wording.
+- Pop Culture stays 2022 or later. Anime and manga only in Anime. Cartoons = animated shows/films,
+  Comics = comic books and strips.
+
+## Batches and review
+
+- One PR per batch of about 250 questions in one category, titled
+  "Bulk questions: <Category> batch N (count, unreviewed)". Batches for different categories touch
+  different files, so they can merge in any order.
+- The reviewer thread ("Review bulk question batches") checks every unreviewed entry the PR adds,
+  pushes fixes to the PR branch, and sets reviewed true. Merge only after review.
+
+## Batch log
+
+| Date | PR | Category | Added (easy/medium/hard) | Category total after |
+|---|---|---|---|---|
+| 2026-11-28 | (this PR) | Space | 280 (105/123/52) | 356 |

@@ -17,7 +17,20 @@ import Testing
         try QuestionBank(jsonData: Data(contentsOf: resources.appending(path: "\(name).json")))
     }
 
-    @Test(arguments: ["originals", "originals-ai", "opentdb", "events"])
+    /// Bulk files that exist on disk (one per category, see
+    /// docs/question-pipeline/bulk-writer-rules.md).
+    static func bulkFiles() -> [String] {
+        QuestionBank.bulkFileNames.filter {
+            FileManager.default.fileExists(atPath: resources.appending(path: "\($0).json").path)
+        }
+    }
+
+    /// The main bank, merged in the same order the app loads it.
+    static func mainBank() throws -> QuestionBank {
+        QuestionBank(merging: try (["originals", "originals-ai", "opentdb"] + bulkFiles()).map(load))
+    }
+
+    @Test(arguments: ["originals", "originals-ai", "opentdb", "events"] + BundledBankTests.bulkFiles())
     func everyQuestionIsPlayable(file: String) throws {
         let bank = try Self.load(file)
         #expect(!bank.questions.isEmpty)
@@ -34,8 +47,7 @@ import Testing
     @Test func eventQuestionsAreTaggedAndNew() throws {
         let events = try Self.load("events")
         let ids = Set(WeeklyEvent.all.map(\.id))
-        let main = Set(QuestionBank(merging: [try Self.load("originals"), try Self.load("originals-ai"),
-                                              try Self.load("opentdb")]).questions.map { $0.prompt.lowercased() })
+        let main = Set(try Self.mainBank().questions.map { $0.prompt.lowercased() })
         var prompts = Set<String>()
         for q in events.questions {
             #expect(ids.contains(q.event ?? ""), "untagged or unknown event: \(q.prompt)")
@@ -46,7 +58,7 @@ import Testing
         }
         // The main bank stays untagged, so event questions never leak into
         // everyday rounds.
-        for file in ["originals", "originals-ai", "opentdb"] {
+        for file in ["originals", "originals-ai", "opentdb"] + Self.bulkFiles() {
             #expect(try Self.load(file).questions.allSatisfy { $0.event == nil }, "\(file)")
         }
     }
@@ -64,6 +76,25 @@ import Testing
         }
     }
 
+    /// Each bulk file holds one category, every question rated and labeled,
+    /// and nothing that already plays from another file.
+    @Test func bulkFilesMatchTheirCategoryAndAreNew() throws {
+        let earlier = Set(QuestionBank(merging: try ["originals", "originals-ai", "opentdb"].map(Self.load))
+            .questions.map { $0.prompt.lowercased() })
+        var seen = Set<String>()
+        for category in QuestionBank.preferredCategoryOrder {
+            let file = QuestionBank.bulkFileName(for: category)
+            guard Self.bulkFiles().contains(file) else { continue }
+            for q in try Self.load(file).questions {
+                #expect(q.category == category, "\(file): \(q.prompt)")
+                #expect(["easy", "medium", "hard"].contains(q.difficulty ?? ""), "\(q.prompt)")
+                #expect(q.source?.contains("AI-drafted") == true, "\(q.prompt)")
+                #expect(!earlier.contains(q.prompt.lowercased()), "already in the bank: \(q.prompt)")
+                #expect(seen.insert(q.prompt.lowercased()).inserted, "repeated: \(q.prompt)")
+            }
+        }
+    }
+
     /// The categories the app launched with. Thin categories repeat fast,
     /// so these stay deep enough for several rounds per difficulty.
     static let establishedCategories = [
@@ -72,7 +103,7 @@ import Testing
     ]
 
     @Test func establishedCategoriesHaveADeepPool() throws {
-        let bank = QuestionBank(merging: [try Self.load("originals"), try Self.load("originals-ai"), try Self.load("opentdb")])
+        let bank = try Self.mainBank()
         for category in Self.establishedCategories {
             #expect(bank.count(in: category) >= 150, "\(category) has \(bank.count(in: category))")
         }
@@ -81,7 +112,7 @@ import Testing
     /// Newer categories (Food, Space, Mythology...) only show up as picks
     /// once they're deep enough; until then their questions play in mixes.
     @Test func onlyDeepCategoriesArePickable() throws {
-        let bank = QuestionBank(merging: [try Self.load("originals"), try Self.load("originals-ai"), try Self.load("opentdb")])
+        let bank = try Self.mainBank()
         for category in bank.categories {
             let deep = bank.count(in: category) >= QuestionBank.minimumCategorySize
             #expect(bank.playableCategories.contains(category) == deep, "\(category)")
@@ -94,7 +125,7 @@ import Testing
     /// Mixed rounds lean easy, so the bank needs plenty of easy and medium
     /// questions, not just hard ones.
     @Test func mixedRoundsHaveEnoughEasierQuestions() throws {
-        let bank = QuestionBank(merging: [try Self.load("originals"), try Self.load("originals-ai"), try Self.load("opentdb")])
+        let bank = try Self.mainBank()
         let easy = bank.questions.filter { $0.difficulty == "easy" }.count
         let medium = bank.questions.filter { $0.difficulty == "medium" }.count
         #expect(easy >= 600, "\(easy) easy")
@@ -102,7 +133,7 @@ import Testing
     }
 
     @Test func mergedBankDealsFullRoundsInEveryCategory() throws {
-        let bank = QuestionBank(merging: [try Self.load("originals"), try Self.load("originals-ai"), try Self.load("opentdb")])
+        let bank = try Self.mainBank()
         #expect(bank.dealRound().questions.count == GameRules.questionsPerRound)
         for category in bank.playableCategories {
             let round = bank.dealRound(categories: [category])

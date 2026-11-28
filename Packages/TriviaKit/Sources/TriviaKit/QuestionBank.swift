@@ -44,6 +44,17 @@ public struct QuestionBank: Sendable {
         "Games", "Pop Culture", "Anime",
     ]
 
+    /// Bundled file holding the bulk-written questions for one category,
+    /// e.g. "bulk-human-body" (App/Resources/bulk-human-body.json). Each
+    /// category gets its own file so batches for different categories never
+    /// conflict. See docs/question-pipeline/bulk-writer-rules.md.
+    public static func bulkFileName(for category: String) -> String {
+        "bulk-" + category.lowercased().replacingOccurrences(of: " ", with: "-")
+    }
+
+    /// Every bulk file name, one per known category. Missing files are fine.
+    public static var bulkFileNames: [String] { preferredCategoryOrder.map(bulkFileName(for:)) }
+
     private static func orderedCategories(in questions: [Question]) -> [String] {
         let present = Set(questions.map(\.category))
         let preferred = preferredCategoryOrder.filter(present.contains)
