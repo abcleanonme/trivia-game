@@ -66,3 +66,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Comics | 250 written, 244 kept (80/123/41) | 347 |
 | 2026-11-28 | #38 | Cartoons | 265 written, 258 kept (115/105/38) | 369 |
 | 2026-11-28 | #38 | Anime | 238 written, 234 kept (87/107/40) | 408 |
+| 2026-11-28 | #38 | Pop Culture | 166 (71/65/30), unreviewed, all 2022+ | 348 |
