@@ -1,0 +1,1514 @@
+[
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What is the name of Nintendo's famous plumber hero?",
+    "choices": [
+      "Mario",
+      "Luigi",
+      "Wario",
+      "Toad"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What is the name of Mario's brother?",
+    "choices": [
+      "Wario",
+      "Luigi",
+      "Yoshi",
+      "Toad"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which princess does Mario usually rescue?",
+    "choices": [
+      "Princess Zelda",
+      "Princess Daisy",
+      "Princess Peach",
+      "Rosalina"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What is the name of Mario's dinosaur friend?",
+    "choices": [
+      "Birdo",
+      "Rex",
+      "Dino",
+      "Yoshi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Who is the main villain of the Super Mario games?",
+    "choices": [
+      "Bowser",
+      "Ganon",
+      "Dr. Eggman",
+      "King K. Rool"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which company created Sonic the Hedgehog?",
+    "choices": [
+      "Nintendo",
+      "Sony",
+      "Atari",
+      "Sega"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What do you use to catch Pokémon?",
+    "choices": [
+      "Net",
+      "Poke Ball",
+      "Cage",
+      "Lasso"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "In Minecraft, which green mob explodes near players?",
+    "choices": [
+      "Zombie",
+      "Enderman",
+      "Slime",
+      "Creeper"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which falling-block puzzle game was created in the Soviet Union?",
+    "choices": [
+      "Columns",
+      "Tetris",
+      "Dr. Mario",
+      "Puyo Puyo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which yellow character eats dots and avoids ghosts?",
+    "choices": [
+      "Q*bert",
+      "Kirby",
+      "Pac-Man",
+      "Dig Dug"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What does \"NPC\" stand for in games?",
+    "choices": [
+      "New power card",
+      "Next player chance",
+      "Normal point counter",
+      "Non-player character"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "In Animal Crossing, what kind of animal is Tom Nook?",
+    "choices": [
+      "Fox",
+      "Raccoon",
+      "Dog",
+      "Bear"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which purple dragon starred in his own PlayStation games?",
+    "choices": [
+      "Puff",
+      "Cynder",
+      "Spyro",
+      "Smaug"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which orange marsupial spins through levels on PlayStation?",
+    "choices": [
+      "Spyro",
+      "Sonic",
+      "Ratchet",
+      "Crash Bandicoot"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "In Mario Kart, which item is the spiny blue shell known for?",
+    "choices": [
+      "Hitting the race leader",
+      "Making you faster",
+      "Giving coins",
+      "Slowing everyone"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game lets players create and play millions of user-made games, with \"Robux\"?",
+    "choices": [
+      "Minecraft",
+      "Roblox",
+      "Fortnite",
+      "Dreams"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series stars Master Chief?",
+    "choices": [
+      "Call of Duty",
+      "Gears of War",
+      "Halo",
+      "Destiny"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game is about crewmates finding an impostor?",
+    "choices": [
+      "Fall Guys",
+      "Phasmophobia",
+      "Town of Salem",
+      "Among Us"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series lets you \"catch 'em all\"?",
+    "choices": [
+      "Pokémon",
+      "Digimon",
+      "Yo-kai Watch",
+      "Monster Hunter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which Pokémon is number 1 in the National Pokédex?",
+    "choices": [
+      "Pikachu",
+      "Charmander",
+      "Bulbasaur",
+      "Mew"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which three Pokémon could you choose from at the start of Pokémon Red and Blue?",
+    "choices": [
+      "Pikachu, Eevee, Meowth",
+      "Chikorita, Cyndaquil, Totodile",
+      "Treecko, Torchic, Mudkip",
+      "Bulbasaur, Charmander, Squirtle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What does Charmander evolve into first?",
+    "choices": [
+      "Charmeleon",
+      "Charizard",
+      "Charmander X",
+      "Flareon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series has the Triforce?",
+    "choices": [
+      "Metroid",
+      "The Legend of Zelda",
+      "Final Fantasy",
+      "Kingdom Hearts"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "In Super Mario, what does a Super Mushroom do?",
+    "choices": [
+      "Makes Mario fly",
+      "Gives Mario fireballs",
+      "Makes Mario bigger",
+      "Makes Mario invisible"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "In Super Mario, what gives Mario the power to throw fireballs?",
+    "choices": [
+      "Super Star",
+      "Super Leaf",
+      "Mushroom",
+      "Fire Flower"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What happens when Mario grabs a Super Star?",
+    "choices": [
+      "He becomes invincible",
+      "He shrinks",
+      "He gets a cape",
+      "He swims faster"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which Nintendo console used motion controls and was released in 2006?",
+    "choices": [
+      "GameCube",
+      "Wii",
+      "Switch",
+      "Wii U"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which handheld Nintendo device had two screens?",
+    "choices": [
+      "Game Boy",
+      "Game Boy Advance",
+      "Nintendo DS",
+      "Virtual Boy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which Nintendo handheld launched in 1989 with Tetris?",
+    "choices": [
+      "Game Gear",
+      "Nintendo DS",
+      "Lynx",
+      "Game Boy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series features Lara Croft?",
+    "choices": [
+      "Tomb Raider",
+      "Uncharted",
+      "Resident Evil",
+      "Assassin's Creed"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series features Nathan Drake, a treasure hunter?",
+    "choices": [
+      "Tomb Raider",
+      "Uncharted",
+      "The Last of Us",
+      "God of War"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game series features Kratos, the Ghost of Sparta?",
+    "choices": [
+      "Devil May Cry",
+      "Dark Souls",
+      "God of War",
+      "Bayonetta"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game is set in the city of Los Santos in its fifth main entry?",
+    "choices": [
+      "Saints Row",
+      "Watch Dogs",
+      "Sleeping Dogs",
+      "Grand Theft Auto V"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game came bundled with the Wii and featured bowling and tennis?",
+    "choices": [
+      "Wii Sports",
+      "Wii Fit",
+      "Wii Play",
+      "Mario Sports Mix"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which fighting game series has Nintendo characters battling each other?",
+    "choices": [
+      "Street Fighter",
+      "Super Smash Bros.",
+      "Tekken",
+      "Mortal Kombat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which fighting game series is famous for \"Fatalities\"?",
+    "choices": [
+      "Street Fighter",
+      "Tekken",
+      "Mortal Kombat",
+      "Soulcalibur"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which mobile game is about matching colorful candies?",
+    "choices": [
+      "Bejeweled",
+      "Farmville",
+      "Cookie Clicker",
+      "Candy Crush Saga"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which endless runner has you escape a security guard on train tracks?",
+    "choices": [
+      "Subway Surfers",
+      "Temple Run",
+      "Jetpack Joyride",
+      "Crossy Road"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Pac-Man's ghosts are Blinky, Pinky, Inky and which other?",
+    "choices": [
+      "Sue",
+      "Clyde",
+      "Funky",
+      "Spunky"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which chess-like strategy board game uses black and white stones on a grid?",
+    "choices": [
+      "Checkers",
+      "Mahjong",
+      "Go",
+      "Backgammon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "How many squares wide is a checkers board?",
+    "choices": [
+      "10",
+      "6",
+      "12",
+      "8"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which board game has players build roads and settlements on a hex island?",
+    "choices": [
+      "Carcassonne",
+      "Catan",
+      "Ticket to Ride",
+      "Risk"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which board game is about conquering the world with armies?",
+    "choices": [
+      "Stratego",
+      "Diplomacy",
+      "Risk",
+      "Axis & Allies"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which card game has you shout its name when you have one card left?",
+    "choices": [
+      "Crazy Eights",
+      "Go Fish",
+      "Old Maid",
+      "Uno"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game uses a spinner and colored circles on a plastic mat?",
+    "choices": [
+      "Simon Says",
+      "Twister",
+      "Hopscotch",
+      "Operation"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which game has a buzzer and a patient named Cavity Sam?",
+    "choices": [
+      "Twister",
+      "Perfection",
+      "Operation",
+      "Mouse Trap"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "What is the name of the game also called noughts and crosses?",
+    "choices": [
+      "Connect Four",
+      "Dots and Boxes",
+      "Battleship",
+      "Tic-tac-toe"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "easy",
+    "prompt": "Which board game has ships hidden on a grid that players guess at?",
+    "choices": [
+      "Battleship",
+      "Stratego",
+      "Risk",
+      "Mastermind"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Nintendo console came out in 2001 with a handle on the back?",
+    "choices": [
+      "Nintendo 64",
+      "Wii",
+      "Dreamcast",
+      "GameCube"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Sega console was its last, released in 1998 in Japan?",
+    "choices": [
+      "Dreamcast",
+      "Saturn",
+      "Genesis",
+      "Game Gear"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What was the Sega Genesis called outside North America?",
+    "choices": [
+      "Master System",
+      "Mega Drive",
+      "Saturn",
+      "Super Famicom"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What was the Nintendo Entertainment System called in Japan?",
+    "choices": [
+      "Super Famicom",
+      "Game Cube",
+      "Famicom",
+      "Nintendo Classic"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which PlayStation console introduced the DualShock 4 controller?",
+    "choices": [
+      "PlayStation 3",
+      "PlayStation 5",
+      "PlayStation 2",
+      "PlayStation 4"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which studio created The Witcher 3?",
+    "choices": [
+      "BioWare",
+      "Bethesda",
+      "CD Projekt Red",
+      "Ubisoft"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which studio created Fortnite?",
+    "choices": [
+      "Valve",
+      "Riot Games",
+      "Activision",
+      "Epic Games"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which company created League of Legends?",
+    "choices": [
+      "Riot Games",
+      "Blizzard",
+      "Valve",
+      "Epic Games"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which company runs the Steam game store?",
+    "choices": [
+      "Epic Games",
+      "EA",
+      "Valve",
+      "Microsoft"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Portal, what is promised as a reward but famously \"is a lie\"?",
+    "choices": [
+      "Cake",
+      "Pie",
+      "Cookies",
+      "Ice cream"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of Master Chief's AI companion in Halo?",
+    "choices": [
+      "GLaDOS",
+      "EDI",
+      "Cortana",
+      "Alexa"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Zelda game introduced open-world climbing and gliding in 2017?",
+    "choices": [
+      "Twilight Princess",
+      "Skyward Sword",
+      "Ocarina of Time",
+      "Breath of the Wild"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the main villain in most Legend of Zelda games?",
+    "choices": [
+      "Ganon",
+      "Bowser",
+      "Vaati",
+      "Majora"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of Link's fairy companion in Ocarina of Time?",
+    "choices": [
+      "Tatl",
+      "Navi",
+      "Midna",
+      "Fi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In which series do players explore Hyrule?",
+    "choices": [
+      "Final Fantasy",
+      "Dragon Quest",
+      "The Legend of Zelda",
+      "Fire Emblem"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Super Mario 64, what does Mario collect to open doors?",
+    "choices": [
+      "Shine Sprites",
+      "Coins",
+      "Moons",
+      "Power Stars"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What are Mario's mushroom-headed helpers called?",
+    "choices": [
+      "Toads",
+      "Goombas",
+      "Koopas",
+      "Shy Guys"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What are the turtle enemies in Super Mario called?",
+    "choices": [
+      "Goombas",
+      "Koopa Troopas",
+      "Bob-ombs",
+      "Boos"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which ghost enemy in Mario covers its face when you look at it?",
+    "choices": [
+      "Shy Guy",
+      "King Boo's Ghost",
+      "Boo",
+      "Phanto"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Mario character is known for his yellow cap and greed?",
+    "choices": [
+      "Waluigi",
+      "Luigi",
+      "Toad",
+      "Wario"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Pokémon evolves from Eevee with a Water Stone?",
+    "choices": [
+      "Vaporeon",
+      "Jolteon",
+      "Flareon",
+      "Espeon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Pokémon type is strong against Water types?",
+    "choices": [
+      "Fire",
+      "Grass",
+      "Rock",
+      "Ground"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Pokémon type is super effective against Fire?",
+    "choices": [
+      "Grass",
+      "Ice",
+      "Water",
+      "Bug"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Minecraft, what material do you need to make a Nether portal?",
+    "choices": [
+      "Diamond",
+      "Cobblestone",
+      "Obsidian",
+      "Netherrack"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Minecraft, which tall black mob teleports and hates being looked at?",
+    "choices": [
+      "Creeper",
+      "Skeleton",
+      "Wither",
+      "Enderman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game introduced the \"battle royale\" mode boom with PlayerUnknown?",
+    "choices": [
+      "PUBG",
+      "Fortnite",
+      "Apex Legends",
+      "H1Z1"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which shooter series includes Modern Warfare and Black Ops?",
+    "choices": [
+      "Battlefield",
+      "Call of Duty",
+      "Medal of Honor",
+      "Rainbow Six"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game series features the city of Rapture under the sea?",
+    "choices": [
+      "Dead Space",
+      "System Shock",
+      "Subnautica",
+      "BioShock"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game series takes place in the province of Skyrim?",
+    "choices": [
+      "The Elder Scrolls",
+      "Dragon Age",
+      "The Witcher",
+      "Fable"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the monster hunter in The Witcher games?",
+    "choices": [
+      "Ciri",
+      "Geralt of Rivia",
+      "Yennefer",
+      "Dandelion"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which zombie game series is set partly in Raccoon City?",
+    "choices": [
+      "Silent Hill",
+      "The Walking Dead",
+      "Resident Evil",
+      "Dead Rising"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game series is set on the planet Sera?",
+    "choices": [
+      "Halo",
+      "Gears of War",
+      "Destiny",
+      "Killzone"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which series features Cloud Strife and Sephiroth?",
+    "choices": [
+      "Kingdom Hearts",
+      "Dragon Quest",
+      "Chrono Trigger",
+      "Final Fantasy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which series combines Disney and Final Fantasy characters with hero Sora?",
+    "choices": [
+      "Kingdom Hearts",
+      "Final Fantasy",
+      "Disney Infinity",
+      "Epic Mickey"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game has you farm and befriend villagers in Pelican Town?",
+    "choices": [
+      "Harvest Moon",
+      "Stardew Valley",
+      "Animal Crossing",
+      "Story of Seasons"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which 2017 game features 1930s cartoon-style boss fights?",
+    "choices": [
+      "Bendy and the Ink Machine",
+      "Hollow Knight",
+      "Cuphead",
+      "Shovel Knight"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game has players start in a pod and explore an ocean planet?",
+    "choices": [
+      "No Man's Sky",
+      "Abzu",
+      "Raft",
+      "Subnautica"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game has players run a kitchen together in chaotic co-op?",
+    "choices": [
+      "Overcooked",
+      "Cook, Serve, Delicious!",
+      "Diner Dash",
+      "Cooking Mama"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which esports game has teams destroy the enemy Nexus?",
+    "choices": [
+      "Dota 2",
+      "League of Legends",
+      "Overwatch",
+      "Smite"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game uses \"Ancients\" as the base to destroy?",
+    "choices": [
+      "League of Legends",
+      "Heroes of the Storm",
+      "Dota 2",
+      "Smite"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Riot game is a tactical shooter with agents?",
+    "choices": [
+      "Valorant",
+      "Counter-Strike 2",
+      "Overwatch",
+      "Rainbow Six Siege"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Mario character who is a princess of Sarasaland?",
+    "choices": [
+      "Peach",
+      "Daisy",
+      "Rosalina",
+      "Pauline"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What was Mario originally called in the arcade Donkey Kong?",
+    "choices": [
+      "Mr. Video",
+      "Plumberman",
+      "Jumpman",
+      "Mario"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Who created Mario and Zelda?",
+    "choices": [
+      "Satoru Iwata",
+      "Hideo Kojima",
+      "Yuji Naka",
+      "Shigeru Miyamoto"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of Solid Snake's series?",
+    "choices": [
+      "Splinter Cell",
+      "Metal Gear",
+      "Syphon Filter",
+      "Hitman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game series stars Sam Fisher?",
+    "choices": [
+      "Hitman",
+      "Rainbow Six",
+      "Ghost Recon",
+      "Splinter Cell"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game series features a bounty hunter named Samus Aran?",
+    "choices": [
+      "Metroid",
+      "Star Fox",
+      "F-Zero",
+      "Kid Icarus"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Nintendo series features the pilot Fox McCloud?",
+    "choices": [
+      "F-Zero",
+      "Star Fox",
+      "Pilotwings",
+      "Metroid"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Nintendo series features squid kids who shoot ink?",
+    "choices": [
+      "Pikmin",
+      "Kirby",
+      "Splatoon",
+      "ARMS"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which Nintendo series has a tiny captain named Olimar commanding plant creatures?",
+    "choices": [
+      "Kirby",
+      "Chibi-Robo",
+      "Animal Crossing",
+      "Pikmin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In chess, what is the move called where the king and rook swap sides?",
+    "choices": [
+      "Castling",
+      "En passant",
+      "Promotion",
+      "Fianchetto"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In checkers, what happens when a piece reaches the far side?",
+    "choices": [
+      "It is removed",
+      "It becomes a king",
+      "It scores a point",
+      "It becomes a queen"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "How many pieces does each player have at the start of checkers?",
+    "choices": [
+      "10",
+      "16",
+      "12",
+      "8"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Monopoly, how much money do you collect for passing Go?",
+    "choices": [
+      "$200",
+      "$100",
+      "$500",
+      "$150"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Scrabble, how many tiles does each player hold?",
+    "choices": [
+      "Six",
+      "Seven",
+      "Eight",
+      "Ten"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Monopoly mascot with a top hat and mustache?",
+    "choices": [
+      "Mr. Monopoly Moneybags",
+      "Banker Bob",
+      "Rich Uncle Pennybags",
+      "Uncle Sam"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "How many dominoes are in a standard double-six set?",
+    "choices": [
+      "24",
+      "32",
+      "36",
+      "28"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Clue, how many weapons are in the classic edition?",
+    "choices": [
+      "Six",
+      "Five",
+      "Seven",
+      "Nine"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "Which game uses tiles and is popular in China with winds and dragons?",
+    "choices": [
+      "Dominoes",
+      "Mahjong",
+      "Go",
+      "Xiangqi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Games",
+    "difficulty": "medium",
+    "prompt": "In Uno, what color is a Wild card?",
+    "choices": [
+      "Red",
+      "Rainbow",
+      "Black",
+      "White"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
