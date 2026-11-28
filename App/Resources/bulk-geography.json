@@ -1,0 +1,2956 @@
+[
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of France?",
+    "choices": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Nice"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Russia?",
+    "choices": [
+      "Saint Petersburg",
+      "Kazan",
+      "Moscow",
+      "Novosibirsk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of China?",
+    "choices": [
+      "Shanghai",
+      "Hong Kong",
+      "Guangzhou",
+      "Beijing"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Greece?",
+    "choices": [
+      "Athens",
+      "Thessaloniki",
+      "Sparta",
+      "Patras"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Portugal?",
+    "choices": [
+      "Porto",
+      "Lisbon",
+      "Faro",
+      "Braga"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of the Netherlands?",
+    "choices": [
+      "Rotterdam",
+      "Utrecht",
+      "Amsterdam",
+      "Eindhoven"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Sweden?",
+    "choices": [
+      "Stockholm",
+      "Gothenburg",
+      "Malmo",
+      "Uppsala"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Thailand?",
+    "choices": [
+      "Phuket",
+      "Bangkok",
+      "Chiang Mai",
+      "Pattaya"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Cuba?",
+    "choices": [
+      "Santiago de Cuba",
+      "Varadero",
+      "Havana",
+      "Trinidad"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Kenya?",
+    "choices": [
+      "Mombasa",
+      "Kisumu",
+      "Nakuru",
+      "Nairobi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Ukraine?",
+    "choices": [
+      "Kyiv",
+      "Lviv",
+      "Odesa",
+      "Kharkiv"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Belgium?",
+    "choices": [
+      "Antwerp",
+      "Brussels",
+      "Bruges",
+      "Ghent"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Iceland?",
+    "choices": [
+      "Akureyri",
+      "Oslo",
+      "Reykjavik",
+      "Nuuk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Saudi Arabia?",
+    "choices": [
+      "Jeddah",
+      "Mecca",
+      "Medina",
+      "Riyadh"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of the Czech Republic?",
+    "choices": [
+      "Brno",
+      "Prague",
+      "Bratislava",
+      "Ostrava"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of California?",
+    "choices": [
+      "Los Angeles",
+      "San Francisco",
+      "Sacramento",
+      "San Diego"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Florida?",
+    "choices": [
+      "Miami",
+      "Orlando",
+      "Tampa",
+      "Tallahassee"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Illinois?",
+    "choices": [
+      "Springfield",
+      "Chicago",
+      "Peoria",
+      "Rockford"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Massachusetts?",
+    "choices": [
+      "Worcester",
+      "Boston",
+      "Cambridge",
+      "Springfield"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Georgia, the U.S. state?",
+    "choices": [
+      "Savannah",
+      "Augusta",
+      "Atlanta",
+      "Macon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Hawaii?",
+    "choices": [
+      "Hilo",
+      "Maui",
+      "Kailua",
+      "Honolulu"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the capital of Colorado?",
+    "choices": [
+      "Denver",
+      "Boulder",
+      "Colorado Springs",
+      "Aspen"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which city is the Colosseum?",
+    "choices": [
+      "Athens",
+      "Milan",
+      "Rome",
+      "Naples"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country are the pyramids of Giza?",
+    "choices": [
+      "Mexico",
+      "Sudan",
+      "Peru",
+      "Egypt"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is home to Machu Picchu?",
+    "choices": [
+      "Peru",
+      "Bolivia",
+      "Chile",
+      "Mexico"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is home to the Great Wall?",
+    "choices": [
+      "Japan",
+      "Mongolia",
+      "China",
+      "India"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is Big Ben?",
+    "choices": [
+      "United Kingdom",
+      "Ireland",
+      "France",
+      "Canada"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. city is home to the Golden Gate Bridge?",
+    "choices": [
+      "Los Angeles",
+      "Seattle",
+      "San Francisco",
+      "San Diego"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the smallest continent by area?",
+    "choices": [
+      "Europe",
+      "Australia",
+      "Antarctica",
+      "South America"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "How many oceans are there on Earth?",
+    "choices": [
+      "Five",
+      "Three",
+      "Four",
+      "Seven"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the second-largest ocean?",
+    "choices": [
+      "Indian Ocean",
+      "Atlantic Ocean",
+      "Arctic Ocean",
+      "Southern Ocean"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which is the smallest ocean?",
+    "choices": [
+      "Indian Ocean",
+      "Southern Ocean",
+      "Arctic Ocean",
+      "Atlantic Ocean"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which river flows through London?",
+    "choices": [
+      "Seine",
+      "Severn",
+      "Avon",
+      "Thames"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state is famous for potatoes?",
+    "choices": [
+      "Iowa",
+      "Idaho",
+      "Maine",
+      "Ohio"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state has Las Vegas?",
+    "choices": [
+      "Arizona",
+      "Utah",
+      "Nevada",
+      "New Mexico"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state is home to Mount Rushmore?",
+    "choices": [
+      "Wyoming",
+      "Montana",
+      "North Dakota",
+      "South Dakota"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state is the Grand Canyon in?",
+    "choices": [
+      "Utah",
+      "Arizona",
+      "Nevada",
+      "Colorado"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is directly south of the United States?",
+    "choices": [
+      "Guatemala",
+      "Cuba",
+      "Mexico",
+      "Canada"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country's flag is red with one large yellow star in the center?",
+    "choices": [
+      "Vietnam",
+      "China",
+      "Morocco",
+      "Turkey"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country's flag is green, white and orange in vertical stripes?",
+    "choices": [
+      "Italy",
+      "India",
+      "Ireland",
+      "Ivory Coast"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has the Union Jack and the Southern Cross?",
+    "choices": [
+      "Canada",
+      "South Africa",
+      "Fiji",
+      "Australia"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country's flag has a large red circle on a white background?",
+    "choices": [
+      "Japan",
+      "Bangladesh",
+      "South Korea",
+      "Palau"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the longest river in the United States?",
+    "choices": [
+      "Mississippi River",
+      "Missouri River",
+      "Colorado River",
+      "Ohio River"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the largest U.S. state by population after California?",
+    "choices": [
+      "Florida",
+      "New York",
+      "Texas",
+      "Pennsylvania"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for tulips and windmills?",
+    "choices": [
+      "Belgium",
+      "Denmark",
+      "Netherlands",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the name of the large reef off the coast of Australia?",
+    "choices": [
+      "Coral Triangle",
+      "Great Barrier Reef",
+      "Belize Barrier Reef",
+      "Red Sea Reef"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is Sicily part of?",
+    "choices": [
+      "Greece",
+      "Italy",
+      "Malta",
+      "Spain"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is known as the Land of the Rising Sun?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Japan",
+      "Thailand"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Istanbul?",
+    "choices": [
+      "Turkey",
+      "Greece",
+      "Egypt",
+      "Iran"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is the largest in Africa by area?",
+    "choices": [
+      "Nigeria",
+      "Algeria",
+      "Egypt",
+      "Democratic Republic of the Congo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the tallest mountain in Africa?",
+    "choices": [
+      "Mount Kenya",
+      "Mount Stanley",
+      "Mount Kilimanjaro",
+      "Table Mountain"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state is shaped like a mitten?",
+    "choices": [
+      "Wisconsin",
+      "Ohio",
+      "Minnesota",
+      "Michigan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which hemisphere is Australia in?",
+    "choices": [
+      "Southern Hemisphere",
+      "Northern Hemisphere",
+      "Both equally",
+      "Neither"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Iran?",
+    "choices": [
+      "Isfahan",
+      "Tehran",
+      "Tabriz",
+      "Shiraz"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Iraq?",
+    "choices": [
+      "Basra",
+      "Mosul",
+      "Baghdad",
+      "Erbil"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Afghanistan?",
+    "choices": [
+      "Kandahar",
+      "Herat",
+      "Islamabad",
+      "Kabul"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Pakistan?",
+    "choices": [
+      "Islamabad",
+      "Karachi",
+      "Lahore",
+      "Peshawar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Nigeria?",
+    "choices": [
+      "Lagos",
+      "Abuja",
+      "Kano",
+      "Ibadan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Colombia?",
+    "choices": [
+      "Medellin",
+      "Cali",
+      "Bogota",
+      "Cartagena"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Venezuela?",
+    "choices": [
+      "Maracaibo",
+      "Valencia",
+      "Bogota",
+      "Caracas"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Croatia?",
+    "choices": [
+      "Zagreb",
+      "Split",
+      "Dubrovnik",
+      "Ljubljana"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Serbia?",
+    "choices": [
+      "Novi Sad",
+      "Belgrade",
+      "Zagreb",
+      "Sarajevo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Bulgaria?",
+    "choices": [
+      "Varna",
+      "Plovdiv",
+      "Sofia",
+      "Bucharest"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Syria?",
+    "choices": [
+      "Aleppo",
+      "Beirut",
+      "Homs",
+      "Damascus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Lebanon?",
+    "choices": [
+      "Beirut",
+      "Tripoli",
+      "Damascus",
+      "Sidon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Jordan?",
+    "choices": [
+      "Petra",
+      "Amman",
+      "Aqaba",
+      "Irbid"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Ghana?",
+    "choices": [
+      "Kumasi",
+      "Lagos",
+      "Accra",
+      "Tamale"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Nepal?",
+    "choices": [
+      "Pokhara",
+      "Thimphu",
+      "Lhasa",
+      "Kathmandu"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Mongolia?",
+    "choices": [
+      "Ulaanbaatar",
+      "Astana",
+      "Bishkek",
+      "Hohhot"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Uganda?",
+    "choices": [
+      "Entebbe",
+      "Kampala",
+      "Kigali",
+      "Nairobi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Tanzania?",
+    "choices": [
+      "Dar es Salaam",
+      "Zanzibar City",
+      "Dodoma",
+      "Arusha"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Paraguay?",
+    "choices": [
+      "Montevideo",
+      "La Paz",
+      "Ciudad del Este",
+      "Asuncion"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Uruguay?",
+    "choices": [
+      "Montevideo",
+      "Punta del Este",
+      "Asuncion",
+      "Salto"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Pennsylvania?",
+    "choices": [
+      "Philadelphia",
+      "Harrisburg",
+      "Pittsburgh",
+      "Allentown"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Ohio?",
+    "choices": [
+      "Cleveland",
+      "Cincinnati",
+      "Columbus",
+      "Dayton"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Oregon?",
+    "choices": [
+      "Portland",
+      "Eugene",
+      "Bend",
+      "Salem"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Utah?",
+    "choices": [
+      "Salt Lake City",
+      "Provo",
+      "Ogden",
+      "St. George"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Louisiana?",
+    "choices": [
+      "New Orleans",
+      "Baton Rouge",
+      "Shreveport",
+      "Lafayette"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Alaska?",
+    "choices": [
+      "Anchorage",
+      "Fairbanks",
+      "Juneau",
+      "Sitka"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Tennessee?",
+    "choices": [
+      "Memphis",
+      "Knoxville",
+      "Chattanooga",
+      "Nashville"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Minnesota?",
+    "choices": [
+      "St. Paul",
+      "Minneapolis",
+      "Duluth",
+      "Rochester"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of New Jersey?",
+    "choices": [
+      "Newark",
+      "Trenton",
+      "Jersey City",
+      "Atlantic City"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Missouri?",
+    "choices": [
+      "St. Louis",
+      "Kansas City",
+      "Jefferson City",
+      "Springfield"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Kentucky?",
+    "choices": [
+      "Louisville",
+      "Lexington",
+      "Bowling Green",
+      "Frankfort"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Vermont?",
+    "choices": [
+      "Montpelier",
+      "Burlington",
+      "Rutland",
+      "Concord"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Ontario?",
+    "choices": [
+      "Ottawa",
+      "Toronto",
+      "Hamilton",
+      "London"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the capital of Alberta?",
+    "choices": [
+      "Calgary",
+      "Red Deer",
+      "Edmonton",
+      "Banff"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which river flows through Cologne and Basel to the North Sea?",
+    "choices": [
+      "Rhine",
+      "Danube",
+      "Elbe",
+      "Rhone"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "On which river is the city of New Orleans?",
+    "choices": [
+      "Missouri River",
+      "Ohio River",
+      "Mississippi River",
+      "Red River"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which river carved the Grand Canyon?",
+    "choices": [
+      "Snake River",
+      "Rio Grande",
+      "Green River",
+      "Colorado River"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the longest river in Asia?",
+    "choices": [
+      "Yangtze",
+      "Mekong",
+      "Ganges",
+      "Yellow River"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which sacred river flows through Varanasi in India?",
+    "choices": [
+      "Indus",
+      "Ganges",
+      "Brahmaputra",
+      "Yamuna"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which river runs past Shanghai's famous Bund waterfront?",
+    "choices": [
+      "Yangtze",
+      "Pearl",
+      "Huangpu",
+      "Yellow"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the lowest point on land on Earth?",
+    "choices": [
+      "Death Valley",
+      "Shore of the Dead Sea",
+      "Lake Assal",
+      "Turpan Depression"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the lowest point in North America?",
+    "choices": [
+      "Salton Sea",
+      "Lake Eyre",
+      "Death Valley",
+      "Great Salt Lake"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state has the most active volcanoes?",
+    "choices": [
+      "Hawaii",
+      "Washington",
+      "Oregon",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is Europe's tallest active volcano?",
+    "choices": [
+      "Mount Vesuvius",
+      "Mount Etna",
+      "Hekla",
+      "Mount Teide"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which country is Mount Fuji?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Japan",
+      "Taiwan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the tallest mountain in North America?",
+    "choices": [
+      "Mount Logan",
+      "Mount Whitney",
+      "Pikes Peak",
+      "Denali"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the tallest mountain in South America?",
+    "choices": [
+      "Aconcagua",
+      "Chimborazo",
+      "Huascaran",
+      "Ojos del Salado"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the tallest mountain in Western Europe?",
+    "choices": [
+      "Matterhorn",
+      "Mont Blanc",
+      "Eiger",
+      "Monte Rosa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country has Mount Kilimanjaro?",
+    "choices": [
+      "Kenya",
+      "Uganda",
+      "Tanzania",
+      "Ethiopia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which desert covers much of Botswana?",
+    "choices": [
+      "Namib",
+      "Sahara",
+      "Karoo",
+      "Kalahari"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which country is the Atacama, one of the driest deserts on Earth?",
+    "choices": [
+      "Chile",
+      "Peru",
+      "Argentina",
+      "Bolivia"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest island in the Mediterranean Sea?",
+    "choices": [
+      "Sardinia",
+      "Sicily",
+      "Cyprus",
+      "Crete"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest island in the Caribbean?",
+    "choices": [
+      "Hispaniola",
+      "Jamaica",
+      "Cuba",
+      "Puerto Rico"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which two countries share the island of Hispaniola?",
+    "choices": [
+      "Cuba and Haiti",
+      "Jamaica and Haiti",
+      "Puerto Rico and the Dominican Republic",
+      "Haiti and the Dominican Republic"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country is Tasmania part of?",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "Papua New Guinea",
+      "Fiji"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country owns the Galapagos Islands?",
+    "choices": [
+      "Peru",
+      "Ecuador",
+      "Chile",
+      "Colombia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country owns the Azores?",
+    "choices": [
+      "Spain",
+      "France",
+      "United Kingdom",
+      "Portugal"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "To which country do the Faroe Islands belong?",
+    "choices": [
+      "Denmark",
+      "Norway",
+      "Iceland",
+      "United Kingdom"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in Australia by population?",
+    "choices": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Perth"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in Turkey?",
+    "choices": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in Brazil?",
+    "choices": [
+      "Rio de Janeiro",
+      "Brasilia",
+      "Sao Paulo",
+      "Salvador"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in Switzerland?",
+    "choices": [
+      "Geneva",
+      "Bern",
+      "Basel",
+      "Zurich"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in South Africa?",
+    "choices": [
+      "Johannesburg",
+      "Cape Town",
+      "Durban",
+      "Pretoria"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the largest city in Texas?",
+    "choices": [
+      "Dallas",
+      "Houston",
+      "San Antonio",
+      "Austin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which city is the largest in Scotland?",
+    "choices": [
+      "Edinburgh",
+      "Aberdeen",
+      "Glasgow",
+      "Dundee"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country has the most pyramids in the world?",
+    "choices": [
+      "Egypt",
+      "Mexico",
+      "Peru",
+      "Sudan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which country is home to the ancient city of Angkor Wat?",
+    "choices": [
+      "Cambodia",
+      "Thailand",
+      "Laos",
+      "Vietnam"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which country is Chichen Itza?",
+    "choices": [
+      "Guatemala",
+      "Mexico",
+      "Peru",
+      "Belize"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which city is the Brandenburg Gate?",
+    "choices": [
+      "Munich",
+      "Vienna",
+      "Berlin",
+      "Hamburg"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which city is the Kremlin and Red Square?",
+    "choices": [
+      "Saint Petersburg",
+      "Kyiv",
+      "Minsk",
+      "Moscow"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which city is the Sagrada Familia?",
+    "choices": [
+      "Madrid",
+      "Barcelona",
+      "Seville",
+      "Valencia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which city is the Christ the Redeemer statue?",
+    "choices": [
+      "Sao Paulo",
+      "Buenos Aires",
+      "Rio de Janeiro",
+      "Lima"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which city is the Burj Khalifa?",
+    "choices": [
+      "Abu Dhabi",
+      "Doha",
+      "Riyadh",
+      "Dubai"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which country is Neuschwanstein Castle?",
+    "choices": [
+      "Austria",
+      "Switzerland",
+      "Germany",
+      "Czech Republic"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "In which U.S. state is Yellowstone mostly located?",
+    "choices": [
+      "Montana",
+      "Idaho",
+      "Colorado",
+      "Wyoming"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state has the nickname the Empire State?",
+    "choices": [
+      "New York",
+      "Pennsylvania",
+      "Massachusetts",
+      "Virginia"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state is nicknamed the Badger State?",
+    "choices": [
+      "Michigan",
+      "Wisconsin",
+      "Minnesota",
+      "Iowa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state is the Peach State?",
+    "choices": [
+      "South Carolina",
+      "Alabama",
+      "Georgia",
+      "Florida"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which U.S. state is nicknamed the Show-Me State?",
+    "choices": [
+      "Kansas",
+      "Iowa",
+      "Nebraska",
+      "Missouri"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "How many U.S. states border the Pacific Ocean?",
+    "choices": [
+      "Five",
+      "Three",
+      "Four",
+      "Six"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which two U.S. states do not touch any other U.S. state?",
+    "choices": [
+      "Alaska and Maine",
+      "Alaska and Hawaii",
+      "Hawaii and Florida",
+      "Maine and Washington"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which Great Lake lies entirely within the United States?",
+    "choices": [
+      "Lake Superior",
+      "Lake Erie",
+      "Lake Ontario",
+      "Lake Michigan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which sea separates Saudi Arabia from Africa?",
+    "choices": [
+      "Red Sea",
+      "Arabian Sea",
+      "Mediterranean Sea",
+      "Persian Gulf"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the world's largest inland body of water?",
+    "choices": [
+      "Lake Superior",
+      "Caspian Sea",
+      "Lake Victoria",
+      "Black Sea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which sea does Venice sit on?",
+    "choices": [
+      "Tyrrhenian Sea",
+      "Ionian Sea",
+      "Adriatic Sea",
+      "Aegean Sea"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which strait separates Spain from Morocco?",
+    "choices": [
+      "Strait of Hormuz",
+      "Bosporus",
+      "Strait of Messina",
+      "Strait of Gibraltar"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which strait divides Istanbul between Europe and Asia?",
+    "choices": [
+      "Dardanelles",
+      "Bosporus",
+      "Strait of Hormuz",
+      "Strait of Gibraltar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the currency of Mexico?",
+    "choices": [
+      "Real",
+      "Dollar",
+      "Colon",
+      "Peso"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the currency of Switzerland?",
+    "choices": [
+      "Swiss franc",
+      "Euro",
+      "Krone",
+      "Mark"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which is the only continent with no deserts?",
+    "choices": [
+      "Antarctica",
+      "South America",
+      "Europe",
+      "Australia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the hottest continent on average?",
+    "choices": [
+      "Australia",
+      "Asia",
+      "South America",
+      "Africa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "Which is the driest inhabited continent?",
+    "choices": [
+      "Australia",
+      "Africa",
+      "Asia",
+      "South America"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "medium",
+    "prompt": "What is the only continent that lies in all four hemispheres?",
+    "choices": [
+      "Asia",
+      "Africa",
+      "South America",
+      "Antarctica"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the most land borders, sharing a border with 14 nations (tied with Russia)?",
+    "choices": [
+      "Brazil",
+      "Germany",
+      "China",
+      "India"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Bhutan?",
+    "choices": [
+      "Paro",
+      "Kathmandu",
+      "Punakha",
+      "Thimphu"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Kyrgyzstan?",
+    "choices": [
+      "Bishkek",
+      "Osh",
+      "Dushanbe",
+      "Ashgabat"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Turkmenistan?",
+    "choices": [
+      "Bishkek",
+      "Ashgabat",
+      "Tashkent",
+      "Dushanbe"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Rwanda?",
+    "choices": [
+      "Bujumbura",
+      "Kampala",
+      "Kigali",
+      "Gisenyi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Madagascar?",
+    "choices": [
+      "Toamasina",
+      "Moroni",
+      "Mahajanga",
+      "Antananarivo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Liberia?",
+    "choices": [
+      "Monrovia",
+      "Freetown",
+      "Conakry",
+      "Abidjan"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Nicaragua?",
+    "choices": [
+      "Tegucigalpa",
+      "San Salvador",
+      "Managua",
+      "Leon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Honduras?",
+    "choices": [
+      "San Pedro Sula",
+      "Managua",
+      "Belmopan",
+      "Tegucigalpa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Belize?",
+    "choices": [
+      "Belmopan",
+      "Belize City",
+      "San Ignacio",
+      "Orange Walk"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Mozambique?",
+    "choices": [
+      "Beira",
+      "Maputo",
+      "Lusaka",
+      "Harare"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Zambia?",
+    "choices": [
+      "Ndola",
+      "Harare",
+      "Lusaka",
+      "Lilongwe"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Malawi?",
+    "choices": [
+      "Blantyre",
+      "Lusaka",
+      "Zomba",
+      "Lilongwe"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Namibia?",
+    "choices": [
+      "Windhoek",
+      "Walvis Bay",
+      "Gaborone",
+      "Swakopmund"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Botswana?",
+    "choices": [
+      "Francistown",
+      "Gaborone",
+      "Windhoek",
+      "Maseru"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Oman?",
+    "choices": [
+      "Salalah",
+      "Sohar",
+      "Muscat",
+      "Doha"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Yemen?",
+    "choices": [
+      "Aden",
+      "Taiz",
+      "Muscat",
+      "Sanaa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Georgia, the country?",
+    "choices": [
+      "Tbilisi",
+      "Batumi",
+      "Yerevan",
+      "Baku"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Azerbaijan?",
+    "choices": [
+      "Tbilisi",
+      "Baku",
+      "Yerevan",
+      "Ganja"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Armenia?",
+    "choices": [
+      "Gyumri",
+      "Tbilisi",
+      "Yerevan",
+      "Baku"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Moldova?",
+    "choices": [
+      "Tiraspol",
+      "Bucharest",
+      "Balti",
+      "Chisinau"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of North Macedonia?",
+    "choices": [
+      "Skopje",
+      "Ohrid",
+      "Tirana",
+      "Pristina"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Albania?",
+    "choices": [
+      "Durres",
+      "Tirana",
+      "Skopje",
+      "Podgorica"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Montenegro?",
+    "choices": [
+      "Kotor",
+      "Budva",
+      "Podgorica",
+      "Cetinje"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the capital of Bosnia and Herzegovina?",
+    "choices": [
+      "Mostar",
+      "Banja Luka",
+      "Zagreb",
+      "Sarajevo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the longest mountain range on land?",
+    "choices": [
+      "Rocky Mountains",
+      "Andes",
+      "Himalayas",
+      "Great Dividing Range"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the second-tallest mountain in the world?",
+    "choices": [
+      "Kangchenjunga",
+      "Lhotse",
+      "K2",
+      "Makalu"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which waterfall lies on the border of Zambia and Zimbabwe?",
+    "choices": [
+      "Victoria Falls",
+      "Kaieteur Falls",
+      "Murchison Falls",
+      "Tugela Falls"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the largest country entirely in Europe?",
+    "choices": [
+      "France",
+      "Spain",
+      "Ukraine",
+      "Germany"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which is the largest landlocked country in the world?",
+    "choices": [
+      "Mongolia",
+      "Chad",
+      "Bolivia",
+      "Kazakhstan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which European country has the highest average elevation?",
+    "choices": [
+      "Switzerland",
+      "Andorra",
+      "Austria",
+      "Liechtenstein"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which river has the largest drainage basin in Africa?",
+    "choices": [
+      "Congo River",
+      "Nile",
+      "Niger River",
+      "Zambezi"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which Asian river flows through six countries including Laos, Cambodia and Vietnam?",
+    "choices": [
+      "Irrawaddy",
+      "Mekong",
+      "Salween",
+      "Red River"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which river forms the border between Germany and Poland in part?",
+    "choices": [
+      "Elbe",
+      "Vistula",
+      "Oder",
+      "Rhine"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which lake is the source of the White Nile?",
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Albert"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which salt flat in Bolivia is the largest in the world?",
+    "choices": [
+      "Salar de Atacama",
+      "Salar de Uyuni",
+      "Etosha Pan",
+      "Bonneville Salt Flats"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which Central Asian sea has shrunk dramatically since the 1960s due to irrigation?",
+    "choices": [
+      "Caspian Sea",
+      "Dead Sea",
+      "Aral Sea",
+      "Black Sea"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which mountain range forms the spine of Italy?",
+    "choices": [
+      "Apennines",
+      "Alps",
+      "Dolomites",
+      "Carpathians"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which mountain range curves through Romania and Slovakia?",
+    "choices": [
+      "Balkans",
+      "Carpathians",
+      "Dinaric Alps",
+      "Sudetes"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which mountains run along Morocco and Algeria?",
+    "choices": [
+      "Ahaggar Mountains",
+      "Drakensberg",
+      "Atlas Mountains",
+      "Rif Mountains"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which country contains the most of the Amazon rainforest after Brazil?",
+    "choices": [
+      "Colombia",
+      "Bolivia",
+      "Venezuela",
+      "Peru"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the largest country in the Middle East by area?",
+    "choices": [
+      "Saudi Arabia",
+      "Iran",
+      "Turkey",
+      "Iraq"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which country is the world's most densely populated large nation, with over 160 million people?",
+    "choices": [
+      "India",
+      "Bangladesh",
+      "Japan",
+      "Netherlands"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which tiny country is entirely surrounded by Italy, besides Vatican City?",
+    "choices": [
+      "Monaco",
+      "Malta",
+      "San Marino",
+      "Andorra"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which is the lowest-lying country in the world on average?",
+    "choices": [
+      "Maldives",
+      "Netherlands",
+      "Bangladesh",
+      "Tuvalu"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which tropic passes through Mexico, Egypt and India?",
+    "choices": [
+      "Tropic of Capricorn",
+      "Tropic of Cancer",
+      "Equator",
+      "Arctic Circle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which country does the equator NOT pass through?",
+    "choices": [
+      "Ecuador",
+      "Kenya",
+      "Peru",
+      "Indonesia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which U.S. state has the longest coastline?",
+    "choices": [
+      "Florida",
+      "California",
+      "Hawaii",
+      "Alaska"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "What is the only Spanish-speaking country in Africa?",
+    "choices": [
+      "Morocco",
+      "Equatorial Guinea",
+      "Western Sahara",
+      "Cape Verde"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which country has the shortest coastline of any country with a coast?",
+    "choices": [
+      "Bosnia and Herzegovina",
+      "Slovenia",
+      "Monaco",
+      "Iraq"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "hard",
+    "prompt": "Which cold current flows north along the west coast of South America?",
+    "choices": [
+      "Humboldt Current",
+      "Gulf Stream",
+      "Benguela Current",
+      "Labrador Current"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Munich?",
+    "choices": [
+      "Austria",
+      "Switzerland",
+      "Germany",
+      "Poland"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Osaka?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Vietnam",
+      "Japan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Cape Town?",
+    "choices": [
+      "South Africa",
+      "Kenya",
+      "Namibia",
+      "Australia"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Vancouver?",
+    "choices": [
+      "United States",
+      "Australia",
+      "Canada",
+      "New Zealand"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Dubai?",
+    "choices": [
+      "Saudi Arabia",
+      "Qatar",
+      "Oman",
+      "United Arab Emirates"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Amsterdam?",
+    "choices": [
+      "Netherlands",
+      "Belgium",
+      "Denmark",
+      "Germany"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which country is the city of Marseille?",
+    "choices": [
+      "Italy",
+      "France",
+      "Spain",
+      "Belgium"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "In which U.S. state is the city of Nashville?",
+    "choices": [
+      "Kentucky",
+      "Tennessee",
+      "Georgia",
+      "Alabama"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which U.S. state is the Lone Star State's western neighbor, home to Albuquerque?",
+    "choices": [
+      "Arizona",
+      "New Mexico",
+      "Colorado",
+      "Oklahoma"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "Which country is shaped a bit like a long, thin chili pepper along South America's west coast?",
+    "choices": [
+      "Peru",
+      "Argentina",
+      "Chile",
+      "Ecuador"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What do you call a piece of land surrounded by water on all sides?",
+    "choices": [
+      "A peninsula",
+      "A cape",
+      "An island",
+      "An isthmus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What do you call land almost surrounded by water but joined to the mainland?",
+    "choices": [
+      "An island",
+      "An atoll",
+      "A delta",
+      "A peninsula"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the name of the imaginary line at 0 degrees latitude?",
+    "choices": [
+      "The equator",
+      "The prime meridian",
+      "The Tropic of Cancer",
+      "The date line"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Geography",
+    "difficulty": "easy",
+    "prompt": "What is the name of the huge desert covering much of North Africa?",
+    "choices": [
+      "Gobi",
+      "Kalahari",
+      "Mojave",
+      "Sahara"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
