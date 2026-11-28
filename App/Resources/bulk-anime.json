@@ -1,0 +1,3334 @@
+[
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the Japanese word for comics, often used for Japanese comic books worldwide?",
+    "choices": [
+      "Manga",
+      "Anime",
+      "Otaku",
+      "Kawaii"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the word for Japanese-style animation?",
+    "choices": [
+      "Manga",
+      "Anime",
+      "Kabuki",
+      "Bonsai"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What word describes a very devoted fan of anime and manga?",
+    "choices": [
+      "Sensei",
+      "Ronin",
+      "Otaku",
+      "Senpai"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Ash Ketchum's hometown in the Pokémon anime?",
+    "choices": [
+      "Viridian City",
+      "Cerulean City",
+      "Lavender Town",
+      "Pallet Town"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the trouble-making trio in the Pokémon anime?",
+    "choices": [
+      "Team Rocket",
+      "Team Magma",
+      "Team Aqua",
+      "Team Skull"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which talking Pokémon is part of Team Rocket's trio?",
+    "choices": [
+      "Pikachu",
+      "Meowth",
+      "Psyduck",
+      "Wobbuffet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What are the names of the two humans in Team Rocket's trio?",
+    "choices": [
+      "Misty and Brock",
+      "Max and May",
+      "Jessie and James",
+      "Cilan and Iris"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which Pokémon anime character is a Gym Leader who loves Water-type Pokémon?",
+    "choices": [
+      "May",
+      "Dawn",
+      "Serena",
+      "Misty"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Pokémon professor who gives Ash his first Pokémon?",
+    "choices": [
+      "Professor Oak",
+      "Professor Elm",
+      "Professor Birch",
+      "Professor Kukui"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Ash's rival and Professor Oak's grandson?",
+    "choices": [
+      "Paul",
+      "Gary",
+      "Barry",
+      "Trip"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What color is Pikachu?",
+    "choices": [
+      "Orange",
+      "Red",
+      "Yellow",
+      "Blue"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What do Pokémon Trainers use to catch Pokémon?",
+    "choices": [
+      "Pokédexes",
+      "Pokéflutes",
+      "Pokécubes",
+      "Poké Balls"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What does Pikachu evolve into?",
+    "choices": [
+      "Raichu",
+      "Pichu",
+      "Jolteon",
+      "Plusle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the device that tells Ash about each Pokémon?",
+    "choices": [
+      "PokéNav",
+      "Pokédex",
+      "Pokétch",
+      "Poké Radar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Dragon Ball\", what is the name of the main hero with spiky black hair?",
+    "choices": [
+      "Vegeta",
+      "Gohan",
+      "Goku",
+      "Krillin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Dragon Ball\", how many Dragon Balls must be gathered to summon the dragon?",
+    "choices": [
+      "Five",
+      "Six",
+      "Nine",
+      "Seven"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the dragon summoned by the Dragon Balls on Earth?",
+    "choices": [
+      "Shenron",
+      "Porunga",
+      "Smaug",
+      "Haku"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Dragon Ball Z\", what is the name of Goku's proud Saiyan rival?",
+    "choices": [
+      "Piccolo",
+      "Vegeta",
+      "Frieza",
+      "Trunks"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Goku's eldest son?",
+    "choices": [
+      "Goten",
+      "Trunks",
+      "Gohan",
+      "Pan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What hair color do Saiyans get when they go Super Saiyan?",
+    "choices": [
+      "Silver",
+      "Bright red",
+      "Blue",
+      "Golden blond"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which green-skinned Namekian becomes Gohan's mentor?",
+    "choices": [
+      "Piccolo",
+      "Kami",
+      "Dende",
+      "Cell"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Goku's signature energy blast?",
+    "choices": [
+      "Rasengan",
+      "Kamehameha",
+      "Getsuga Tensho",
+      "Spirit Gun"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Naruto\", which village is Naruto from?",
+    "choices": [
+      "The Hidden Sand Village",
+      "The Hidden Mist Village",
+      "The Hidden Leaf Village",
+      "The Hidden Cloud Village"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What does Naruto dream of becoming?",
+    "choices": [
+      "Kazekage",
+      "Pirate King",
+      "A Hunter",
+      "Hokage"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What kind of ninja beast is sealed inside Naruto?",
+    "choices": [
+      "A nine-tailed fox",
+      "A one-tailed raccoon",
+      "A giant toad",
+      "A white snake"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Who is Naruto's brooding rival and teammate?",
+    "choices": [
+      "Kakashi",
+      "Sasuke",
+      "Gaara",
+      "Neji"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the pink-haired girl on Naruto's team?",
+    "choices": [
+      "Hinata",
+      "Ino",
+      "Sakura",
+      "Tsunade"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Who is the masked, book-reading teacher of Team 7 in \"Naruto\"?",
+    "choices": [
+      "Jiraiya",
+      "Iruka",
+      "Guy",
+      "Kakashi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What food does Naruto love most?",
+    "choices": [
+      "Ramen",
+      "Sushi",
+      "Dumplings",
+      "Rice balls"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"One Piece\", what is Monkey D. Luffy's dream?",
+    "choices": [
+      "To find his father",
+      "To become King of the Pirates",
+      "To become a Marine admiral",
+      "To sail around the world once"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"One Piece\", what power does Luffy get from eating a Devil Fruit?",
+    "choices": [
+      "Fire powers",
+      "Ice powers",
+      "A rubber body",
+      "Invisibility"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is Luffy's signature item?",
+    "choices": [
+      "A red scarf",
+      "An eye patch",
+      "A golden sword",
+      "A straw hat"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Luffy's pirate crew?",
+    "choices": [
+      "The Straw Hat Pirates",
+      "The Red Hair Pirates",
+      "The Whitebeard Pirates",
+      "The Heart Pirates"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which \"One Piece\" crew member fights with three swords?",
+    "choices": [
+      "Sanji",
+      "Zoro",
+      "Usopp",
+      "Brook"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the job of Sanji on the Straw Hat crew?",
+    "choices": [
+      "Navigator",
+      "Doctor",
+      "Cook",
+      "Musician"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Straw Hats' navigator who loves money and maps?",
+    "choices": [
+      "Robin",
+      "Vivi",
+      "Boa Hancock",
+      "Nami"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Attack on Titan\", what do humans live behind to stay safe from Titans?",
+    "choices": [
+      "Giant walls",
+      "Underground cities",
+      "Force fields",
+      "Floating islands"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the main hero of \"Attack on Titan\"?",
+    "choices": [
+      "Levi Ackerman",
+      "Eren Yeager",
+      "Armin Arlert",
+      "Erwin Smith"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What gear do soldiers in \"Attack on Titan\" use to fly between buildings?",
+    "choices": [
+      "Jet packs",
+      "Grappling boots",
+      "Omni-directional mobility gear",
+      "Gliders"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Where must a Titan be cut to kill it in \"Attack on Titan\"?",
+    "choices": [
+      "The heart",
+      "The eyes",
+      "The feet",
+      "The nape of the neck"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Demon Slayer\", what is the name of the boy who becomes a demon slayer?",
+    "choices": [
+      "Tanjiro",
+      "Zenitsu",
+      "Inosuke",
+      "Giyu"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What does Nezuko carry in her mouth to stop her from biting people?",
+    "choices": [
+      "A wooden spoon",
+      "A bamboo muzzle",
+      "A cloth mask",
+      "A metal bit"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What kind of animal head does Inosuke wear in \"Demon Slayer\"?",
+    "choices": [
+      "A wolf's head",
+      "A bear's head",
+      "A boar's head",
+      "A fox's head"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Death Note\", what happens to a person whose name is written in the notebook?",
+    "choices": [
+      "They lose their memory",
+      "They fall asleep",
+      "They become a slave",
+      "They die"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the student who finds the Death Note?",
+    "choices": [
+      "Light Yagami",
+      "L Lawliet",
+      "Near",
+      "Misa Amane"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the genius detective who hunts Kira in \"Death Note\"?",
+    "choices": [
+      "Near",
+      "L",
+      "Mello",
+      "Watari"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What fruit does the Shinigami Ryuk love in \"Death Note\"?",
+    "choices": [
+      "Bananas",
+      "Grapes",
+      "Apples",
+      "Peaches"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"My Hero Academia\", what are superpowers called?",
+    "choices": [
+      "Jutsu",
+      "Stands",
+      "Nen",
+      "Quirks"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the number one hero in \"My Hero Academia\"?",
+    "choices": [
+      "All Might",
+      "Endeavor",
+      "Hawks",
+      "Eraser Head"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the hero school in \"My Hero Academia\"?",
+    "choices": [
+      "Hero Academy",
+      "U.A. High School",
+      "Shiketsu High",
+      "Ketsubutsu Academy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Sailor Moon\", what is the real name of Sailor Moon?",
+    "choices": [
+      "Ami Mizuno",
+      "Rei Hino",
+      "Usagi Tsukino",
+      "Minako Aino"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is Luna in \"Sailor Moon\"?",
+    "choices": [
+      "A white rabbit",
+      "A fox",
+      "An owl",
+      "A black cat"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the mysterious masked man who helps Sailor Moon?",
+    "choices": [
+      "Tuxedo Mask",
+      "Moonlight Knight",
+      "Prince Diamond",
+      "Zoisite"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"My Neighbor Totoro\", what kind of strange vehicle does Totoro ride?",
+    "choices": [
+      "A flying broom",
+      "A Catbus",
+      "A dragon",
+      "A paper airplane"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the little witch who runs a delivery service in a Studio Ghibli film?",
+    "choices": [
+      "Sophie",
+      "Chihiro",
+      "Kiki",
+      "Mei"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Kiki's black cat?",
+    "choices": [
+      "Luna",
+      "Kuro",
+      "Totoro",
+      "Jiji"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What kind of creature is Ponyo in the Studio Ghibli film?",
+    "choices": [
+      "A goldfish girl",
+      "A frog princess",
+      "A tiny dragon",
+      "A forest spirit"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Spirited Away\", what happens to Chihiro's parents?",
+    "choices": [
+      "They fall asleep for 100 years",
+      "They turn into pigs",
+      "They become ghosts",
+      "They turn into frogs"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Who is the most famous director at Studio Ghibli?",
+    "choices": [
+      "Makoto Shinkai",
+      "Satoshi Kon",
+      "Hayao Miyazaki",
+      "Mamoru Hosoda"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Spy x Family\", what is Anya's secret ability?",
+    "choices": [
+      "She can turn invisible",
+      "She can fly",
+      "She can see the future",
+      "She can read minds"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Spy x Family\", what is Yor's secret job?",
+    "choices": [
+      "An assassin",
+      "A spy",
+      "A police officer",
+      "A scientist"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Spy x Family\", what is Loid Forger's secret job?",
+    "choices": [
+      "An assassin",
+      "A spy",
+      "A doctor",
+      "A thief"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the big white dog adopted in \"Spy x Family\"?",
+    "choices": [
+      "Max",
+      "Shadow",
+      "Bond",
+      "Snowball"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"One-Punch Man\", what is special about Saitama?",
+    "choices": [
+      "He can fly faster than light",
+      "He can copy any power",
+      "He never needs to sleep",
+      "He can defeat anyone with one punch"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Why is Saitama in \"One-Punch Man\" bald?",
+    "choices": [
+      "His intense training made his hair fall out",
+      "He was cursed by a monster",
+      "He shaves it for luck",
+      "He lost it in a fire"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Pokémon\", which Pokémon is famous for singing everyone to sleep?",
+    "choices": [
+      "Clefairy",
+      "Jigglypuff",
+      "Snorlax",
+      "Togepi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which huge, lazy Pokémon often blocks roads while sleeping?",
+    "choices": [
+      "Wailord",
+      "Onix",
+      "Snorlax",
+      "Slowpoke"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Yu-Gi-Oh!\", what game do the characters play?",
+    "choices": [
+      "A board game",
+      "A video game",
+      "A dice game",
+      "A trading card game"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "Which legendary dragon card is Seto Kaiba's signature monster in \"Yu-Gi-Oh!\"?",
+    "choices": [
+      "Blue-Eyes White Dragon",
+      "Red-Eyes Black Dragon",
+      "Slifer the Sky Dragon",
+      "Black Luster Soldier"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Digimon\", what are the creatures called?",
+    "choices": [
+      "Pocket Monsters",
+      "Digital Monsters",
+      "Data Beasts",
+      "Cyber Pets"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is Astro Boy?",
+    "choices": [
+      "An alien boy",
+      "A boy astronaut",
+      "A robot boy",
+      "A wizard boy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Haikyu!!\", what sport do the characters play?",
+    "choices": [
+      "Basketball",
+      "Soccer",
+      "Baseball",
+      "Volleyball"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Captain Tsubasa\", what sport does Tsubasa play?",
+    "choices": [
+      "Soccer",
+      "Baseball",
+      "Rugby",
+      "Tennis"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Jujutsu Kaisen\", what does Yuji Itadori swallow that changes his life?",
+    "choices": [
+      "A magic pill",
+      "A cursed finger",
+      "A dragon egg",
+      "A glowing gem"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of the blindfolded, super-strong teacher in \"Jujutsu Kaisen\"?",
+    "choices": [
+      "Kento Nanami",
+      "Suguru Geto",
+      "Satoru Gojo",
+      "Megumi Fushiguro"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Chainsaw Man\", what is Denji able to turn parts of his body into?",
+    "choices": [
+      "Swords",
+      "Guns",
+      "Drills",
+      "Chainsaws"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What is the name of Denji's little chainsaw devil dog in \"Chainsaw Man\"?",
+    "choices": [
+      "Pochita",
+      "Power",
+      "Meowy",
+      "Kon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Fullmetal Alchemist\", what does Alphonse Elric's soul live in?",
+    "choices": [
+      "A doll",
+      "A suit of armor",
+      "A sword",
+      "A cat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What do alchemists in \"Fullmetal Alchemist\" say they must give to gain something?",
+    "choices": [
+      "Their soul",
+      "A drop of blood",
+      "Something of equal value",
+      "A golden coin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Sword Art Online\", where are the players trapped?",
+    "choices": [
+      "A haunted castle",
+      "A desert island",
+      "An alien planet",
+      "A virtual reality game"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Bleach\", what are the spirits who guide souls to the afterlife called?",
+    "choices": [
+      "Soul Reapers",
+      "Shinigami Hunters",
+      "Spirit Guardians",
+      "Hollows"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Cowboy Bebop\", what is the main crew's job?",
+    "choices": [
+      "Space pirates",
+      "Bounty hunters",
+      "Police officers",
+      "Delivery drivers"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Neon Genesis Evangelion\", what are the giant robots piloted by teenagers called?",
+    "choices": [
+      "Gundams",
+      "Jaegers",
+      "Evangelions (EVAs)",
+      "Zords"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "What does a \"Gundam\" in anime refer to?",
+    "choices": [
+      "A magic sword",
+      "A spaceship captain",
+      "A ninja clan",
+      "A giant robot"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Pokémon\", which shy Pokémon carries a bone and wears a skull helmet?",
+    "choices": [
+      "Cubone",
+      "Marowak",
+      "Rhyhorn",
+      "Kangaskhan"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Pokémon\", what is the name of Ash's Water-type turtle Pokémon from Kanto?",
+    "choices": [
+      "Totodile",
+      "Squirtle",
+      "Piplup",
+      "Psyduck"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Pokémon\", what is the name of Ash's Fire-type lizard Pokémon from Kanto?",
+    "choices": [
+      "Cyndaquil",
+      "Torchic",
+      "Charmander",
+      "Chimchar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Pokémon\", which Grass-type Pokémon has a bulb on its back?",
+    "choices": [
+      "Chikorita",
+      "Oddish",
+      "Treecko",
+      "Bulbasaur"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Sailor Moon\", what is the name of Sailor Moon's daughter from the future?",
+    "choices": [
+      "Chibiusa",
+      "Hotaru",
+      "Setsuna",
+      "Haruka"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Hunter x Hunter\", what is the name of Gon's best friend from a family of assassins?",
+    "choices": [
+      "Kurapika",
+      "Killua",
+      "Leorio",
+      "Hisoka"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "easy",
+    "prompt": "In \"Naruto\", what is Naruto's famous spinning chakra ball attack?",
+    "choices": [
+      "Chidori",
+      "Kamehameha",
+      "Rasengan",
+      "Shadow Clone"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Naruto\", what is the name of Sasuke's older brother?",
+    "choices": [
+      "Obito",
+      "Madara",
+      "Shisui",
+      "Itachi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Naruto\", what is the name of the criminal group in red-cloud cloaks?",
+    "choices": [
+      "Akatsuki",
+      "Anbu",
+      "Sound Four",
+      "Root"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who is the toad-summoning Sannin who trains Naruto?",
+    "choices": [
+      "Orochimaru",
+      "Jiraiya",
+      "Tsunade",
+      "Minato"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Hokage who turns out to be Naruto's father?",
+    "choices": [
+      "Hiruzen Sarutobi",
+      "Tobirama Senju",
+      "Minato Namikaze",
+      "Hashirama Senju"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Naruto\", what is the signature lightning attack of Sasuke?",
+    "choices": [
+      "Rasengan",
+      "Amaterasu",
+      "Fireball Jutsu",
+      "Chidori"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What are the special eyes of the Uchiha clan called in \"Naruto\"?",
+    "choices": [
+      "Sharingan",
+      "Byakugan",
+      "Rinnegan",
+      "Mangekyo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What are the special eyes of the Hyuga clan called in \"Naruto\"?",
+    "choices": [
+      "Sharingan",
+      "Byakugan",
+      "Rinnegan",
+      "Tenseigan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who is the one-tailed beast host from the Sand Village in \"Naruto\"?",
+    "choices": [
+      "Kankuro",
+      "Temari",
+      "Gaara",
+      "Killer Bee"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Dragon Ball Z\", what is the name of the tyrant who destroys planet Vegeta?",
+    "choices": [
+      "Cell",
+      "Majin Buu",
+      "Cooler",
+      "Frieza"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Dragon Ball Z\", what is the name of the pink villain who can absorb others?",
+    "choices": [
+      "Majin Buu",
+      "Cell",
+      "Babidi",
+      "Janemba"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Dragon Ball Z\", which character is Vegeta's son from the future?",
+    "choices": [
+      "Goten",
+      "Trunks",
+      "Gohan",
+      "Bardock"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of Goku's best friend, a bald monk?",
+    "choices": [
+      "Yamcha",
+      "Tien",
+      "Krillin",
+      "Chiaotzu"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the fusion of Goku and Vegeta made with the fusion dance?",
+    "choices": [
+      "Vegito",
+      "Gotenks",
+      "Kefla",
+      "Gogeta"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Dragon Ball\" manga?",
+    "choices": [
+      "Akira Toriyama",
+      "Masashi Kishimoto",
+      "Eiichiro Oda",
+      "Tite Kubo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Naruto\" manga?",
+    "choices": [
+      "Akira Toriyama",
+      "Masashi Kishimoto",
+      "Hajime Isayama",
+      "Tite Kubo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Attack on Titan\" manga?",
+    "choices": [
+      "Koyoharu Gotouge",
+      "Gege Akutami",
+      "Hajime Isayama",
+      "Kohei Horikoshi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Sailor Moon\" manga?",
+    "choices": [
+      "Rumiko Takahashi",
+      "CLAMP",
+      "Ai Yazawa",
+      "Naoko Takeuchi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created \"Inuyasha\" and \"Ranma ½\"?",
+    "choices": [
+      "Rumiko Takahashi",
+      "Naoko Takeuchi",
+      "CLAMP",
+      "Yoshihiro Togashi"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created \"Hunter x Hunter\"?",
+    "choices": [
+      "Akira Toriyama",
+      "Yoshihiro Togashi",
+      "Tite Kubo",
+      "Hiro Mashima"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Demon Slayer\" manga?",
+    "choices": [
+      "Gege Akutami",
+      "Tatsuki Fujimoto",
+      "Koyoharu Gotouge",
+      "Hajime Isayama"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Chainsaw Man\" manga?",
+    "choices": [
+      "Gege Akutami",
+      "ONE",
+      "Yusuke Murata",
+      "Tatsuki Fujimoto"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who directed the anime film \"Your Name\"?",
+    "choices": [
+      "Makoto Shinkai",
+      "Hayao Miyazaki",
+      "Mamoru Hosoda",
+      "Satoshi Kon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Your Name\", what do the two main characters do in their sleep?",
+    "choices": [
+      "Travel back in time",
+      "Swap bodies",
+      "Visit a dream world",
+      "Turn into animals"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Makoto Shinkai film is about a boy and a girl who can control the weather?",
+    "choices": [
+      "Suzume",
+      "5 Centimeters per Second",
+      "Weathering with You",
+      "The Garden of Words"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which 1988 cyberpunk anime film is set in Neo-Tokyo?",
+    "choices": [
+      "Ghost in the Shell",
+      "Paprika",
+      "Metropolis",
+      "Akira"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which 1995 anime film about a cyborg police officer inspired \"The Matrix\"?",
+    "choices": [
+      "Ghost in the Shell",
+      "Akira",
+      "Ninja Scroll",
+      "Perfect Blue"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Studio Ghibli film features a forest spirit and a wolf-raised princess?",
+    "choices": [
+      "Nausicaä of the Valley of the Wind",
+      "Princess Mononoke",
+      "Pom Poko",
+      "Tales from Earthsea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Studio Ghibli film is set in a floating city called Laputa?",
+    "choices": [
+      "Howl's Moving Castle",
+      "Porco Rosso",
+      "Castle in the Sky",
+      "The Wind Rises"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Porco Rosso\", what has the pilot hero been turned into?",
+    "choices": [
+      "A cat",
+      "A frog",
+      "A crow",
+      "A pig"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Studio Ghibli film is about two children trying to survive in wartime Japan?",
+    "choices": [
+      "Grave of the Fireflies",
+      "Only Yesterday",
+      "The Wind Rises",
+      "Whisper of the Heart"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Studio Ghibli film is about a real-life designer of World War II fighter planes?",
+    "choices": [
+      "Porco Rosso",
+      "The Wind Rises",
+      "Castle in the Sky",
+      "From Up on Poppy Hill"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the witch who runs the bathhouse in \"Spirited Away\"?",
+    "choices": [
+      "Zeniba",
+      "Lin",
+      "Yubaba",
+      "Boh"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is Haku's true form in \"Spirited Away\"?",
+    "choices": [
+      "A white fox",
+      "A giant wolf",
+      "A crane",
+      "A river dragon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the fire demon who powers Howl's castle?",
+    "choices": [
+      "Calcifer",
+      "Haku",
+      "Jiji",
+      "Kodama"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What are the names of the two sisters in \"My Neighbor Totoro\"?",
+    "choices": [
+      "Sophie and Lettie",
+      "Satsuki and Mei",
+      "Kiki and Ursula",
+      "Chihiro and Lin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Attack on Titan\", who is the famously skilled captain of the Survey Corps?",
+    "choices": [
+      "Erwin",
+      "Hange",
+      "Levi",
+      "Mikasa"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Attack on Titan\", what is the name of Eren's adopted sister?",
+    "choices": [
+      "Annie Leonhart",
+      "Historia Reiss",
+      "Sasha Braus",
+      "Mikasa Ackerman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Attack on Titan\", what food is Sasha famous for loving?",
+    "choices": [
+      "Potatoes",
+      "Bread",
+      "Meat",
+      "Rice"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Attack on Titan\", what are the three walls named?",
+    "choices": [
+      "Alpha, Beta and Gamma",
+      "Maria, Rose and Sina",
+      "Stohess, Trost and Shiganshina",
+      "Paradis, Marley and Liberio"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Demon Slayer\", what are the most powerful demon slayers called?",
+    "choices": [
+      "Upper Moons",
+      "Kakushi",
+      "Hashira",
+      "Shinobi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Demon Slayer\", who is the first and most powerful demon?",
+    "choices": [
+      "Akaza",
+      "Kokushibo",
+      "Rui",
+      "Muzan Kibutsuji"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the scared but lightning-fast demon slayer in \"Demon Slayer\"?",
+    "choices": [
+      "Zenitsu",
+      "Inosuke",
+      "Tanjiro",
+      "Genya"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which 2020 \"Demon Slayer\" film became the highest-grossing film in Japanese history at the time?",
+    "choices": [
+      "Swordsmith Village",
+      "Mugen Train",
+      "Entertainment District",
+      "Infinity Castle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Flame Hashira featured in \"Demon Slayer: Mugen Train\"?",
+    "choices": [
+      "Giyu Tomioka",
+      "Tengen Uzui",
+      "Kyojuro Rengoku",
+      "Shinobu Kocho"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"My Hero Academia\", what is the name of All Might's quirk that he passes to Deku?",
+    "choices": [
+      "All For One",
+      "Full Cowl",
+      "Plus Ultra",
+      "One For All"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the school motto shouted in \"My Hero Academia\"?",
+    "choices": [
+      "Plus Ultra!",
+      "Believe it!",
+      "Go beyond!",
+      "Never give up!"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of Deku's explosive childhood rival in \"My Hero Academia\"?",
+    "choices": [
+      "Shoto Todoroki",
+      "Katsuki Bakugo",
+      "Tenya Iida",
+      "Eijiro Kirishima"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which \"My Hero Academia\" student has a half-hot, half-cold quirk?",
+    "choices": [
+      "Katsuki Bakugo",
+      "Fumikage Tokoyami",
+      "Shoto Todoroki",
+      "Denki Kaminari"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Death Note\", what name does the public give to Light's killings?",
+    "choices": [
+      "L",
+      "Ryuk",
+      "Shinigami",
+      "Kira"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Fullmetal Alchemist\", what did Edward Elric lose in his failed attempt to bring back his mother?",
+    "choices": [
+      "His leg (and later his arm)",
+      "His eyes",
+      "His voice",
+      "His memories"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Fullmetal Alchemist\", what legendary object can bypass equivalent exchange?",
+    "choices": [
+      "The Holy Grail",
+      "The Philosopher's Stone",
+      "The Gate Key",
+      "The Crimson Orb"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What are the main villains of \"Fullmetal Alchemist\" named after?",
+    "choices": [
+      "The planets",
+      "The Greek gods",
+      "The seven deadly sins",
+      "The zodiac signs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Jujutsu Kaisen\", whose fingers is Yuji collecting?",
+    "choices": [
+      "Satoru Gojo",
+      "Mahito",
+      "Toji Fushiguro",
+      "Ryomen Sukuna"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who created the \"Jujutsu Kaisen\" manga?",
+    "choices": [
+      "Gege Akutami",
+      "Koyoharu Gotouge",
+      "Tatsuki Fujimoto",
+      "Kohei Horikoshi"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Chainsaw Man\", what is the name of the blood fiend who becomes Denji's roommate?",
+    "choices": [
+      "Makima",
+      "Power",
+      "Kobeni",
+      "Reze"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Hunter x Hunter\", what is the name of the energy users train to control?",
+    "choices": [
+      "Chakra",
+      "Ki",
+      "Nen",
+      "Haki"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"One Piece\", what is the name of the willpower ability many fighters use?",
+    "choices": [
+      "Nen",
+      "Chakra",
+      "Reiatsu",
+      "Haki"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"One Piece\", which Straw Hat is a reindeer doctor?",
+    "choices": [
+      "Tony Tony Chopper",
+      "Usopp",
+      "Franky",
+      "Jinbe"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"One Piece\", what is the name of the Straw Hats' second ship?",
+    "choices": [
+      "Going Merry",
+      "Thousand Sunny",
+      "Moby Dick",
+      "Red Force"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Straw Hats' first ship in \"One Piece\"?",
+    "choices": [
+      "Thousand Sunny",
+      "Oro Jackson",
+      "Going Merry",
+      "Baratie"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"One Piece\", which Straw Hat is a living skeleton musician?",
+    "choices": [
+      "Franky",
+      "Usopp",
+      "Jinbe",
+      "Brook"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who is the red-haired pirate who gave Luffy his straw hat?",
+    "choices": [
+      "Shanks",
+      "Buggy",
+      "Gol D. Roger",
+      "Whitebeard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of Luffy's fiery older brother in \"One Piece\"?",
+    "choices": [
+      "Sabo",
+      "Portgas D. Ace",
+      "Marco",
+      "Dragon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Sailor Moon\", what object does Usagi use to transform?",
+    "choices": [
+      "A wand",
+      "A ring",
+      "A brooch",
+      "A mirror"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Bleach\", what is the name of the orange-haired teen who becomes a Soul Reaper?",
+    "choices": [
+      "Uryu Ishida",
+      "Renji Abarai",
+      "Byakuya Kuchiki",
+      "Ichigo Kurosaki"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Bleach\", what are the soul-eating monsters called?",
+    "choices": [
+      "Hollows",
+      "Shades",
+      "Demons",
+      "Curses"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Bleach\", what are Soul Reapers' swords called?",
+    "choices": [
+      "Katanas of Light",
+      "Zanpakuto",
+      "Bankai",
+      "Kido"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Cowboy Bebop\", what is the name of the main bounty hunter?",
+    "choices": [
+      "Jet Black",
+      "Vicious",
+      "Spike Spiegel",
+      "Faye Valentine"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the boy who pilots EVA Unit-01 in \"Neon Genesis Evangelion\"?",
+    "choices": [
+      "Gendo Ikari",
+      "Kaworu Nagisa",
+      "Toji Suzuhara",
+      "Shinji Ikari"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which red-haired pilot flies EVA Unit-02 in \"Neon Genesis Evangelion\"?",
+    "choices": [
+      "Asuka",
+      "Rei",
+      "Misato",
+      "Mari"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Mobile Suit Gundam\", what is the name of the masked rival known as the \"Red Comet\"?",
+    "choices": [
+      "Amuro Ray",
+      "Char Aznable",
+      "Heero Yuy",
+      "Kira Yamato"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Inuyasha\", what kind of being is Inuyasha?",
+    "choices": [
+      "A ghost",
+      "A vampire",
+      "A half-demon",
+      "A fox spirit"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Inuyasha\", what is the name of the girl who travels back in time through a well?",
+    "choices": [
+      "Sango",
+      "Kikyo",
+      "Rin",
+      "Kagome"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Sword Art Online\", what is the hero's in-game name?",
+    "choices": [
+      "Kirito",
+      "Asuna",
+      "Klein",
+      "Eugeo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Tokyo Ghoul\", what do ghouls need to eat to survive?",
+    "choices": [
+      "Blood only",
+      "Human flesh",
+      "Souls",
+      "Cursed energy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Mob Psycho 100\", what is Mob's special ability?",
+    "choices": [
+      "Super speed",
+      "Time travel",
+      "Psychic powers",
+      "Shapeshifting"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Haikyu!!\", what is the name of the short middle blocker hero?",
+    "choices": [
+      "Tobio Kageyama",
+      "Kei Tsukishima",
+      "Yu Nishinoya",
+      "Shoyo Hinata"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Haikyu!!\", what is the name of Hinata's high school team?",
+    "choices": [
+      "Karasuno",
+      "Aoba Johsai",
+      "Nekoma",
+      "Shiratorizawa"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Spy x Family\", what is the code name of Loid Forger?",
+    "choices": [
+      "Thorn Princess",
+      "Twilight",
+      "Nightfall",
+      "The Handler"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Spy x Family\", what is Yor's assassin code name?",
+    "choices": [
+      "Twilight",
+      "Black Rose",
+      "Thorn Princess",
+      "Nightshade"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What anime genre is about giant piloted robots?",
+    "choices": [
+      "Isekai",
+      "Shojo",
+      "Slice of life",
+      "Mecha"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What anime genre is about being transported to another world?",
+    "choices": [
+      "Isekai",
+      "Mecha",
+      "Shonen",
+      "Josei"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What word describes anime and manga aimed mainly at teen boys?",
+    "choices": [
+      "Shojo",
+      "Shonen",
+      "Seinen",
+      "Josei"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What word describes anime and manga aimed mainly at teen girls?",
+    "choices": [
+      "Shonen",
+      "Seinen",
+      "Shojo",
+      "Kodomo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is a \"chibi\" style in anime?",
+    "choices": [
+      "Realistic, gritty drawings",
+      "Black-and-white sketches",
+      "Characters drawn as animals",
+      "Small, cute characters with big heads"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is cosplay?",
+    "choices": [
+      "Dressing up as a fictional character",
+      "Drawing manga by hand",
+      "Singing anime songs",
+      "Collecting figurines"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In which direction are traditional Japanese manga read?",
+    "choices": [
+      "Left to right",
+      "Right to left",
+      "Top to bottom only",
+      "Bottom to top"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of the magazine where \"Dragon Ball\", \"Naruto\" and \"One Piece\" were serialized?",
+    "choices": [
+      "Weekly Shōnen Magazine",
+      "Monthly Afternoon",
+      "Weekly Shōnen Jump",
+      "CoroCoro Comic"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of Studio Ghibli's mascot?",
+    "choices": [
+      "Ponyo",
+      "Calcifer",
+      "Jiji",
+      "Totoro"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which Psychic-type Legendary Pokémon was created by scientists in \"Pokémon: The First Movie\"?",
+    "choices": [
+      "Mewtwo",
+      "Mew",
+      "Lugia",
+      "Deoxys"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Who travels with Ash as a Pokémon breeder and loves meeting girls?",
+    "choices": [
+      "Tracey",
+      "Brock",
+      "Cilan",
+      "Clemont"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "What is the name of Ash's main Pokémon rival in the Sinnoh region who is cold to his Pokémon?",
+    "choices": [
+      "Gary",
+      "Silver",
+      "Paul",
+      "Trip"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Yu-Gi-Oh!\", what ancient item gives Yugi his alter ego?",
+    "choices": [
+      "The Millennium Eye",
+      "The Millennium Ring",
+      "The Ancient Scroll",
+      "The Millennium Puzzle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Digimon Adventure\", what is the name of Tai's dinosaur partner?",
+    "choices": [
+      "Agumon",
+      "Gabumon",
+      "Patamon",
+      "Veemon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which classic anime about a racing driver named Go Mifune became a hit in the US?",
+    "choices": [
+      "Initial D",
+      "Speed Racer",
+      "Redline",
+      "Cyber Formula"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Lupin the Third\", what is Lupin's profession?",
+    "choices": [
+      "Detective",
+      "Samurai",
+      "Gentleman thief",
+      "Pilot"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Detective Conan\" (Case Closed), what happens to teen detective Shinichi?",
+    "choices": [
+      "He loses his memory",
+      "He becomes invisible",
+      "He is turned into a cat",
+      "He is shrunk into a child"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Doraemon\", what is Doraemon?",
+    "choices": [
+      "A robot cat from the future",
+      "An alien dog",
+      "A magical fox",
+      "A ghost"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Fruits Basket\", what do members of the Soma family turn into when hugged?",
+    "choices": [
+      "Cats",
+      "Zodiac animals",
+      "Children",
+      "Statues"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Cardcaptor Sakura\", what does Sakura collect?",
+    "choices": [
+      "Dragon Balls",
+      "Crystal shards",
+      "Magical Clow Cards",
+      "Spirit stones"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Frieren: Beyond Journey's End\", what kind of being is Frieren?",
+    "choices": [
+      "A dwarf",
+      "A demon",
+      "A dragon",
+      "An elf"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Solo Leveling\", what is Sung Jinwoo's job at the start?",
+    "choices": [
+      "The weakest hunter",
+      "A demon king",
+      "A blacksmith",
+      "A royal guard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Blue Lock\", what sport is the series about?",
+    "choices": [
+      "Basketball",
+      "Soccer",
+      "Volleyball",
+      "Baseball"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "In \"Dandadan\", what does Okarun believe in that Momo doesn't?",
+    "choices": [
+      "Ghosts",
+      "Magic",
+      "Aliens",
+      "Time travel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "medium",
+    "prompt": "Which manga series by Eiichiro Oda became a 2023 Netflix live-action show?",
+    "choices": [
+      "Naruto",
+      "Bleach",
+      "Hunter x Hunter",
+      "One Piece"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "What was the first anime TV series broadcast weekly in Japan in 1963?",
+    "choices": [
+      "Astro Boy",
+      "Speed Racer",
+      "Gigantor",
+      "Kimba the White Lion"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "What was Japan's first color animated TV series?",
+    "choices": [
+      "Astro Boy",
+      "Kimba the White Lion",
+      "Sazae-san",
+      "Doraemon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which Satoshi Kon film follows a pop idol turned actress being stalked?",
+    "choices": [
+      "Paprika",
+      "Millennium Actress",
+      "Perfect Blue",
+      "Tokyo Godfathers"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which Satoshi Kon film is about a device that lets therapists enter dreams?",
+    "choices": [
+      "Perfect Blue",
+      "Inception Zero",
+      "Paranoia Agent",
+      "Paprika"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Who directed \"The Girl Who Leapt Through Time\" and \"Wolf Children\"?",
+    "choices": [
+      "Mamoru Hosoda",
+      "Makoto Shinkai",
+      "Satoshi Kon",
+      "Isao Takahata"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which Studio Ghibli co-founder directed \"The Tale of the Princess Kaguya\"?",
+    "choices": [
+      "Hayao Miyazaki",
+      "Isao Takahata",
+      "Toshio Suzuki",
+      "Goro Miyazaki"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "What was Hayao Miyazaki's first feature film as director, a \"Lupin the Third\" movie?",
+    "choices": [
+      "Nausicaä of the Valley of the Wind",
+      "Castle in the Sky",
+      "The Castle of Cagliostro",
+      "Future Boy Conan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which anime studio made \"Demon Slayer\"?",
+    "choices": [
+      "MAPPA",
+      "Studio Pierrot",
+      "Wit Studio",
+      "ufotable"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which anime studio made \"Jujutsu Kaisen\" and \"Chainsaw Man\"?",
+    "choices": [
+      "MAPPA",
+      "ufotable",
+      "Bones",
+      "Studio Trigger"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which anime studio made the first three seasons of \"Attack on Titan\"?",
+    "choices": [
+      "MAPPA",
+      "Wit Studio",
+      "Production I.G",
+      "Madhouse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which studio made the anime adaptations of \"Naruto\" and \"Bleach\"?",
+    "choices": [
+      "Toei Animation",
+      "Madhouse",
+      "Studio Pierrot",
+      "Sunrise"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which studio made the \"One Piece\" and \"Dragon Ball\" anime?",
+    "choices": [
+      "Studio Pierrot",
+      "TMS Entertainment",
+      "Bones",
+      "Toei Animation"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which studio made \"Your Name\" and \"Weathering with You\"?",
+    "choices": [
+      "CoMix Wave Films",
+      "Studio Ghibli",
+      "Studio Chizu",
+      "Kyoto Animation"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Death Note\", who is L's true successor who finally defeats Light?",
+    "choices": [
+      "Mello",
+      "Near",
+      "Matt",
+      "Watari"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Neon Genesis Evangelion\", what are the mysterious attacking beings called?",
+    "choices": [
+      "Kaiju",
+      "Titans",
+      "Angels",
+      "Celestials"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Neon Genesis Evangelion\", what organization does Gendo Ikari lead?",
+    "choices": [
+      "SEELE",
+      "WILLE",
+      "SHIELD",
+      "NERV"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Code Geass\", what is Lelouch's masked alter ego called?",
+    "choices": [
+      "Zero",
+      "Black Knight",
+      "Geass",
+      "The Masked Prince"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "What is the name of the trading card game monster that \"Yu-Gi-Oh!\" star Yugi calls his favorite?",
+    "choices": [
+      "Celtic Guardian",
+      "Dark Magician",
+      "Kuriboh",
+      "Summoned Skull"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Mobile Suit Gundam\" (1979), what is the name of the young pilot hero?",
+    "choices": [
+      "Char Aznable",
+      "Heero Yuy",
+      "Amuro Ray",
+      "Setsuna F. Seiei"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Hunter x Hunter\", which magician villain is obsessed with fighting strong opponents?",
+    "choices": [
+      "Chrollo",
+      "Illumi",
+      "Meruem",
+      "Hisoka"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Hunter x Hunter\", what is the name of the Chimera Ant king?",
+    "choices": [
+      "Meruem",
+      "Neferpitou",
+      "Komugi",
+      "Netero"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Attack on Titan\", what is the name of the island where Eren's people live?",
+    "choices": [
+      "Marley",
+      "Paradis",
+      "Hizuru",
+      "Liberio"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Demon Slayer\", what technique style does Tanjiro first learn?",
+    "choices": [
+      "Thunder Breathing",
+      "Flame Breathing",
+      "Water Breathing",
+      "Beast Breathing"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"My Hero Academia\", what is the name of the league of villains' leader who disintegrates whatever he touches?",
+    "choices": [
+      "Dabi",
+      "All For One",
+      "Overhaul",
+      "Tomura Shigaraki"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"One Piece\", what is the name of the pirate whose execution started the Great Pirate Era?",
+    "choices": [
+      "Gol D. Roger",
+      "Whitebeard",
+      "Rocks D. Xebec",
+      "Shiki"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"One Piece\", what is the real name of Luffy's Devil Fruit, revealed in the Wano arc?",
+    "choices": [
+      "Gum-Gum Fruit, Model: Rubber",
+      "Human-Human Fruit, Model: Nika",
+      "Sun-Sun Fruit",
+      "Dragon-Dragon Fruit"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Jujutsu Kaisen\", what is the name of Gojo's famous Domain Expansion?",
+    "choices": [
+      "Malevolent Shrine",
+      "Self-Embodiment of Perfection",
+      "Infinite Void",
+      "Chimera Shadow Garden"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Jujutsu Kaisen\", what is the name of Sukuna's Domain Expansion?",
+    "choices": [
+      "Infinite Void",
+      "Coffin of the Iron Mountain",
+      "Horizon of the Captivating Skandha",
+      "Malevolent Shrine"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which anime film became the first anime to win the Golden Bear at the Berlin Film Festival?",
+    "choices": [
+      "Spirited Away",
+      "Akira",
+      "Your Name",
+      "Princess Mononoke"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which anime film was the highest-grossing film in Japan before \"Demon Slayer: Mugen Train\"?",
+    "choices": [
+      "Your Name",
+      "Spirited Away",
+      "Princess Mononoke",
+      "Howl's Moving Castle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Inuyasha\", what is the name of the jewel the heroes are trying to collect shards of?",
+    "choices": [
+      "The Sacred Stone",
+      "The Spirit Gem",
+      "The Shikon Jewel",
+      "The Tetsusaiga"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which manga by Kentaro Miura follows the swordsman Guts?",
+    "choices": [
+      "Vagabond",
+      "Claymore",
+      "Vinland Saga",
+      "Berserk"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which manga by Takehiko Inoue retells the life of samurai Miyamoto Musashi?",
+    "choices": [
+      "Vagabond",
+      "Berserk",
+      "Rurouni Kenshin",
+      "Lone Wolf and Cub"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which manga follows the Viking warrior Thorfinn?",
+    "choices": [
+      "Berserk",
+      "Vinland Saga",
+      "Golden Kamuy",
+      "Vagabond"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Rurouni Kenshin\", what is unusual about Kenshin's sword?",
+    "choices": [
+      "It is made of wood",
+      "It is invisible",
+      "It has a reversed blade",
+      "It is broken in half"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Akira\", what is the name of Kaneda's friend who gains destructive psychic powers?",
+    "choices": [
+      "Kei",
+      "Ryu",
+      "Colonel Shikishima",
+      "Tetsuo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Cowboy Bebop\", what is the name of the jazz-influenced composer of its music?",
+    "choices": [
+      "Yoko Kanno",
+      "Joe Hisaishi",
+      "Hiroyuki Sawano",
+      "Yuki Kajiura"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Who has composed the music for most of Hayao Miyazaki's films?",
+    "choices": [
+      "Yoko Kanno",
+      "Joe Hisaishi",
+      "Ryuichi Sakamoto",
+      "Hiroyuki Sawano"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which 2004 Shinichiro Watanabe anime mixes samurai action with hip-hop?",
+    "choices": [
+      "Afro Samurai",
+      "Ninja Scroll",
+      "Samurai Champloo",
+      "Sword of the Stranger"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Frieren: Beyond Journey's End\", what was the name of the hero whose party Frieren traveled with?",
+    "choices": [
+      "Heiter",
+      "Eisen",
+      "Stark",
+      "Himmel"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "In \"Steins;Gate\", what household device does Okabe accidentally turn into a time machine?",
+    "choices": [
+      "A microwave",
+      "A refrigerator",
+      "A washing machine",
+      "A toaster"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Anime",
+    "difficulty": "hard",
+    "prompt": "Which Hayao Miyazaki film was set in a post-apocalyptic world with giant insects called Ohmu?",
+    "choices": [
+      "Princess Mononoke",
+      "Nausicaä of the Valley of the Wind",
+      "Castle in the Sky",
+      "Future Boy Conan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
