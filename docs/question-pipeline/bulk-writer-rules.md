@@ -65,4 +65,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Vehicles | 264 written, 251 kept (97/116/38) | 353 |
 | 2026-11-28 | #38 | Comics | 250 written, 244 kept (80/123/41) | 347 |
 | 2026-11-28 | #38 | Cartoons | 265 written, 258 kept (115/105/38) | 369 |
-| 2026-11-28 | #38 | Anime | 238 (91/105/42), unreviewed | 412 |
+| 2026-11-28 | #38 | Anime | 238 written, 234 kept (87/107/40) | 408 |
