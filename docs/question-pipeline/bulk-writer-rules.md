@@ -62,4 +62,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Food | 306 drafted; reviewed: 279 kept (76/164/39) | 359 |
 | 2026-11-28 | #38 | Brands | 267 drafted; reviewed: 253 kept (87/125/41) | 333 |
 | 2026-11-28 | #38 | Mythology | 261 drafted; reviewed: 244 kept (47/138/59) | 338 |
-| 2026-11-28 | #38 | Vehicles | 264 (95/116/53), unreviewed | 366 |
+| 2026-11-28 | #38 | Vehicles | 264 written, 251 kept (97/116/38) | 353 |
