@@ -43,8 +43,13 @@ categories that already have lots of hard questions get new easy and medium only
 - The reviewer thread ("Review bulk question batches") checks every unreviewed entry the PR adds,
   pushes fixes to the PR branch, and sets reviewed true. Merge only after review.
 
+## Lessons from review
+
+- Space batch 1 (reviewer): don't label as easy what a casual adult wouldn't know (meteoroid, zenith, agency acronyms). No distractor that is also technically true. No two questions in a batch where one prompt gives away the other's answer, and no same-fact pairs inside a batch. Skip giveaways where the answer is in the prompt.
+
 ## Batch log
 
 | Date | PR | Category | Added (easy/medium/hard) | Category total after |
 |---|---|---|---|---|
-| 2026-11-28 | (this PR) | Space | 280 (105/123/52) | 356 |
+| 2026-11-28 | #38 | Space | 280 drafted; reviewed: 265 kept (80/132/53) | 341 |
+| 2026-11-28 | #38 | Human Body | 255 (88/122/45), unreviewed | 332 |
