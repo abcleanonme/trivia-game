@@ -77,4 +77,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | Movies | 192 written, 182 kept (68/81/33) | 503 |
 | 2026-11-28 | #38 | Science | 181 written, 161 kept (64/64/33) | 537 |
 | 2026-11-28 | #38 | Geography | 211 written, 205 kept (65/92/48) | 584 |
-| 2026-11-28 | #38 | Music | 200 (74/88/38), unreviewed | 672 |
+| 2026-11-28 | #38 | Music | 200 written, 193 kept (78/89/26) | 665 |
