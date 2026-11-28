@@ -47,6 +47,7 @@ categories that already have lots of hard questions get new easy and medium only
 
 - Space batch 1 (reviewer): don't label as easy what a casual adult wouldn't know (meteoroid, zenith, agency acronyms). No distractor that is also technically true. No two questions in a batch where one prompt gives away the other's answer, and no same-fact pairs inside a batch. Skip giveaways where the answer is in the prompt.
 - Human Body batch 1 (reviewer): medical terms and "who discovered" facts collide with OpenTDB most, so check them hardest (the checker now prints WARN lines for same-answer matches). Specialist anatomy (villi, cilia, SA node, rods/cones) is hard, not medium.
+- Words batch 1 (reviewer): famous "hard" facts (Rosetta Stone, runes, Norman Conquest, Webster) are medium. Watch for distractors that are also valid answers ("cactuses").
 
 ## Batch log
 
@@ -54,4 +55,5 @@ categories that already have lots of hard questions get new easy and medium only
 |---|---|---|---|---|
 | 2026-11-28 | #38 | Space | 280 drafted; reviewed: 265 kept (80/132/53) | 341 |
 | 2026-11-28 | #38 | Human Body | 255 drafted; reviewed: 232 kept (85/82/65) | 309 |
-| 2026-11-28 | #38 | Words | 247 (89/114/44), unreviewed | 326 |
+| 2026-11-28 | #38 | Words | 247 drafted; reviewed: 233 kept (85/118/30) | 312 |
+| 2026-11-28 | #38 | Holidays | 234, unreviewed | 313 |
