@@ -88,7 +88,7 @@ def check(batch, existing):
             elif reverse_of(q, existing): why.append("reverse repeat (bank asks it the other way round)")
             else:
                 for other in by_answer.get(a, []):
-                    if w and other and len(w & other) / min(len(w), len(other)) >= 0.6:
+                    if w and other and len(w & other) / min(len(w), len(other)) >= 0.35:
                         why.append("likely same fact (same answer, similar wording)"); break
                 else:
                     # Same answer and a shared topic word: maybe the same fact
