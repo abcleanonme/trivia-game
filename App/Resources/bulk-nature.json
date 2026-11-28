@@ -1,0 +1,3796 @@
+[
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby cow called?",
+    "choices": [
+      "A calf",
+      "A kid",
+      "A foal",
+      "A lamb"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby sheep called?",
+    "choices": [
+      "A kid",
+      "A lamb",
+      "A calf",
+      "A cub"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby kangaroo called?",
+    "choices": [
+      "A cub",
+      "A kit",
+      "A joey",
+      "A pup"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby bear called?",
+    "choices": [
+      "A pup",
+      "A calf",
+      "A kit",
+      "A cub"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby frog called before it grows legs?",
+    "choices": [
+      "A tadpole",
+      "A froglet",
+      "A larva",
+      "A nymph"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby duck called?",
+    "choices": [
+      "A gosling",
+      "A cygnet",
+      "A duckling",
+      "A chick"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby goose called?",
+    "choices": [
+      "A duckling",
+      "A cygnet",
+      "A poult",
+      "A gosling"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby pig called?",
+    "choices": [
+      "A piglet",
+      "A calf",
+      "A kid",
+      "A cub"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a male chicken called?",
+    "choices": [
+      "A drake",
+      "A rooster",
+      "A gander",
+      "A tom"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a female sheep called?",
+    "choices": [
+      "A doe",
+      "A sow",
+      "A ewe",
+      "A hen"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a female pig called?",
+    "choices": [
+      "A ewe",
+      "A mare",
+      "A doe",
+      "A sow"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a female horse called?",
+    "choices": [
+      "A mare",
+      "A hind",
+      "A sow",
+      "A jenny"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a male deer called?",
+    "choices": [
+      "A ram",
+      "A buck or stag",
+      "A bull",
+      "A boar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of cows called?",
+    "choices": [
+      "A flock",
+      "A pack",
+      "A pride",
+      "A herd"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of sheep called?",
+    "choices": [
+      "A flock",
+      "A herd",
+      "A pack",
+      "A pod"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of bees called?",
+    "choices": [
+      "A pack",
+      "A swarm",
+      "A pride",
+      "A pod"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of ants called?",
+    "choices": [
+      "A pack",
+      "A herd",
+      "A colony",
+      "A flock"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of puppies or kittens born together called?",
+    "choices": [
+      "A brood",
+      "A clutch",
+      "A flock",
+      "A litter"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a group of eggs laid at one time by a bird called?",
+    "choices": [
+      "A clutch",
+      "A litter",
+      "A nest",
+      "A brood"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby elephant called?",
+    "choices": [
+      "A cub",
+      "A calf",
+      "A foal",
+      "A kid"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby dolphin called?",
+    "choices": [
+      "A pup",
+      "A cub",
+      "A calf",
+      "A fry"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a baby seal called?",
+    "choices": [
+      "A calf",
+      "A cub",
+      "A kit",
+      "A pup"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "How many legs does an insect have?",
+    "choices": [
+      "Six",
+      "Eight",
+      "Four",
+      "Ten"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "How many arms does a starfish usually have?",
+    "choices": [
+      "Four",
+      "Five",
+      "Six",
+      "Eight"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do caterpillars mostly eat?",
+    "choices": [
+      "Seeds",
+      "Small insects",
+      "Leaves",
+      "Fruit juice"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do pandas look like?",
+    "choices": [
+      "Brown and white",
+      "All white",
+      "Red and black",
+      "Black and white"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which bird is famous for hooting at night?",
+    "choices": [
+      "Owl",
+      "Crow",
+      "Robin",
+      "Pigeon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which farm animal gives us wool?",
+    "choices": [
+      "Cow",
+      "Sheep",
+      "Pig",
+      "Goat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which farm animal says \"oink\"?",
+    "choices": [
+      "Cow",
+      "Sheep",
+      "Pig",
+      "Horse"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which bird lays the eggs most people eat for breakfast?",
+    "choices": [
+      "Duck",
+      "Goose",
+      "Turkey",
+      "Chicken"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which animal has a mane and roars?",
+    "choices": [
+      "Lion",
+      "Tiger",
+      "Leopard",
+      "Cheetah"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which big cat has black spots and is the fastest runner?",
+    "choices": [
+      "Leopard",
+      "Cheetah",
+      "Jaguar",
+      "Lion"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which big cat is orange with black stripes?",
+    "choices": [
+      "Lion",
+      "Leopard",
+      "Tiger",
+      "Jaguar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which animal is known for its long neck and eating leaves from tall trees?",
+    "choices": [
+      "Camel",
+      "Ostrich",
+      "Llama",
+      "Giraffe"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which ocean animal has a fin on its back and is a famous predator?",
+    "choices": [
+      "Dolphin",
+      "Shark",
+      "Seal",
+      "Octopus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which smart sea mammal is known for clicks and whistles?",
+    "choices": [
+      "Shark",
+      "Seal",
+      "Dolphin",
+      "Tuna"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which animal spins webs to catch food?",
+    "choices": [
+      "Spider",
+      "Ant",
+      "Bee",
+      "Beetle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do spiders make their webs out of?",
+    "choices": [
+      "Hair",
+      "Silk",
+      "Mud",
+      "Wax"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which insect glows in the dark?",
+    "choices": [
+      "Ladybug",
+      "Grasshopper",
+      "Firefly",
+      "Dragonfly"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which small red insect has black spots?",
+    "choices": [
+      "Firefly",
+      "Cricket",
+      "Ant",
+      "Ladybug"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which animal is known for slowly hanging in trees and moving very slowly?",
+    "choices": [
+      "Koala",
+      "Sloth",
+      "Monkey",
+      "Lemur"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which Australian animal sleeps up to 20 hours a day in eucalyptus trees?",
+    "choices": [
+      "Kangaroo",
+      "Wombat",
+      "Koala",
+      "Emu"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which large Australian bird can't fly?",
+    "choices": [
+      "Kookaburra",
+      "Cockatoo",
+      "Ibis",
+      "Emu"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which bird is famous for its laugh-like call in Australia?",
+    "choices": [
+      "Kookaburra",
+      "Emu",
+      "Lyrebird",
+      "Galah"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which animal is called \"man's best friend\"?",
+    "choices": [
+      "Cat",
+      "Dog",
+      "Horse",
+      "Parrot"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a salmon?",
+    "choices": [
+      "Mammal",
+      "Amphibian",
+      "Fish",
+      "Reptile"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a whale?",
+    "choices": [
+      "Fish",
+      "Reptile",
+      "Amphibian",
+      "Mammal"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a turtle?",
+    "choices": [
+      "Reptile",
+      "Amphibian",
+      "Mammal",
+      "Fish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a frog?",
+    "choices": [
+      "Reptile",
+      "Amphibian",
+      "Mammal",
+      "Fish"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is a penguin?",
+    "choices": [
+      "Mammal",
+      "Fish",
+      "Reptile",
+      "Bird"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do fish use to breathe underwater?",
+    "choices": [
+      "Gills",
+      "Lungs",
+      "Fins",
+      "Scales"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do snakes shed as they grow?",
+    "choices": [
+      "Their teeth",
+      "Their skin",
+      "Their eyes",
+      "Their tails"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do birds build to lay their eggs in?",
+    "choices": [
+      "Hives",
+      "Burrows",
+      "Nests",
+      "Dens"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Where do bees live?",
+    "choices": [
+      "In a nest",
+      "In a burrow",
+      "In a den",
+      "In a hive"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a bear's winter sleep called?",
+    "choices": [
+      "Hibernation",
+      "Migration",
+      "Estivation",
+      "Molting"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call an animal that eats only plants?",
+    "choices": [
+      "Carnivore",
+      "Herbivore",
+      "Omnivore",
+      "Insectivore"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call an animal that eats only meat?",
+    "choices": [
+      "Herbivore",
+      "Omnivore",
+      "Carnivore",
+      "Frugivore"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call an animal that hunts other animals for food?",
+    "choices": [
+      "Predator",
+      "Prey",
+      "Scavenger",
+      "Parasite"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call an animal that is hunted by others?",
+    "choices": [
+      "Predator",
+      "Prey",
+      "Scavenger",
+      "Host"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which part of a plant is usually green and makes food from sunlight?",
+    "choices": [
+      "Roots",
+      "Stem",
+      "Leaves",
+      "Seeds"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do plants need from the sky to grow?",
+    "choices": [
+      "Moonlight",
+      "Wind",
+      "Clouds",
+      "Sunlight"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What grows into a new plant when planted?",
+    "choices": [
+      "A seed",
+      "A leaf",
+      "A petal",
+      "A thorn"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which part of a rose can prick your finger?",
+    "choices": [
+      "Petals",
+      "Thorns",
+      "Leaves",
+      "Roots"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call the colorful parts of a flower?",
+    "choices": [
+      "Sepals",
+      "Roots",
+      "Petals",
+      "Stems"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which tree is famous for losing its leaves in fall?",
+    "choices": [
+      "Pine",
+      "Spruce",
+      "Palm",
+      "Maple"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call trees that keep their leaves all year?",
+    "choices": [
+      "Evergreens",
+      "Deciduous trees",
+      "Fruit trees",
+      "Shrubs"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What kind of tree do coconuts grow on?",
+    "choices": [
+      "Oak tree",
+      "Palm tree",
+      "Pine tree",
+      "Willow tree"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which tree produces pine cones?",
+    "choices": [
+      "Oak",
+      "Maple",
+      "Pine",
+      "Birch"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What is a mushroom?",
+    "choices": [
+      "A plant",
+      "A vegetable",
+      "A moss",
+      "A fungus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "Which spiky plant stores water and grows in deserts?",
+    "choices": [
+      "Cactus",
+      "Fern",
+      "Moss",
+      "Ivy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call frozen rain that falls as ice balls?",
+    "choices": [
+      "Snow",
+      "Hail",
+      "Rime",
+      "Frost"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What weather event is a spinning column of air touching the ground?",
+    "choices": [
+      "Hurricane",
+      "Blizzard",
+      "Tornado",
+      "Monsoon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a huge storm with very strong winds that forms over warm oceans?",
+    "choices": [
+      "Tornado",
+      "Blizzard",
+      "Sandstorm",
+      "Hurricane"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a heavy snowstorm with strong winds?",
+    "choices": [
+      "Blizzard",
+      "Monsoon",
+      "Hurricane",
+      "Drizzle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What appears in the sky when sunlight shines through raindrops?",
+    "choices": [
+      "An aurora",
+      "A rainbow",
+      "A halo",
+      "A mirage"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "How many colors are usually listed in a rainbow?",
+    "choices": [
+      "Five",
+      "Six",
+      "Seven",
+      "Eight"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call the loud sound that follows lightning?",
+    "choices": [
+      "Echo",
+      "Boom wave",
+      "Sonic blast",
+      "Thunder"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a mountain that can erupt with lava?",
+    "choices": [
+      "Volcano",
+      "Glacier",
+      "Mesa",
+      "Canyon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call melted rock that flows out of a volcano?",
+    "choices": [
+      "Pumice",
+      "Lava",
+      "Ash",
+      "Basalt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a huge, slow-moving river of ice?",
+    "choices": [
+      "Iceberg",
+      "Tundra",
+      "Glacier",
+      "Fjord"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a large floating chunk of ice in the sea?",
+    "choices": [
+      "Glacier",
+      "Floe",
+      "Snowbank",
+      "Iceberg"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a deep valley carved by a river, like the Grand Canyon?",
+    "choices": [
+      "Canyon",
+      "Plateau",
+      "Delta",
+      "Bay"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call the shaking of the ground caused by moving rock plates?",
+    "choices": [
+      "Landslide",
+      "Earthquake",
+      "Avalanche",
+      "Tsunami"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a giant ocean wave caused by an undersea earthquake?",
+    "choices": [
+      "Riptide",
+      "Swell",
+      "Tsunami",
+      "Monsoon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a sliding mass of snow down a mountain?",
+    "choices": [
+      "Landslide",
+      "Glacier",
+      "Blizzard",
+      "Avalanche"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call a small stream?",
+    "choices": [
+      "A brook",
+      "A lake",
+      "A bay",
+      "A delta"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call the hot, wet forests near the equator?",
+    "choices": [
+      "Taigas",
+      "Savannas",
+      "Rainforests",
+      "Steppes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "easy",
+    "prompt": "What do you call the grassland of Africa where lions and zebras live?",
+    "choices": [
+      "Tundra",
+      "Taiga",
+      "Steppe",
+      "Savanna"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a male goose called?",
+    "choices": [
+      "A gander",
+      "A drake",
+      "A cob",
+      "A tom"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a male swan called?",
+    "choices": [
+      "A pen",
+      "A cob",
+      "A drake",
+      "A gander"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a female swan called?",
+    "choices": [
+      "A cob",
+      "A hen",
+      "A pen",
+      "A duck"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a female donkey called?",
+    "choices": [
+      "A mare",
+      "A sow",
+      "A doe",
+      "A jenny"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a baby eel called?",
+    "choices": [
+      "An elver",
+      "A fry",
+      "A spat",
+      "A smolt"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a baby oyster called?",
+    "choices": [
+      "A fry",
+      "A spat",
+      "An elver",
+      "A pup"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a baby hare called?",
+    "choices": [
+      "A kit",
+      "A joey",
+      "A leveret",
+      "A cub"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a baby beaver called?",
+    "choices": [
+      "A pup",
+      "A cub",
+      "A calf",
+      "A kit"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of crows called?",
+    "choices": [
+      "A murder",
+      "A parliament",
+      "A gaggle",
+      "A pod"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of jellyfish called?",
+    "choices": [
+      "A pod",
+      "A smack",
+      "A school",
+      "A swarm"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of monkeys called?",
+    "choices": [
+      "A pride",
+      "A herd",
+      "A troop",
+      "A gaggle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of kangaroos called?",
+    "choices": [
+      "A pride",
+      "A pod",
+      "A flock",
+      "A mob"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of ferrets called?",
+    "choices": [
+      "A business",
+      "A mischief",
+      "A murder",
+      "A parliament"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a group of porcupines called?",
+    "choices": [
+      "A pride",
+      "A prickle",
+      "A crash",
+      "A smack"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which big cat is the only one that lives mostly in the Americas and is known for its powerful bite?",
+    "choices": [
+      "Leopard",
+      "Cheetah",
+      "Jaguar",
+      "Lion"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a black panther usually?",
+    "choices": [
+      "A separate species",
+      "A black lion",
+      "A black cheetah",
+      "A black leopard or jaguar"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal can sleep standing up thanks to locking legs?",
+    "choices": [
+      "Horse",
+      "Dog",
+      "Cat",
+      "Pig"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What color is octopus blood?",
+    "choices": [
+      "Red",
+      "Green",
+      "Blue",
+      "Clear"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What color is a giraffe's tongue?",
+    "choices": [
+      "Pink",
+      "Red",
+      "Black and white",
+      "Dark blue-purple"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is pink because of the shrimp and algae it eats?",
+    "choices": [
+      "Flamingo",
+      "Roseate spoonbill",
+      "Scarlet ibis",
+      "Pink pigeon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal has the longest tongue relative to its body?",
+    "choices": [
+      "Giraffe",
+      "Chameleon",
+      "Anteater",
+      "Frog"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a baby swan's color when it hatches?",
+    "choices": [
+      "White",
+      "Black",
+      "Gray",
+      "Brown and white stripes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the main food of polar bears?",
+    "choices": [
+      "Fish",
+      "Penguins",
+      "Walruses",
+      "Seals"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Why don't polar bears eat penguins in the wild?",
+    "choices": [
+      "They live at opposite poles",
+      "Penguins are poisonous",
+      "Penguins are too fast",
+      "Polar bears are vegetarian"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is the fastest swimmer?",
+    "choices": [
+      "Emperor penguin",
+      "Gentoo penguin",
+      "Cormorant",
+      "Puffin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which penguin is the largest?",
+    "choices": [
+      "King penguin",
+      "Gentoo penguin",
+      "Emperor penguin",
+      "Adélie penguin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which seabird has a colorful beak and is nicknamed the \"clown of the sea\"?",
+    "choices": [
+      "Toucan",
+      "Gannet",
+      "Pelican",
+      "Atlantic puffin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird has a huge colorful bill and lives in South American rainforests?",
+    "choices": [
+      "Toucan",
+      "Hornbill",
+      "Macaw",
+      "Puffin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is famous for pecking holes in trees?",
+    "choices": [
+      "Nuthatch",
+      "Woodpecker",
+      "Kingfisher",
+      "Sparrow"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird dives into water to catch fish and has a bright blue back?",
+    "choices": [
+      "Blue jay",
+      "Heron",
+      "Kingfisher",
+      "Swallow"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird can turn its head about 270 degrees?",
+    "choices": [
+      "Eagle",
+      "Parrot",
+      "Hawk",
+      "Owl"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is famous for its beautiful song at night?",
+    "choices": [
+      "Nightingale",
+      "Robin",
+      "Crow",
+      "Finch"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which Australian bird can copy almost any sound, including chainsaws?",
+    "choices": [
+      "Kookaburra",
+      "Lyrebird",
+      "Cockatoo",
+      "Magpie"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is a symbol of New Zealand and lays a very large egg for its size?",
+    "choices": [
+      "Kakapo",
+      "Moa",
+      "Kiwi",
+      "Weka"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which giant extinct bird once lived in New Zealand?",
+    "choices": [
+      "Dodo",
+      "Elephant bird",
+      "Roc",
+      "Moa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which insect has the shortest adult life, sometimes just one day?",
+    "choices": [
+      "Mayfly",
+      "Housefly",
+      "Mosquito",
+      "Ant"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which insect can carry 50 times its own body weight?",
+    "choices": [
+      "Beetle",
+      "Ant",
+      "Grasshopper",
+      "Fly"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which butterfly makes a famous migration from Canada to Mexico?",
+    "choices": [
+      "Swallowtail",
+      "Painted lady",
+      "Monarch",
+      "Morpho"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bright blue butterfly lives in Central and South American rainforests?",
+    "choices": [
+      "Monarch",
+      "Red admiral",
+      "Swallowtail",
+      "Blue morpho"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call a butterfly's long, straw-like mouth?",
+    "choices": [
+      "Proboscis",
+      "Antenna",
+      "Mandible",
+      "Stinger"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which part of a bee does the stinging?",
+    "choices": [
+      "Its mouth",
+      "The stinger on its abdomen",
+      "Its legs",
+      "Its wings"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the only bee in a hive that lays eggs?",
+    "choices": [
+      "The worker",
+      "The drone",
+      "The queen",
+      "The scout"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal spreads Lyme disease?",
+    "choices": [
+      "Ticks",
+      "Mosquitoes",
+      "Fleas",
+      "Mice"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the largest type of shark?",
+    "choices": [
+      "Great white",
+      "Whale shark",
+      "Basking shark",
+      "Tiger shark"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the largest predatory fish?",
+    "choices": [
+      "Tiger shark",
+      "Barracuda",
+      "Great white shark",
+      "Swordfish"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which fish is famous for swimming upstream to spawn?",
+    "choices": [
+      "Trout",
+      "Cod",
+      "Tuna",
+      "Salmon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which fish is known for puffing up into a spiky ball?",
+    "choices": [
+      "Pufferfish",
+      "Lionfish",
+      "Stonefish",
+      "Clownfish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which venomous fish looks like a rock on the seafloor?",
+    "choices": [
+      "Lionfish",
+      "Stonefish",
+      "Pufferfish",
+      "Scorpionfish"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which colorful fish lives among sea anemones?",
+    "choices": [
+      "Angelfish",
+      "Parrotfish",
+      "Clownfish",
+      "Tang"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call the male seahorse's special job?",
+    "choices": [
+      "He builds the nest",
+      "He hunts for the female",
+      "He guards the reef",
+      "He carries and gives birth to the babies"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which ocean animal has no brain, heart or bones?",
+    "choices": [
+      "Jellyfish",
+      "Octopus",
+      "Squid",
+      "Starfish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What kind of animal is coral?",
+    "choices": [
+      "A plant",
+      "An animal",
+      "A rock",
+      "A fungus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the giant brown seaweed that forms underwater forests?",
+    "choices": [
+      "Algae bloom",
+      "Sea grass",
+      "Kelp",
+      "Moss"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the world's largest animal ever?",
+    "choices": [
+      "Megalodon",
+      "Argentinosaurus",
+      "Sperm whale",
+      "Blue whale"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What gives a blue whale its food filter?",
+    "choices": [
+      "Baleen plates",
+      "Teeth",
+      "Gills",
+      "Bristles"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which whale is black and white and called the \"killer whale\"?",
+    "choices": [
+      "Beluga",
+      "Orca",
+      "Narwhal",
+      "Pilot whale"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which white whale is nicknamed the \"canary of the sea\"?",
+    "choices": [
+      "Narwhal",
+      "Orca",
+      "Beluga",
+      "Minke whale"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call a scientist who studies whales and sea life?",
+    "choices": [
+      "Zoologist",
+      "Ecologist",
+      "Geologist",
+      "Marine biologist"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which mammal can't jump?",
+    "choices": [
+      "Elephant",
+      "Rhino",
+      "Hippo",
+      "Giraffe"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal kills the most people each year?",
+    "choices": [
+      "Shark",
+      "Mosquito",
+      "Snake",
+      "Hippo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which African animal is considered the most dangerous large mammal to humans?",
+    "choices": [
+      "Lion",
+      "Rhino",
+      "Hippopotamus",
+      "Crocodile"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the name of the \"Big Five\" animals in Africa?",
+    "choices": [
+      "Lion, cheetah, giraffe, zebra and hippo",
+      "Lion, leopard, giraffe, rhino and gorilla",
+      "Lion, hyena, elephant, hippo and crocodile",
+      "Lion, leopard, elephant, rhino and buffalo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which great ape is mostly found in Borneo and Sumatra?",
+    "choices": [
+      "Orangutan",
+      "Gorilla",
+      "Chimpanzee",
+      "Bonobo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What does \"orangutan\" mean in Malay?",
+    "choices": [
+      "Red monkey",
+      "Person of the forest",
+      "Tree climber",
+      "Wise one"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which is the largest primate?",
+    "choices": [
+      "Orangutan",
+      "Chimpanzee",
+      "Gorilla",
+      "Baboon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call a leader male gorilla?",
+    "choices": [
+      "An alpha",
+      "A blackback",
+      "A chief",
+      "A silverback"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal is known to \"laugh\" when tickled?",
+    "choices": [
+      "Rats",
+      "Cats",
+      "Dogs",
+      "Cows"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal has rectangular pupils?",
+    "choices": [
+      "Cat",
+      "Goat",
+      "Dog",
+      "Horse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal can go weeks without water by getting it from food?",
+    "choices": [
+      "Horse",
+      "Kangaroo rat",
+      "Camel",
+      "Goat"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which rodent can live its whole life without drinking water?",
+    "choices": [
+      "Gerbil",
+      "Hamster",
+      "Chipmunk",
+      "Kangaroo rat"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which desert fox has huge ears to stay cool?",
+    "choices": [
+      "Fennec fox",
+      "Arctic fox",
+      "Red fox",
+      "Gray fox"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which fox turns white in winter?",
+    "choices": [
+      "Red fox",
+      "Arctic fox",
+      "Fennec fox",
+      "Swift fox"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal is the national animal of Scotland?",
+    "choices": [
+      "Lion",
+      "Stag",
+      "Unicorn",
+      "Golden eagle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal is the national animal of Australia?",
+    "choices": [
+      "Koala",
+      "Emu",
+      "Platypus",
+      "Kangaroo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal is China's national treasure?",
+    "choices": [
+      "Giant panda",
+      "Red panda",
+      "Golden monkey",
+      "Snow leopard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bird is the national bird of India?",
+    "choices": [
+      "Parrot",
+      "Peacock",
+      "Eagle",
+      "Crane"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What color is a red panda?",
+    "choices": [
+      "Black and white",
+      "Gray",
+      "Reddish-brown",
+      "Orange and black"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What does a beaver use to cut down trees?",
+    "choices": [
+      "Its claws",
+      "Its tail",
+      "Its paws",
+      "Its teeth"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What does a skunk do when threatened?",
+    "choices": [
+      "Sprays a smelly liquid",
+      "Plays dead",
+      "Puffs up",
+      "Hisses loudly"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal plays dead when threatened?",
+    "choices": [
+      "Skunk",
+      "Opossum",
+      "Raccoon",
+      "Squirrel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which masked animal is known for washing its food?",
+    "choices": [
+      "Badger",
+      "Skunk",
+      "Raccoon",
+      "Possum"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a porcupine covered in?",
+    "choices": [
+      "Scales",
+      "Feathers",
+      "Spikes of bone",
+      "Quills"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which large bear is native to North America and has a shoulder hump?",
+    "choices": [
+      "Grizzly bear",
+      "Black bear",
+      "Polar bear",
+      "Sun bear"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which bear is the smallest species?",
+    "choices": [
+      "Sloth bear",
+      "Sun bear",
+      "Spectacled bear",
+      "Black bear"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which South American bear has light markings around its eyes?",
+    "choices": [
+      "Sun bear",
+      "Moon bear",
+      "Spectacled bear",
+      "Asiatic black bear"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which animal is a llama's smaller cousin known for soft wool?",
+    "choices": [
+      "Vicuña",
+      "Guanaco",
+      "Camel",
+      "Alpaca"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant do koalas get almost all their water from?",
+    "choices": [
+      "Eucalyptus leaves",
+      "Acacia",
+      "Bamboo",
+      "Grass"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which Arctic animal has a long spiral tusk?",
+    "choices": [
+      "Walrus",
+      "Narwhal",
+      "Beluga",
+      "Elephant seal"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the cherry blossom called in Japanese?",
+    "choices": [
+      "Hanami",
+      "Ume",
+      "Sakura",
+      "Momiji"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which flower is the national flower of England?",
+    "choices": [
+      "Daffodil",
+      "Thistle",
+      "Shamrock",
+      "Rose"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant is the national emblem of Scotland?",
+    "choices": [
+      "Thistle",
+      "Heather",
+      "Rose",
+      "Shamrock"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant is a symbol of Ireland?",
+    "choices": [
+      "Thistle",
+      "Shamrock",
+      "Rose",
+      "Daffodil"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which flower is the national flower of the Netherlands?",
+    "choices": [
+      "Rose",
+      "Daisy",
+      "Tulip",
+      "Sunflower"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which flower is the national flower of India?",
+    "choices": [
+      "Jasmine",
+      "Rose",
+      "Marigold",
+      "Lotus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which flower is the symbol of remembrance for war dead in the UK?",
+    "choices": [
+      "Red poppy",
+      "White rose",
+      "Lily",
+      "Carnation"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant smells good and is used in lavender oil?",
+    "choices": [
+      "Rosemary",
+      "Lavender",
+      "Sage",
+      "Mint"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant causes an itchy rash when touched?",
+    "choices": [
+      "Ivy",
+      "Ferns",
+      "Poison ivy",
+      "Clover"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant has leaves that sting?",
+    "choices": [
+      "Dandelion",
+      "Clover",
+      "Thistle",
+      "Stinging nettle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which flower's seeds fly away on white puffballs?",
+    "choices": [
+      "Dandelion",
+      "Daisy",
+      "Buttercup",
+      "Tulip"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a four-leaf clover often considered?",
+    "choices": [
+      "Poisonous",
+      "Lucky",
+      "Edible",
+      "Rare medicine"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant folds its leaves when touched?",
+    "choices": [
+      "Venus flytrap",
+      "Aloe vera",
+      "Mimosa pudica (sensitive plant)",
+      "Fern"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which cactus is the tallest, found in Arizona?",
+    "choices": [
+      "Prickly pear",
+      "Barrel cactus",
+      "Cholla",
+      "Saguaro"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant gel is used to soothe sunburns?",
+    "choices": [
+      "Aloe vera",
+      "Cactus milk",
+      "Jojoba",
+      "Tea tree"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which tree is the source of maple syrup?",
+    "choices": [
+      "Red oak",
+      "Sugar maple",
+      "Birch",
+      "Black walnut"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which tree is famous for its white, peeling bark?",
+    "choices": [
+      "Oak",
+      "Pine",
+      "Birch",
+      "Elm"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which tree drapes its long branches down to the ground near water?",
+    "choices": [
+      "Oak",
+      "Birch",
+      "Elm",
+      "Weeping willow"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which tree's seeds spin like helicopters?",
+    "choices": [
+      "Maple",
+      "Oak",
+      "Pine",
+      "Apple"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which huge African tree stores water in its thick trunk?",
+    "choices": [
+      "Acacia",
+      "Baobab",
+      "Mahogany",
+      "Kapok"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant do silkworms feed on?",
+    "choices": [
+      "Cotton",
+      "Oak leaves",
+      "Mulberry leaves",
+      "Bamboo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant is used to make linen?",
+    "choices": [
+      "Cotton",
+      "Hemp",
+      "Jute",
+      "Flax"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which plant produces the fiber for blue jeans?",
+    "choices": [
+      "Cotton",
+      "Flax",
+      "Hemp",
+      "Bamboo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which type of cloud is fluffy and white like cotton balls?",
+    "choices": [
+      "Cirrus",
+      "Cumulus",
+      "Stratus",
+      "Nimbus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which wispy, thin clouds are found high in the sky?",
+    "choices": [
+      "Cumulus",
+      "Stratus",
+      "Cirrus",
+      "Nimbostratus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which tall storm cloud brings thunderstorms?",
+    "choices": [
+      "Cirrus",
+      "Stratus",
+      "Altocumulus",
+      "Cumulonimbus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is fog?",
+    "choices": [
+      "A cloud at ground level",
+      "Smoke from fires",
+      "Steam from the ground",
+      "Frozen air"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call water droplets that form on grass on cool mornings?",
+    "choices": [
+      "Frost",
+      "Dew",
+      "Mist",
+      "Drizzle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call the colorful light displays near the North Pole?",
+    "choices": [
+      "Southern lights",
+      "Rainbow bands",
+      "Northern lights (aurora borealis)",
+      "Polar halos"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the seasonal wind that brings heavy rain to South Asia?",
+    "choices": [
+      "Typhoon",
+      "Mistral",
+      "Sirocco",
+      "Monsoon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What are hurricanes called in the western Pacific?",
+    "choices": [
+      "Typhoons",
+      "Willy-willies",
+      "Tornadoes",
+      "Monsoons"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is the calm center of a hurricane called?",
+    "choices": [
+      "The core",
+      "The eye",
+      "The calm",
+      "The heart"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What scale measures the strength of hurricanes?",
+    "choices": [
+      "Richter scale",
+      "Beaufort scale",
+      "Saffir-Simpson scale",
+      "Fujita scale"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What scale was traditionally used to rate tornado strength?",
+    "choices": [
+      "Richter scale",
+      "Saffir-Simpson scale",
+      "Mercalli scale",
+      "Fujita scale"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call the place where a river meets the sea, often with fan-shaped land?",
+    "choices": [
+      "Delta",
+      "Bay",
+      "Canyon",
+      "Fjord"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call a narrow sea inlet between cliffs, common in Norway?",
+    "choices": [
+      "Lagoon",
+      "Fjord",
+      "Estuary",
+      "Gulf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What is a hot spring that shoots water into the air?",
+    "choices": [
+      "Fumarole",
+      "Caldera",
+      "Geyser",
+      "Mud pot"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which famous geyser in Yellowstone erupts regularly?",
+    "choices": [
+      "Steamboat",
+      "Grand Geyser",
+      "Castle Geyser",
+      "Old Faithful"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call rock icicles that hang from cave ceilings?",
+    "choices": [
+      "Stalactites",
+      "Stalagmites",
+      "Columns",
+      "Crystals"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call rock spikes rising from a cave floor?",
+    "choices": [
+      "Stalactites",
+      "Stalagmites",
+      "Geodes",
+      "Pillars"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "What do you call a hollow rock lined with crystals?",
+    "choices": [
+      "Fossil",
+      "Nodule",
+      "Geode",
+      "Stalactite"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which is the tallest mountain on Earth above sea level?",
+    "choices": [
+      "K2",
+      "Kangchenjunga",
+      "Mount Kilimanjaro",
+      "Mount Everest"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which is the tallest mountain in Africa?",
+    "choices": [
+      "Kilimanjaro",
+      "Mount Kenya",
+      "Mount Elgon",
+      "Atlas"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which is the longest river in South America?",
+    "choices": [
+      "Paraná",
+      "Amazon",
+      "Orinoco",
+      "Magdalena"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "medium",
+    "prompt": "Which sea is so salty that people float easily in it?",
+    "choices": [
+      "Dead Sea",
+      "Red Sea",
+      "Black Sea",
+      "Caspian Sea"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which penguin species breeds during the Antarctic winter, with males guarding the egg on their feet?",
+    "choices": [
+      "King penguin",
+      "Emperor penguin",
+      "Adélie penguin",
+      "Chinstrap penguin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which bird lays the smallest eggs?",
+    "choices": [
+      "Bee hummingbird",
+      "Goldcrest",
+      "Vervain hummingbird",
+      "Wren"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which bird, the world's most numerous wild bird, lives in huge African flocks?",
+    "choices": [
+      "House sparrow",
+      "Starling",
+      "Weaver bird",
+      "Red-billed quelea"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which animal has the most powerful bite force ever measured among living animals?",
+    "choices": [
+      "Saltwater crocodile",
+      "Great white shark",
+      "Hippo",
+      "Jaguar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which cat species is the only one that lives in groups?",
+    "choices": [
+      "Cheetah",
+      "Lion",
+      "Leopard",
+      "Tiger"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which land mammal has the longest annual migration?",
+    "choices": [
+      "Wildebeest",
+      "Zebra",
+      "Caribou",
+      "Elk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What huge migration crosses the Serengeti and Masai Mara each year?",
+    "choices": [
+      "Elephant march",
+      "Lion trek",
+      "Gazelle run",
+      "Wildebeest migration"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which bird has the fastest wingbeat, up to about 80 beats a second?",
+    "choices": [
+      "Hummingbird",
+      "Swift",
+      "Kingfisher",
+      "Sparrow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which bird can stay in the air for up to 10 months without landing?",
+    "choices": [
+      "Albatross",
+      "Common swift",
+      "Frigatebird",
+      "Arctic tern"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What does a cuttlefish use to change color?",
+    "choices": [
+      "Melanin cells",
+      "Scales",
+      "Chromatophores",
+      "Ink sacs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which deep-sea fish uses a glowing lure on its head to catch prey?",
+    "choices": [
+      "Viperfish",
+      "Gulper eel",
+      "Lanternfish",
+      "Anglerfish"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What is the name for light made by living things like fireflies?",
+    "choices": [
+      "Bioluminescence",
+      "Phosphorescence",
+      "Fluorescence",
+      "Incandescence"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which jellyfish has one of the deadliest venoms in the world?",
+    "choices": [
+      "Moon jellyfish",
+      "Box jellyfish",
+      "Lion's mane",
+      "Portuguese man o' war"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which octopus is small but carries a deadly venom and flashes blue rings?",
+    "choices": [
+      "Mimic octopus",
+      "Dumbo octopus",
+      "Blue-ringed octopus",
+      "Giant Pacific octopus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which frog is one of the most poisonous animals on Earth?",
+    "choices": [
+      "Tree frog",
+      "Bullfrog",
+      "Cane toad",
+      "Golden poison dart frog"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which toad was introduced to Australia in 1935 and became a pest?",
+    "choices": [
+      "Cane toad",
+      "Natterjack toad",
+      "Common toad",
+      "Spadefoot toad"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which snake is the longest in the world?",
+    "choices": [
+      "Green anaconda",
+      "Reticulated python",
+      "King cobra",
+      "Burmese python"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which snake is the heaviest in the world?",
+    "choices": [
+      "Reticulated python",
+      "Burmese python",
+      "Green anaconda",
+      "King cobra"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which snake is considered to have the most toxic venom of land snakes?",
+    "choices": [
+      "Black mamba",
+      "King cobra",
+      "Eastern brown snake",
+      "Inland taipan"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which fast African snake is named for the inside color of its mouth?",
+    "choices": [
+      "Black mamba",
+      "Green mamba",
+      "Boomslang",
+      "Puff adder"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which lizard can run on water?",
+    "choices": [
+      "Komodo dragon",
+      "Basilisk lizard",
+      "Gila monster",
+      "Frilled lizard"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which venomous lizard lives in the southwestern US?",
+    "choices": [
+      "Komodo dragon",
+      "Chuckwalla",
+      "Gila monster",
+      "Horned lizard"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which lizard can squirt blood from its eyes to scare predators?",
+    "choices": [
+      "Chameleon",
+      "Gecko",
+      "Iguana",
+      "Horned lizard"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What lets geckos climb walls?",
+    "choices": [
+      "Tiny hairs on their toes",
+      "Sticky glue",
+      "Suction cups",
+      "Hooked claws"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which marsupial is famous for its loud screech and powerful bite in Tasmania?",
+    "choices": [
+      "Quoll",
+      "Wombat",
+      "Tasmanian devil",
+      "Bandicoot"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which animal has the longest lifespan of any mammal?",
+    "choices": [
+      "Elephant",
+      "Blue whale",
+      "Human",
+      "Bowhead whale"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which tree's seeds need fire to open its cones?",
+    "choices": [
+      "Lodgepole pine",
+      "Coast redwood",
+      "White oak",
+      "Douglas fir"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What do botanists call plants that live on other plants without harming them, like many orchids?",
+    "choices": [
+      "Parasites",
+      "Epiphytes",
+      "Succulents",
+      "Bryophytes"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which plant group reproduces with spores, not seeds?",
+    "choices": [
+      "Conifers",
+      "Grasses",
+      "Ferns",
+      "Flowering plants"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What is the largest flower spike in the world, which can reach 10 feet tall?",
+    "choices": [
+      "Rafflesia",
+      "Agave",
+      "Sunflower",
+      "Titan arum"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which carnivorous plant uses a slippery cup to trap insects?",
+    "choices": [
+      "Pitcher plant",
+      "Venus flytrap",
+      "Sundew",
+      "Bladderwort"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which carnivorous plant uses sticky, glistening tentacles?",
+    "choices": [
+      "Pitcher plant",
+      "Sundew",
+      "Venus flytrap",
+      "Bladderwort"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which plant has the largest seed in the world?",
+    "choices": [
+      "Coconut",
+      "Avocado",
+      "Coco de mer",
+      "Mango"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which tree is the source of natural rubber?",
+    "choices": [
+      "Banyan",
+      "Fig",
+      "Gum tree",
+      "Pará rubber tree"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What do you call the layer of permanently frozen ground in polar regions?",
+    "choices": [
+      "Permafrost",
+      "Tundra",
+      "Ice sheet",
+      "Taiga"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What do you call the line on a mountain above which trees can't grow?",
+    "choices": [
+      "Snow line",
+      "Tree line",
+      "Timber wall",
+      "Alpine border"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What do you call the warming of the eastern Pacific that changes world weather every few years?",
+    "choices": [
+      "La Niña",
+      "The Gulf Stream",
+      "El Niño",
+      "The jet stream"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What is the warm Atlantic current that keeps Western Europe mild?",
+    "choices": [
+      "Humboldt Current",
+      "Kuroshio Current",
+      "Canary Current",
+      "Gulf Stream"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What fast, high wind current steers storms across the globe?",
+    "choices": [
+      "Jet stream",
+      "Trade winds",
+      "Gulf Stream",
+      "Polar vortex"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What are the steady winds near the equator that sailors once used called?",
+    "choices": [
+      "Westerlies",
+      "Trade winds",
+      "Doldrums",
+      "Monsoons"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What do sailors call the calm area near the equator with little wind?",
+    "choices": [
+      "The horse latitudes",
+      "The trade belt",
+      "The doldrums",
+      "The still sea"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which desert is the driest non-polar place on Earth?",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Namib",
+      "Atacama Desert"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which place in Antarctica has had almost no rain for millions of years?",
+    "choices": [
+      "The Dry Valleys",
+      "Ross Ice Shelf",
+      "Vostok",
+      "The Peninsula"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What is the deepest point in the ocean?",
+    "choices": [
+      "Puerto Rico Trench",
+      "Challenger Deep",
+      "Java Trench",
+      "Tonga Trench"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "What is the name for the zone of active volcanoes around the Pacific Ocean?",
+    "choices": [
+      "Pacific Belt",
+      "Fire Arc",
+      "Ring of Fire",
+      "Lava Rim"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which volcano destroyed Pompeii in AD 79?",
+    "choices": [
+      "Mount Etna",
+      "Stromboli",
+      "Mount Olympus",
+      "Mount Vesuvius"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which Indonesian volcano's 1883 eruption was heard thousands of miles away?",
+    "choices": [
+      "Krakatoa",
+      "Tambora",
+      "Merapi",
+      "Pinatubo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which waterfall on the US-Canada border is one of the most famous in the world?",
+    "choices": [
+      "Victoria Falls",
+      "Niagara Falls",
+      "Iguazu Falls",
+      "Yosemite Falls"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which African waterfall is known locally as \"the smoke that thunders\"?",
+    "choices": [
+      "Kalambo Falls",
+      "Tugela Falls",
+      "Victoria Falls",
+      "Blue Nile Falls"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Nature",
+    "difficulty": "hard",
+    "prompt": "Which South American falls on the Argentina-Brazil border have about 275 drops?",
+    "choices": [
+      "Angel Falls",
+      "Kaieteur Falls",
+      "Gocta Falls",
+      "Iguazu Falls"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
