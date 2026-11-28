@@ -1,0 +1,1892 @@
+[
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does \"PC\" stand for?",
+    "choices": [
+      "Personal computer",
+      "Public computer",
+      "Private circuit",
+      "Power center"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call the small picture you click to open an app?",
+    "choices": [
+      "A cursor",
+      "A pixel",
+      "A widget",
+      "An icon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is the arrow that moves when you move the mouse called?",
+    "choices": [
+      "The cursor",
+      "The pointer key",
+      "The scroll",
+      "The tab"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which key do you press to delete the character before the cursor?",
+    "choices": [
+      "Enter",
+      "Tab",
+      "Backspace",
+      "Escape"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What keyboard shortcut usually pastes on Windows?",
+    "choices": [
+      "Ctrl + V",
+      "Ctrl + C",
+      "Ctrl + P",
+      "Ctrl + Z"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What keyboard shortcut usually undoes an action on Windows?",
+    "choices": [
+      "Ctrl + Y",
+      "Ctrl + Z",
+      "Ctrl + U",
+      "Ctrl + X"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call software that protects a computer from viruses?",
+    "choices": [
+      "Firewall",
+      "Spyware",
+      "Antivirus",
+      "Malware"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call a secret word that protects your account?",
+    "choices": [
+      "Username",
+      "Password",
+      "Hashtag",
+      "Domain"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call a program used to visit websites, like Chrome or Safari?",
+    "choices": [
+      "A search engine",
+      "An email client",
+      "An operating system",
+      "A web browser"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is the name of Amazon's smart speaker?",
+    "choices": [
+      "HomePod",
+      "Nest",
+      "Sonos",
+      "Echo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which app is owned by Meta and used for free messaging worldwide?",
+    "choices": [
+      "Telegram",
+      "Signal",
+      "WhatsApp",
+      "WeChat"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which online store started by selling books in 1994?",
+    "choices": [
+      "eBay",
+      "Amazon",
+      "Barnes & Noble",
+      "Alibaba"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does GPS help you do?",
+    "choices": [
+      "Charge your phone",
+      "Send faxes",
+      "Find your location",
+      "Print photos"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call the tiny dots that make up a digital picture?",
+    "choices": [
+      "Bits",
+      "Bytes",
+      "Vectors",
+      "Pixels"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is a \"selfie\"?",
+    "choices": [
+      "A photo you take of yourself",
+      "A self-driving car",
+      "A phone case",
+      "A video call"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call a short code on social media starting with \"#\"?",
+    "choices": [
+      "A handle",
+      "A hashtag",
+      "An emoji",
+      "A link"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What symbol is used in email addresses?",
+    "choices": [
+      "#",
+      "&",
+      "@",
+      "%"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call the little pictures like 😂 used in messages?",
+    "choices": [
+      "GIFs",
+      "Icons",
+      "Stickers",
+      "Emojis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does \"BRB\" mean in texts?",
+    "choices": [
+      "Bring rice back",
+      "Be right back",
+      "Big red box",
+      "Bye, really busy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What kind of device is a Kindle?",
+    "choices": [
+      "A tablet game console",
+      "A smart speaker",
+      "An e-reader",
+      "A camera"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does a printer do?",
+    "choices": [
+      "Scans the internet",
+      "Stores files",
+      "Plays music",
+      "Puts digital documents on paper"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call the main circuit board in a computer?",
+    "choices": [
+      "The motherboard",
+      "The keyboard",
+      "The dashboard",
+      "The hard drive"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call the \"brain\" of a computer?",
+    "choices": [
+      "The RAM",
+      "The CPU",
+      "The monitor",
+      "The mouse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call storing your files online instead of on your device?",
+    "choices": [
+      "Hard storage",
+      "Flash memory",
+      "Cloud storage",
+      "Local backup"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is a \"bug\" in a computer program?",
+    "choices": [
+      "A tiny robot",
+      "A virus",
+      "A hidden feature",
+      "A mistake that causes problems"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call a computer program on a phone?",
+    "choices": [
+      "An app",
+      "A widget",
+      "A cookie",
+      "A pixel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What kind of car runs only on batteries?",
+    "choices": [
+      "A hybrid car",
+      "A diesel car",
+      "An electric car",
+      "A gas car"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does a \"smartwatch\" do besides tell time?",
+    "choices": [
+      "Track fitness and show notifications",
+      "Only tell time",
+      "Take X-rays",
+      "Print receipts"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is the name of Apple's smartwatch?",
+    "choices": [
+      "iWatch",
+      "Apple Watch",
+      "Apple Band",
+      "Apple Time"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What are Apple's wireless earbuds called?",
+    "choices": [
+      "EarPods",
+      "Beats Buds",
+      "AirPods",
+      "iBuds"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What kind of camera device is a GoPro?",
+    "choices": [
+      "A security camera",
+      "A phone camera",
+      "A film camera",
+      "An action camera"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What do you call a flying, remote-controlled aircraft without a pilot?",
+    "choices": [
+      "A drone",
+      "A glider",
+      "A blimp",
+      "A jet pack"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does it mean to \"download\" a file?",
+    "choices": [
+      "Send it to someone",
+      "Delete it",
+      "Print it",
+      "Copy it from the internet to your device"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does it mean to \"upload\" a file?",
+    "choices": [
+      "Send it from your device to the internet",
+      "Copy it to your device",
+      "Delete it",
+      "Rename it"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does it mean to \"reboot\" a computer?",
+    "choices": [
+      "Clean it",
+      "Restart it",
+      "Upgrade it",
+      "Turn on the lights"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is a \"screenshot\"?",
+    "choices": [
+      "A broken screen",
+      "A screen protector",
+      "A picture of what's on your screen",
+      "A video call"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What kind of technology is Bluetooth?",
+    "choices": [
+      "A charging cable",
+      "A type of battery",
+      "A screen type",
+      "Short-range wireless"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is a smartphone's main way of being controlled?",
+    "choices": [
+      "A touchscreen",
+      "A keyboard",
+      "A mouse",
+      "A joystick"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does a webcam do?",
+    "choices": [
+      "Prints documents",
+      "Lets you make video calls",
+      "Charges devices",
+      "Stores files"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What tool helps you find websites by typing words?",
+    "choices": [
+      "A spreadsheet",
+      "A word processor",
+      "A search engine",
+      "A firewall"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does \"HD\" stand for in HD TV?",
+    "choices": [
+      "Home digital",
+      "Heavy duty",
+      "High dynamic",
+      "High definition"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does \"4K\" refer to on a TV?",
+    "choices": [
+      "Screen resolution",
+      "Screen size",
+      "Number of channels",
+      "Price"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which Microsoft program is used for spreadsheets?",
+    "choices": [
+      "Word",
+      "Excel",
+      "PowerPoint",
+      "Outlook"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which Microsoft program is used for slide presentations?",
+    "choices": [
+      "Excel",
+      "Word",
+      "PowerPoint",
+      "Access"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which Microsoft program is used for writing documents?",
+    "choices": [
+      "Excel",
+      "PowerPoint",
+      "Paint",
+      "Word"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is Google's email service called?",
+    "choices": [
+      "Gmail",
+      "Outlook",
+      "Yahoo Mail",
+      "iCloud Mail"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What is Google's web browser called?",
+    "choices": [
+      "Safari",
+      "Chrome",
+      "Firefox",
+      "Edge"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "What does a \"Like\" button do on social media?",
+    "choices": [
+      "Deletes a post",
+      "Shares your location",
+      "Blocks a user",
+      "Shows you enjoyed a post"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which platform is popular for livestreaming video games?",
+    "choices": [
+      "Twitch",
+      "LinkedIn",
+      "Pinterest",
+      "Etsy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which social network is mainly for job seekers and professionals?",
+    "choices": [
+      "Pinterest",
+      "LinkedIn",
+      "Reddit",
+      "Tumblr"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which site lets users save ideas on boards, often recipes and crafts?",
+    "choices": [
+      "Reddit",
+      "LinkedIn",
+      "Pinterest",
+      "Tumblr"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "easy",
+    "prompt": "Which website calls itself \"the front page of the internet\"?",
+    "choices": [
+      "Yahoo",
+      "Digg",
+      "4chan",
+      "Reddit"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Who became CEO of Google in 2015?",
+    "choices": [
+      "Satya Nadella",
+      "Sundar Pichai",
+      "Susan Wojcicki",
+      "Eric Schmidt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Who became CEO of Microsoft in 2014?",
+    "choices": [
+      "Steve Ballmer",
+      "Sundar Pichai",
+      "Satya Nadella",
+      "Bill Gates"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "In which California garage-filled region are many tech companies based?",
+    "choices": [
+      "Silicon Beach",
+      "Tech Bay",
+      "Chip Canyon",
+      "Silicon Valley"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What was the name of Apple's portable music player launched in 2001?",
+    "choices": [
+      "iTunes",
+      "iPod",
+      "iMac",
+      "Walkman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which company bought Instagram in 2012?",
+    "choices": [
+      "Google",
+      "Facebook",
+      "Twitter",
+      "Microsoft"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which company did Microsoft buy in 2016 for about $26 billion?",
+    "choices": [
+      "Skype",
+      "GitHub",
+      "LinkedIn",
+      "Minecraft"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which game did Microsoft buy for $2.5 billion in 2014?",
+    "choices": [
+      "Fortnite",
+      "Roblox",
+      "Halo",
+      "Minecraft"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does \"JPEG\" commonly refer to?",
+    "choices": [
+      "A video codec",
+      "A sound format",
+      "A programming language",
+      "An image file format"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does \"ISP\" stand for?",
+    "choices": [
+      "Internet service provider",
+      "Internal system processor",
+      "Internet secure port",
+      "Instant signal provider"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is 1,024 megabytes called?",
+    "choices": [
+      "A terabyte",
+      "A kilobyte",
+      "A gigabyte",
+      "A petabyte"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which is larger: a terabyte or a gigabyte?",
+    "choices": [
+      "A gigabyte",
+      "They're equal",
+      "It depends on the device",
+      "A terabyte"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What number system do computers use, made of only 0s and 1s?",
+    "choices": [
+      "Binary",
+      "Decimal",
+      "Hexadecimal",
+      "Octal"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which programming language is used to make web pages interactive in browsers?",
+    "choices": [
+      "Python",
+      "C++",
+      "JavaScript",
+      "Swift"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does a \"firewall\" do?",
+    "choices": [
+      "Blocks unwanted network traffic",
+      "Cools the computer",
+      "Prevents fires",
+      "Speeds up Wi-Fi"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is \"spam\" in email?",
+    "choices": [
+      "Encrypted messages",
+      "Unwanted junk messages",
+      "Deleted messages",
+      "Messages with attachments"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is \"two-factor authentication\"?",
+    "choices": [
+      "Two passwords in one field",
+      "Logging in on two devices",
+      "A second check, like a code, when logging in",
+      "A double firewall"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is \"open-source\" software?",
+    "choices": [
+      "Software that is always free of bugs",
+      "Software you must pay for",
+      "Software for hackers",
+      "Software whose code anyone can see and change"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is the name of Apple's computer operating system?",
+    "choices": [
+      "iOS",
+      "Windows",
+      "macOS",
+      "ChromeOS"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is the name of Apple's phone operating system?",
+    "choices": [
+      "macOS",
+      "Android",
+      "watchOS",
+      "iOS"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What do you call a computer that hosts websites or services for others?",
+    "choices": [
+      "A server",
+      "A router",
+      "A client",
+      "A modem"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What device sends Wi-Fi around your home?",
+    "choices": [
+      "A server",
+      "A router",
+      "A printer",
+      "A scanner"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which company makes Surface laptops and tablets?",
+    "choices": [
+      "Microsoft",
+      "Apple",
+      "Samsung",
+      "Dell"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is \"Moore's Law\" about?",
+    "choices": [
+      "Internet speed tripling every year",
+      "Chip transistor counts doubling about every two years",
+      "Batteries lasting twice as long",
+      "Prices halving each year"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is the name of SpaceX's satellite internet service?",
+    "choices": [
+      "Starlink",
+      "Starnet",
+      "OneWeb",
+      "SkyNet"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is \"cryptocurrency\"?",
+    "choices": [
+      "Money hidden in safes",
+      "Digital money secured by cryptography",
+      "A type of credit card",
+      "A bank account abroad"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What was the first cryptocurrency, launched in 2009?",
+    "choices": [
+      "Ethereum",
+      "Dogecoin",
+      "Bitcoin",
+      "Litecoin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Who is the mysterious creator of Bitcoin?",
+    "choices": [
+      "Vitalik Buterin",
+      "Hal Finney",
+      "Nick Szabo",
+      "Satoshi Nakamoto"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which cryptocurrency started as a joke with a Shiba Inu dog logo?",
+    "choices": [
+      "Dogecoin",
+      "Shiba Coin",
+      "Bitcoin Cash",
+      "Solana"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What do you call a fake video made with AI that looks real?",
+    "choices": [
+      "A meme",
+      "A deepfake",
+      "A filter",
+      "A GIF"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does \"AR\" stand for, as in Pokémon Go?",
+    "choices": [
+      "Artificial reality",
+      "Advanced rendering",
+      "Active radar",
+      "Augmented reality"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which company makes the Quest VR headsets?",
+    "choices": [
+      "Meta",
+      "Apple",
+      "Sony",
+      "HTC"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does \"IoT\" stand for?",
+    "choices": [
+      "Input of Technology",
+      "Internet of Things",
+      "Index of Terms",
+      "Internet over Telephone"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What is a \"chatbot\"?",
+    "choices": [
+      "A robot that cleans",
+      "A video chat app",
+      "A program that chats with people",
+      "A messaging cable"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which AI chatbot is made by Anthropic?",
+    "choices": [
+      "ChatGPT",
+      "Gemini",
+      "Copilot",
+      "Claude"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which Google AI model family powers its Gemini app?",
+    "choices": [
+      "Gemini",
+      "PaLM",
+      "LaMDA",
+      "Bard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which AI tool, built into Windows and Office, is made by Microsoft?",
+    "choices": [
+      "Cortana",
+      "Copilot",
+      "Clippy",
+      "Bing Bot"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which robot vacuum brand is famous for its round Roomba?",
+    "choices": [
+      "Dyson",
+      "Shark",
+      "iRobot",
+      "Ecovacs"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What does a \"QWERTY\" keyboard get its name from?",
+    "choices": [
+      "The first six letters on the top row",
+      "Its inventor",
+      "The company that made it",
+      "The sound of typing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Why was the QWERTY layout originally designed?",
+    "choices": [
+      "To make typing faster",
+      "To stop typewriter keys from jamming",
+      "To fit more keys",
+      "To help left-handed typists"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which company's browser was Netscape Navigator's big rival in the 1990s \"browser wars\"?",
+    "choices": [
+      "Apple",
+      "Google",
+      "AOL",
+      "Microsoft"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which internet company's CD-ROMs were mailed to millions of homes in the 1990s?",
+    "choices": [
+      "AOL",
+      "CompuServe",
+      "Prodigy",
+      "EarthLink"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What sound does a 1990s dial-up modem famously make?",
+    "choices": [
+      "A low hum",
+      "Screeching and beeping",
+      "Clicking",
+      "Silence"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which phone brand's \"BlackBerry\" was famous for its physical keyboard?",
+    "choices": [
+      "Nokia",
+      "Motorola",
+      "Research In Motion",
+      "Palm"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which Finnish company was once the world's biggest phone maker?",
+    "choices": [
+      "Ericsson",
+      "Siemens",
+      "Alcatel",
+      "Nokia"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which Motorola flip phone was a 2000s hit?",
+    "choices": [
+      "Razr",
+      "StarTAC",
+      "Droid",
+      "Moto X"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "Which game came pre-installed on many Nokia phones?",
+    "choices": [
+      "Tetris",
+      "Snake",
+      "Pong",
+      "Pac-Man"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "medium",
+    "prompt": "What was Apple's first tablet called?",
+    "choices": [
+      "iBook",
+      "Newton",
+      "iPad",
+      "iTab"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which British wartime computer helped break German codes at Bletchley Park?",
+    "choices": [
+      "Colossus",
+      "ENIAC",
+      "The Bombe",
+      "Mark I"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which test asks whether a machine can pass as human in conversation?",
+    "choices": [
+      "The Babbage test",
+      "The Lovelace test",
+      "The Turing test",
+      "The Shannon test"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "At which European research lab was the World Wide Web invented?",
+    "choices": [
+      "CERN",
+      "ESA",
+      "Max Planck Institute",
+      "Rutherford Lab"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What was the name of the US network that became the basis of the internet?",
+    "choices": [
+      "NSFNET",
+      "USENET",
+      "ARPANET",
+      "ETHERNET"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "In what year was the first email sent, by Ray Tomlinson?",
+    "choices": [
+      "1965",
+      "1983",
+      "1990",
+      "1971"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which research lab developed the graphical user interface that inspired the Mac?",
+    "choices": [
+      "Bell Labs",
+      "Xerox PARC",
+      "IBM Research",
+      "MIT Media Lab"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which lab invented the transistor in 1947?",
+    "choices": [
+      "Xerox PARC",
+      "IBM Research",
+      "Bell Labs",
+      "Intel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which 1972 home console was the first ever sold?",
+    "choices": [
+      "Atari 2600",
+      "ColecoVision",
+      "Intellivision",
+      "Magnavox Odyssey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Who was Apple's third, often-forgotten co-founder who sold his share for $800?",
+    "choices": [
+      "Mike Markkula",
+      "Ronald Wayne",
+      "Jony Ive",
+      "John Sculley"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which company was Steve Jobs's computer company after he left Apple in 1985?",
+    "choices": [
+      "Pixar",
+      "Be Inc.",
+      "NeXT",
+      "General Magic"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which famous animation studio did Steve Jobs buy from Lucasfilm in 1986?",
+    "choices": [
+      "DreamWorks",
+      "Industrial Light & Magic",
+      "Blue Sky",
+      "Pixar"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"GPT\" stand for in ChatGPT?",
+    "choices": [
+      "Generative Pre-trained Transformer",
+      "General Purpose Technology",
+      "Global Predictive Text",
+      "Guided Program Tool"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which 2017 Google paper introduced the \"transformer\" behind modern AI?",
+    "choices": [
+      "\"Deep Learning\"",
+      "\"Attention Is All You Need\"",
+      "\"ImageNet\"",
+      "\"Neural Turing Machines\""
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"CAPTCHA\" test?",
+    "choices": [
+      "Internet speed",
+      "Password strength",
+      "Whether a user is a human or a bot",
+      "Screen brightness"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What was the \"Y2K bug\" about?",
+    "choices": [
+      "A virus released in 2000",
+      "A Wi-Fi outage",
+      "A shortage of chips",
+      "Computers storing years with two digits"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What was the name of the famous 2000 email virus with the subject \"ILOVEYOU\"?",
+    "choices": [
+      "The Love Bug",
+      "MyDoom",
+      "Melissa",
+      "Code Red"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which 2010 computer worm attacked Iran's nuclear centrifuges?",
+    "choices": [
+      "WannaCry",
+      "Stuxnet",
+      "Conficker",
+      "Mirai"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which 2017 ransomware attack hit the UK's NHS?",
+    "choices": [
+      "NotPetya",
+      "Stuxnet",
+      "WannaCry",
+      "Locky"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"DNS\" do on the internet?",
+    "choices": [
+      "Stores passwords",
+      "Turns website names into IP addresses",
+      "Speeds up downloads",
+      "Blocks spam"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"CSS\" stand for in web design?",
+    "choices": [
+      "Computer Style System",
+      "Creative Site Styling",
+      "Cascading Style Sheets",
+      "Coded Style Script"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What is the hexadecimal color code for pure white?",
+    "choices": [
+      "#000000",
+      "#FF0000",
+      "#00FF00",
+      "#FFFFFF"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"SaaS\" stand for?",
+    "choices": [
+      "Software as a Service",
+      "System and Application Suite",
+      "Secure App Storage",
+      "Server as a System"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which company's code-hosting site, bought by Microsoft in 2018, is home to millions of projects?",
+    "choices": [
+      "GitLab",
+      "GitHub",
+      "Bitbucket",
+      "SourceForge"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Who created the Git version control system?",
+    "choices": [
+      "Guido van Rossum",
+      "Richard Stallman",
+      "Linus Torvalds",
+      "Brian Kernighan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"LTE\" stand for in phone networks?",
+    "choices": [
+      "Long-Term Evolution",
+      "Low Transmission Energy",
+      "Line Transfer Edge",
+      "Local Tower Extension"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does the \"G\" in 5G stand for?",
+    "choices": [
+      "Gigabit",
+      "Generation",
+      "Global",
+      "Gateway"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"NFC,\" used in tap-to-pay, stand for?",
+    "choices": [
+      "Network file connection",
+      "New frequency channel",
+      "Near-field communication",
+      "Non-fiber cable"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which company made the first commercially available mobile phone, the DynaTAC, in 1983?",
+    "choices": [
+      "Nokia",
+      "Ericsson",
+      "AT&T",
+      "Motorola"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which company produced the first commercial graphical web browser after Mosaic?",
+    "choices": [
+      "Netscape",
+      "Microsoft",
+      "AOL",
+      "Yahoo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which company created the first popular search engine, before Google, with a \"Do You Yahoo!?\" slogan?",
+    "choices": [
+      "AltaVista",
+      "Yahoo!",
+      "Lycos",
+      "Ask Jeeves"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which search engine had a butler as its mascot?",
+    "choices": [
+      "AltaVista",
+      "Lycos",
+      "Ask Jeeves",
+      "Excite"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What is Nvidia's GPU computing platform, key to AI, called?",
+    "choices": [
+      "OpenCL",
+      "DirectX",
+      "Vulkan",
+      "CUDA"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "Which British company designs the chip architecture used in nearly all smartphones?",
+    "choices": [
+      "Intel",
+      "Arm",
+      "AMD",
+      "Imagination"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What is the name of Apple's own chips for Macs introduced in 2020?",
+    "choices": [
+      "Apple Fusion",
+      "A-Series Pro",
+      "Apple silicon (M1)",
+      "iChip"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What does \"OLED\" stand for?",
+    "choices": [
+      "Optical LED",
+      "Oversized LED",
+      "Overlay light display",
+      "Organic light-emitting diode"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Tech",
+    "difficulty": "hard",
+    "prompt": "What was the name of the 1980s Apple computer named after Steve Jobs's daughter?",
+    "choices": [
+      "Lisa",
+      "Mac",
+      "Newton",
+      "Ellie"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
