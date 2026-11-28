@@ -1,0 +1,2536 @@
+[
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What are the three states of matter most people learn about first?",
+    "choices": [
+      "Solid, liquid and gas",
+      "Hot, warm and cold",
+      "Rock, water and air",
+      "Heavy, light and empty"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What happens to water at 0°C (32°F)?",
+    "choices": [
+      "It boils",
+      "It freezes",
+      "It evaporates",
+      "It turns to gas"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "At what temperature does water boil at sea level in Celsius?",
+    "choices": [
+      "90°C",
+      "212°C",
+      "100°C",
+      "50°C"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call water turning into vapor?",
+    "choices": [
+      "Condensation",
+      "Freezing",
+      "Melting",
+      "Evaporation"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call water vapor turning back into liquid, like on a cold glass?",
+    "choices": [
+      "Condensation",
+      "Evaporation",
+      "Melting",
+      "Freezing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What force slows things down when two surfaces rub?",
+    "choices": [
+      "Gravity",
+      "Magnetism",
+      "Friction",
+      "Inertia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do magnets attract?",
+    "choices": [
+      "Wood",
+      "Plastic",
+      "Glass",
+      "Iron and some other metals"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What are the two ends of a magnet called?",
+    "choices": [
+      "North and south poles",
+      "Top and bottom",
+      "Plus and minus",
+      "Left and right"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Do opposite magnetic poles attract or repel?",
+    "choices": [
+      "Repel",
+      "Attract",
+      "Neither",
+      "They explode"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the chemical formula for water?",
+    "choices": [
+      "CO2",
+      "O2",
+      "H2O",
+      "NaCl"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What gas makes balloons float?",
+    "choices": [
+      "Helium",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is table salt's chemical name?",
+    "choices": [
+      "Calcium carbonate",
+      "Potassium iodide",
+      "Sodium chloride",
+      "Sodium bicarbonate"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is baking soda's chemical name?",
+    "choices": [
+      "Sodium chloride",
+      "Calcium carbonate",
+      "Citric acid",
+      "Sodium bicarbonate"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What happens when you mix baking soda and vinegar?",
+    "choices": [
+      "It fizzes and bubbles",
+      "It freezes",
+      "It catches fire",
+      "It turns solid"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What metal is used in most electrical wires?",
+    "choices": [
+      "Copper",
+      "Gold",
+      "Iron",
+      "Zinc"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a substance made of only one type of atom?",
+    "choices": [
+      "A compound",
+      "A mixture",
+      "An element",
+      "A solution"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the tiny basic building block of all matter?",
+    "choices": [
+      "The cell",
+      "The molecule",
+      "The pixel",
+      "The atom"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What are the three main particles in an atom?",
+    "choices": [
+      "Protons, neutrons and electrons",
+      "Atoms, cells and genes",
+      "Quarks, photons and ions",
+      "Molecules, ions and crystals"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which particle in an atom has a negative charge?",
+    "choices": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Nucleus"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call the center of an atom?",
+    "choices": [
+      "The shell",
+      "The orbit",
+      "The nucleus",
+      "The core cell"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What chart lists all the chemical elements?",
+    "choices": [
+      "The Richter scale",
+      "The food pyramid",
+      "The Mohs scale",
+      "The periodic table"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the symbol for oxygen on the periodic table?",
+    "choices": [
+      "O",
+      "Ox",
+      "Om",
+      "Og"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the symbol for iron?",
+    "choices": [
+      "Ir",
+      "In",
+      "Fe",
+      "I"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the symbol for sodium?",
+    "choices": [
+      "So",
+      "Sd",
+      "S",
+      "Na"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which travels faster, light or sound?",
+    "choices": [
+      "Sound",
+      "They're equal",
+      "Light",
+      "It depends on the weather"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Why do you see lightning before you hear thunder?",
+    "choices": [
+      "Thunder happens later",
+      "Sound gets lost",
+      "Your eyes are faster than ears",
+      "Light travels faster than sound"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call the colors that white light splits into?",
+    "choices": [
+      "A spectrum",
+      "A prism",
+      "A halo",
+      "A wave"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What tool splits white light into colors?",
+    "choices": [
+      "A lens",
+      "A prism",
+      "A mirror",
+      "A magnet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call energy stored in food?",
+    "choices": [
+      "Watts",
+      "Volts",
+      "Calories",
+      "Newtons"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What unit is used to measure electrical power?",
+    "choices": [
+      "Volt",
+      "Ohm",
+      "Amp",
+      "Watt"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What unit is used to measure temperature in most of the world?",
+    "choices": [
+      "Celsius",
+      "Fahrenheit",
+      "Kelvin",
+      "Rankine"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you use a microscope to see?",
+    "choices": [
+      "Very small things",
+      "Faraway stars",
+      "Sounds",
+      "Magnetic fields"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you use a telescope to see?",
+    "choices": [
+      "Germs",
+      "Faraway objects",
+      "Atoms",
+      "Heat"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is a scientist who studies rocks called?",
+    "choices": [
+      "Biologist",
+      "Astronomer",
+      "Geologist",
+      "Botanist"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is a scientist who studies plants called?",
+    "choices": [
+      "Zoologist",
+      "Geologist",
+      "Chemist",
+      "Botanist"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is a scientist who studies dinosaur fossils called?",
+    "choices": [
+      "Archaeologist",
+      "Zoologist",
+      "Paleontologist",
+      "Geologist"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What are the three main types of rock?",
+    "choices": [
+      "Hard, soft and medium",
+      "Granite, marble and sand",
+      "Lava, stone and clay",
+      "Igneous, sedimentary and metamorphic"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What kind of rock forms in layers, often with fossils?",
+    "choices": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic",
+      "Volcanic"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call the hot center of the Earth?",
+    "choices": [
+      "The crust",
+      "The mantle",
+      "The core",
+      "The magma"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the outer layer of the Earth called?",
+    "choices": [
+      "The core",
+      "The mantle",
+      "The atmosphere",
+      "The crust"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is the basic unit of life?",
+    "choices": [
+      "The atom",
+      "The organ",
+      "The cell",
+      "The gene"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What carries genetic information in living things?",
+    "choices": [
+      "ATP",
+      "RNA",
+      "Protein",
+      "DNA"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What shape is DNA famously described as?",
+    "choices": [
+      "A double helix",
+      "A triangle",
+      "A sphere",
+      "A cube"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a living thing too small to see without a microscope?",
+    "choices": [
+      "A molecule",
+      "A microorganism",
+      "An atom",
+      "A mineral"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What kind of germ is treated with antibiotics?",
+    "choices": [
+      "Viruses",
+      "Allergies",
+      "Bacteria",
+      "Fungi"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do vaccines help your body do?",
+    "choices": [
+      "Grow taller",
+      "Digest food",
+      "See better",
+      "Fight off diseases"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What is Einstein's famous equation?",
+    "choices": [
+      "F = ma",
+      "E = mc²",
+      "a² + b² = c²",
+      "PV = nRT"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which scientist is famous for the theory of evolution?",
+    "choices": [
+      "Gregor Mendel",
+      "Louis Pasteur",
+      "Isaac Newton",
+      "Charles Darwin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which islands helped inspire Darwin's theory of evolution?",
+    "choices": [
+      "The Canary Islands",
+      "The Galápagos Islands",
+      "Hawaii",
+      "Madagascar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which scientist won Nobel Prizes in both physics and chemistry?",
+    "choices": [
+      "Rosalind Franklin",
+      "Lise Meitner",
+      "Marie Curie",
+      "Ada Lovelace"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which Founding Father flew a kite in a thunderstorm to study electricity?",
+    "choices": [
+      "Thomas Jefferson",
+      "Benjamin Franklin",
+      "George Washington",
+      "John Adams"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Who were the first to fly a powered airplane, in 1903?",
+    "choices": [
+      "The Montgolfier brothers",
+      "Charles Lindbergh",
+      "The Wright brothers",
+      "Amelia Earhart"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a scientist's educated guess that can be tested?",
+    "choices": [
+      "A theory",
+      "A law",
+      "A fact",
+      "A hypothesis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a test to see if a hypothesis is right?",
+    "choices": [
+      "An experiment",
+      "A conclusion",
+      "An observation",
+      "A survey"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do bees, butterflies and beetles all have in common?",
+    "choices": [
+      "They are mammals",
+      "They are insects",
+      "They make honey",
+      "They live in water"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call animals with a backbone?",
+    "choices": [
+      "Invertebrates",
+      "Mammals",
+      "Vertebrates",
+      "Reptiles"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call animals without a backbone?",
+    "choices": [
+      "Vertebrates",
+      "Amphibians",
+      "Mammals",
+      "Invertebrates"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which group of animals has feathers?",
+    "choices": [
+      "Birds",
+      "Reptiles",
+      "Mammals",
+      "Fish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which group of animals feeds its babies milk?",
+    "choices": [
+      "Birds",
+      "Mammals",
+      "Reptiles",
+      "Amphibians"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a mixture where one thing dissolves completely in another, like sugar in water?",
+    "choices": [
+      "A suspension",
+      "An element",
+      "A solution",
+      "A compound"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call electricity that builds up and can give you a small shock?",
+    "choices": [
+      "Current electricity",
+      "Solar power",
+      "Magnetism",
+      "Static electricity"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call a path that electricity flows around?",
+    "choices": [
+      "A circuit",
+      "A current",
+      "A battery",
+      "A switch"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do batteries store?",
+    "choices": [
+      "Water",
+      "Chemical energy",
+      "Sound",
+      "Light"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which simple machine is a ramp?",
+    "choices": [
+      "A lever",
+      "A pulley",
+      "An inclined plane",
+      "A wheel and axle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which simple machine is a seesaw an example of?",
+    "choices": [
+      "A pulley",
+      "A wedge",
+      "A screw",
+      "A lever"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call the push or pull on an object?",
+    "choices": [
+      "A force",
+      "A mass",
+      "A speed",
+      "An energy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "What do you call how much matter is in an object?",
+    "choices": [
+      "Weight",
+      "Mass",
+      "Volume",
+      "Density"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "easy",
+    "prompt": "Which planet's gravity holds the Moon in orbit?",
+    "choices": [
+      "The Sun's",
+      "Mars's",
+      "Earth's",
+      "Jupiter's"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the chemical symbol for silver?",
+    "choices": [
+      "Si",
+      "Sv",
+      "Au",
+      "Ag"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the chemical symbol for potassium?",
+    "choices": [
+      "P",
+      "K",
+      "Po",
+      "Pt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the chemical symbol for copper?",
+    "choices": [
+      "Co",
+      "Cp",
+      "Cu",
+      "Cr"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What element do all living things contain and is the basis of organic chemistry?",
+    "choices": [
+      "Nitrogen",
+      "Oxygen",
+      "Iron",
+      "Carbon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What element is a diamond made of?",
+    "choices": [
+      "Carbon",
+      "Silicon",
+      "Quartz",
+      "Iron"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What element is in pencil \"lead\"?",
+    "choices": [
+      "Lead",
+      "Carbon (graphite)",
+      "Tin",
+      "Silicon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What group of elements, like neon and argon, rarely react?",
+    "choices": [
+      "Alkali metals",
+      "Halogens",
+      "Noble gases",
+      "Metalloids"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What pH range is acidic?",
+    "choices": [
+      "Above 7",
+      "Below 7",
+      "Exactly 7",
+      "Above 10"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What acid is in vinegar?",
+    "choices": [
+      "Citric acid",
+      "Lactic acid",
+      "Formic acid",
+      "Acetic acid"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What acid is in lemons?",
+    "choices": [
+      "Citric acid",
+      "Acetic acid",
+      "Lactic acid",
+      "Malic acid"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What gas is produced when you mix baking soda and vinegar?",
+    "choices": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen",
+      "Methane"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is dry ice?",
+    "choices": [
+      "Frozen nitrogen",
+      "Frozen water with salt",
+      "Frozen carbon dioxide",
+      "Frozen oxygen"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is absolute zero in Celsius, roughly?",
+    "choices": [
+      "-273°C",
+      "-100°C",
+      "-459°C",
+      "0°C"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What temperature scale starts at absolute zero?",
+    "choices": [
+      "Celsius",
+      "Kelvin",
+      "Fahrenheit",
+      "Réaumur"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the unit of energy?",
+    "choices": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Volt"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the unit of frequency?",
+    "choices": [
+      "Decibel",
+      "Hertz",
+      "Newton",
+      "Watt"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What unit measures how loud a sound is?",
+    "choices": [
+      "Hertz",
+      "Lumen",
+      "Decibel",
+      "Pascal"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is Newton's first law about?",
+    "choices": [
+      "Every action has an equal and opposite reaction",
+      "Force equals mass times acceleration",
+      "Energy is never lost",
+      "Objects keep doing what they're doing unless a force acts"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is Newton's third law?",
+    "choices": [
+      "Every action has an equal and opposite reaction",
+      "Force equals mass times acceleration",
+      "Objects at rest stay at rest",
+      "Gravity pulls all things"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What does F = ma stand for?",
+    "choices": [
+      "Friction equals motion times area",
+      "Force equals mass times acceleration",
+      "Force equals momentum times angle",
+      "Flow equals mass times air"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What kind of wave is sound?",
+    "choices": [
+      "An electromagnetic wave",
+      "A light wave",
+      "A mechanical (longitudinal) wave",
+      "A radio wave"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Can sound travel through space?",
+    "choices": [
+      "Yes, faster than on Earth",
+      "Only near stars",
+      "Only as radio waves",
+      "No, it needs a medium"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which part of the light spectrum causes sunburn?",
+    "choices": [
+      "Infrared",
+      "Ultraviolet",
+      "Visible light",
+      "Radio waves"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What kind of radiation do night-vision cameras detect?",
+    "choices": [
+      "Ultraviolet",
+      "X-rays",
+      "Infrared",
+      "Gamma rays"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Who discovered X-rays in 1895?",
+    "choices": [
+      "Marie Curie",
+      "Thomas Edison",
+      "Ernest Rutherford",
+      "Wilhelm Röntgen"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Who discovered penicillin in 1928?",
+    "choices": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Joseph Lister",
+      "Edward Jenner"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which scientist is known for heating milk to kill germs?",
+    "choices": [
+      "Robert Koch",
+      "Joseph Lister",
+      "Alexander Fleming",
+      "Louis Pasteur"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Who is known as the father of genetics for his pea plant experiments?",
+    "choices": [
+      "Gregor Mendel",
+      "Charles Darwin",
+      "James Watson",
+      "Francis Crick"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which two scientists described the structure of DNA in 1953?",
+    "choices": [
+      "Marie and Pierre Curie",
+      "James Watson and Francis Crick",
+      "Darwin and Wallace",
+      "Mendel and Morgan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which Italian astronomer improved the telescope and saw Jupiter's moons?",
+    "choices": [
+      "Galileo Galilei",
+      "Nicolaus Copernicus",
+      "Johannes Kepler",
+      "Tycho Brahe"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which inventor pioneered alternating current (AC) power?",
+    "choices": [
+      "Thomas Edison",
+      "George Westinghouse",
+      "James Watt",
+      "Nikola Tesla"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What type of bond forms when one atom gives electrons to another?",
+    "choices": [
+      "Covalent bond",
+      "Hydrogen bond",
+      "Ionic bond",
+      "Van der Waals bond"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call atoms of the same element with different numbers of neutrons?",
+    "choices": [
+      "Ions",
+      "Isomers",
+      "Allotropes",
+      "Isotopes"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call an atom with an electric charge?",
+    "choices": [
+      "An ion",
+      "An isotope",
+      "A molecule",
+      "A neutron"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What particle has no electric charge?",
+    "choices": [
+      "Proton",
+      "Neutron",
+      "Electron",
+      "Ion"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What part of a cell controls its activities and holds DNA?",
+    "choices": [
+      "The cytoplasm",
+      "The membrane",
+      "The nucleus",
+      "The ribosome"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What part of a plant cell does photosynthesis?",
+    "choices": [
+      "Chloroplasts",
+      "Mitochondria",
+      "Vacuoles",
+      "Ribosomes"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do plant cells have that animal cells don't?",
+    "choices": [
+      "A nucleus",
+      "A cell wall",
+      "A membrane",
+      "Mitochondria"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What process do cells use to divide into two identical cells?",
+    "choices": [
+      "Meiosis",
+      "Osmosis",
+      "Mitosis",
+      "Fusion"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the movement of water through a membrane called?",
+    "choices": [
+      "Diffusion",
+      "Filtration",
+      "Evaporation",
+      "Osmosis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call an organism that makes its own food?",
+    "choices": [
+      "A producer",
+      "A consumer",
+      "A decomposer",
+      "A predator"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call organisms like fungi that break down dead things?",
+    "choices": [
+      "Producers",
+      "Decomposers",
+      "Predators",
+      "Herbivores"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call a diagram of who eats whom in an ecosystem?",
+    "choices": [
+      "A family tree",
+      "A life cycle",
+      "A food web",
+      "A pyramid of rocks"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the name for the gradual change of species over time?",
+    "choices": [
+      "Mutation",
+      "Adaptation",
+      "Migration",
+      "Evolution"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is \"survival of the fittest\" also called?",
+    "choices": [
+      "Natural selection",
+      "Genetic drift",
+      "Mutation",
+      "Artificial selection"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call a change in DNA?",
+    "choices": [
+      "A gene",
+      "A mutation",
+      "A chromosome",
+      "An allele"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "How many chromosomes do most humans have?",
+    "choices": [
+      "23",
+      "44",
+      "46",
+      "48"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the study of heredity and genes called?",
+    "choices": [
+      "Ecology",
+      "Geology",
+      "Anatomy",
+      "Genetics"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the study of living things and their environment called?",
+    "choices": [
+      "Ecology",
+      "Genetics",
+      "Physiology",
+      "Taxonomy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What gas makes up most of the Sun?",
+    "choices": [
+      "Helium",
+      "Hydrogen",
+      "Oxygen",
+      "Carbon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What process powers the Sun?",
+    "choices": [
+      "Nuclear fission",
+      "Burning coal",
+      "Nuclear fusion",
+      "Chemical reactions"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What process do nuclear power plants use?",
+    "choices": [
+      "Nuclear fusion",
+      "Combustion",
+      "Photosynthesis",
+      "Nuclear fission"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What element is commonly used as fuel in nuclear power plants?",
+    "choices": [
+      "Uranium",
+      "Lead",
+      "Thorium",
+      "Radium"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the most abundant element in Earth's crust?",
+    "choices": [
+      "Silicon",
+      "Iron",
+      "Oxygen",
+      "Aluminum"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the Mohs scale used to measure?",
+    "choices": [
+      "Earthquake strength",
+      "Wind speed",
+      "Acidity",
+      "Mineral hardness"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call the slow movement of Earth's giant plates?",
+    "choices": [
+      "Erosion",
+      "Plate tectonics",
+      "Weathering",
+      "Subduction"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What was the name of the supercontinent that broke apart millions of years ago?",
+    "choices": [
+      "Gondwana",
+      "Laurasia",
+      "Pangaea",
+      "Atlantis"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call the gradual wearing away of rock by wind and water?",
+    "choices": [
+      "Deposition",
+      "Subduction",
+      "Compaction",
+      "Erosion"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What do you call a scientist who studies earthquakes?",
+    "choices": [
+      "Seismologist",
+      "Volcanologist",
+      "Meteorologist",
+      "Geographer"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What scale is commonly used to report earthquake size today?",
+    "choices": [
+      "Beaufort scale",
+      "Moment magnitude scale",
+      "Mohs scale",
+      "Fujita scale"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "What is the greenhouse effect?",
+    "choices": [
+      "Plants growing faster in glass houses",
+      "Ice reflecting sunlight",
+      "The ozone layer cooling Earth",
+      "Gases trapping heat in the atmosphere"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "medium",
+    "prompt": "Which gas is the main greenhouse gas from burning fossil fuels?",
+    "choices": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Nitrogen",
+      "Helium"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the heaviest naturally occurring element?",
+    "choices": [
+      "Lead",
+      "Uranium",
+      "Plutonium",
+      "Osmium"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the densest naturally occurring element?",
+    "choices": [
+      "Lead",
+      "Gold",
+      "Osmium",
+      "Uranium"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What element has the highest melting point?",
+    "choices": [
+      "Iron",
+      "Titanium",
+      "Platinum",
+      "Tungsten"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which element is named after the Greek word for \"sun\"?",
+    "choices": [
+      "Helium",
+      "Hydrogen",
+      "Heliotrope",
+      "Sodium"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which element is named after Marie Curie?",
+    "choices": [
+      "Polonium",
+      "Radium",
+      "Curium",
+      "Mendelevium"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which element did Marie Curie name after her home country?",
+    "choices": [
+      "Radium",
+      "Francium",
+      "Germanium",
+      "Polonium"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "How many elements are on the periodic table as of 2025?",
+    "choices": [
+      "118",
+      "108",
+      "112",
+      "126"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is Avogadro's number, roughly?",
+    "choices": [
+      "3.14 × 10⁸",
+      "6.022 × 10²³",
+      "9.81 × 10³",
+      "1.6 × 10⁻¹⁹"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the speed of light in a vacuum, in meters per second, roughly?",
+    "choices": [
+      "186,282",
+      "343",
+      "299,792,458",
+      "3 × 10⁶"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the speed of sound in air at room temperature, roughly?",
+    "choices": [
+      "1,000 m/s",
+      "150 m/s",
+      "3,000 m/s",
+      "343 m/s"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What does the Heisenberg uncertainty principle say?",
+    "choices": [
+      "You can't know a particle's exact position and momentum at once",
+      "Energy is always conserved",
+      "Light is both a wave and a particle",
+      "Particles can be in two places"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which thought experiment involves a cat that is both alive and dead?",
+    "choices": [
+      "Maxwell's demon",
+      "Schrödinger's cat",
+      "Newton's cradle",
+      "Pavlov's dog"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What do you call particles of light?",
+    "choices": [
+      "Phonons",
+      "Gluons",
+      "Photons",
+      "Neutrinos"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which particle was discovered at CERN in 2012, sometimes called the \"God particle\"?",
+    "choices": [
+      "The neutrino",
+      "The quark",
+      "The positron",
+      "The Higgs boson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the world's largest particle accelerator?",
+    "choices": [
+      "Large Hadron Collider",
+      "Tevatron",
+      "Fermilab Ring",
+      "SLAC"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Who discovered the electron in 1897?",
+    "choices": [
+      "Ernest Rutherford",
+      "J.J. Thomson",
+      "Niels Bohr",
+      "James Chadwick"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which physicist led the Manhattan Project's Los Alamos lab?",
+    "choices": [
+      "J. Robert Oppenheimer",
+      "Enrico Fermi",
+      "Edward Teller",
+      "Niels Bohr"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which law states that pressure and volume of a gas are inversely related?",
+    "choices": [
+      "Charles's law",
+      "Boyle's law",
+      "Hooke's law",
+      "Ohm's law"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which law states that voltage equals current times resistance?",
+    "choices": [
+      "Coulomb's law",
+      "Faraday's law",
+      "Ohm's law",
+      "Kirchhoff's law"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which law describes how springs stretch in proportion to force?",
+    "choices": [
+      "Boyle's law",
+      "Newton's law",
+      "Pascal's law",
+      "Hooke's law"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which principle explains why ships float?",
+    "choices": [
+      "Archimedes' principle",
+      "Bernoulli's principle",
+      "Pascal's principle",
+      "Newton's third law"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which principle explains how airplane wings create lift?",
+    "choices": [
+      "Archimedes' principle",
+      "Hooke's law",
+      "Bernoulli's principle",
+      "Pascal's principle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which effect makes hurricanes spin in different directions in each hemisphere?",
+    "choices": [
+      "Coriolis effect",
+      "Doppler effect",
+      "Greenhouse effect",
+      "Butterfly effect"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the scattering of light that makes the sky blue called?",
+    "choices": [
+      "Mie scattering",
+      "Rayleigh scattering",
+      "Refraction",
+      "Diffraction"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the bending of light as it passes from air into water called?",
+    "choices": [
+      "Reflection",
+      "Diffraction",
+      "Refraction",
+      "Dispersion"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the name for a substance that speeds up a reaction without being used up?",
+    "choices": [
+      "A reactant",
+      "A solvent",
+      "An inhibitor",
+      "A catalyst"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What are biological catalysts in the body called?",
+    "choices": [
+      "Enzymes",
+      "Hormones",
+      "Antibodies",
+      "Vitamins"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the energy molecule in cells?",
+    "choices": [
+      "DNA",
+      "ATP",
+      "RNA",
+      "NADH"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the four bases in DNA?",
+    "choices": [
+      "Adenine, uracil, guanine and cytosine",
+      "Alanine, threonine, glycine and cysteine",
+      "Adenine, thymine, guanine and cytosine",
+      "Adenine, thiamine, glucose and citrate"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which base replaces thymine in RNA?",
+    "choices": [
+      "Adenine",
+      "Cytosine",
+      "Guanine",
+      "Uracil"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which gene-editing tool won the 2020 Nobel Prize in Chemistry?",
+    "choices": [
+      "CRISPR-Cas9",
+      "PCR",
+      "Gel electrophoresis",
+      "DNA sequencing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which project finished mapping all human genes in 2003?",
+    "choices": [
+      "The Manhattan Project",
+      "Project Apollo",
+      "The Human Genome Project",
+      "The DNA Atlas"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Who first proposed the idea of energy quanta in 1900?",
+    "choices": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Werner Heisenberg",
+      "Max Planck"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which female physicist helped discover nuclear fission?",
+    "choices": [
+      "Lise Meitner",
+      "Marie Curie",
+      "Chien-Shiung Wu",
+      "Emmy Noether"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which scientist's 1859 book was \"On the Origin of Species\"?",
+    "choices": [
+      "Alfred Russel Wallace",
+      "Charles Darwin",
+      "Thomas Huxley",
+      "Gregor Mendel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Who independently came up with natural selection at the same time as Darwin?",
+    "choices": [
+      "Thomas Huxley",
+      "Jean-Baptiste Lamarck",
+      "Alfred Russel Wallace",
+      "Gregor Mendel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which Swedish scientist created the system of naming species with two Latin names?",
+    "choices": [
+      "Anders Celsius",
+      "Alfred Nobel",
+      "Jöns Berzelius",
+      "Carl Linnaeus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What do you call the two-part Latin naming system for species?",
+    "choices": [
+      "Binomial nomenclature",
+      "Taxonomy",
+      "Linnaean code",
+      "Cladistics"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the largest taxonomic rank below \"domain\"?",
+    "choices": [
+      "Phylum",
+      "Kingdom",
+      "Class",
+      "Order"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What does \"Homo sapiens\" mean?",
+    "choices": [
+      "Upright man",
+      "Handy man",
+      "Wise man",
+      "Thinking ape"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which ancient human relative is \"Lucy,\" found in Ethiopia in 1974?",
+    "choices": [
+      "Homo erectus",
+      "Neanderthal",
+      "Homo habilis",
+      "Australopithecus afarensis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "In which valley in Germany were Neanderthal fossils first identified?",
+    "choices": [
+      "Neander Valley",
+      "Rhine Valley",
+      "Danube Valley",
+      "Black Forest Valley"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which period came right before the Jurassic?",
+    "choices": [
+      "Cretaceous",
+      "Triassic",
+      "Permian",
+      "Devonian"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What likely caused the extinction of the dinosaurs 66 million years ago?",
+    "choices": [
+      "An ice age",
+      "A disease",
+      "An asteroid impact",
+      "Volcanoes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Where is the crater from the dinosaur-killing asteroid?",
+    "choices": [
+      "Arizona",
+      "Siberia",
+      "Australia",
+      "Mexico's Yucatán Peninsula"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which mineral is the main part of bones and teeth?",
+    "choices": [
+      "Hydroxyapatite (calcium phosphate)",
+      "Calcium carbonate",
+      "Silica",
+      "Iron oxide"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the name of the boundary between Earth's crust and mantle?",
+    "choices": [
+      "Gutenberg line",
+      "Mohorovičić discontinuity (Moho)",
+      "Lehmann boundary",
+      "Wegener line"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which scientist proposed the theory of continental drift in 1912?",
+    "choices": [
+      "Charles Lyell",
+      "James Hutton",
+      "Alfred Wegener",
+      "Harry Hess"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "Which scale measures wind strength using things like waves and trees?",
+    "choices": [
+      "Saffir-Simpson scale",
+      "Fujita scale",
+      "Mercalli scale",
+      "Beaufort scale"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What does a hygrometer measure?",
+    "choices": [
+      "Air pressure",
+      "Humidity",
+      "Wind speed",
+      "Rainfall"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Science",
+    "difficulty": "hard",
+    "prompt": "What is the hottest layer of Earth's atmosphere?",
+    "choices": [
+      "Troposphere",
+      "Stratosphere",
+      "Thermosphere",
+      "Mesosphere"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
+]
