@@ -78,6 +78,19 @@ def reverse_of(q, existing):
             return True
     return False
 
+def shares_key_name(q, existing):
+    """A bank answer (5+ chars) is named in this prompt, and this answer is one
+    of that bank question's choices: often the same pair asked another way."""
+    a = " ".join(norm(q["choices"][q["correctIndex"]]))
+    p = " " + " ".join(norm(q["prompt"])) + " "
+    if len(a) < 4: return None
+    for o in existing:
+        if "choices" not in o or not 0 <= o.get("correctIndex", -1) < len(o["choices"]): continue
+        b = " ".join(norm(o["choices"][o["correctIndex"]]))
+        if len(b) >= 5 and f" {b} " in p and a in {" ".join(norm(c)) for c in o["choices"]}:
+            return o["prompt"]
+    return None
+
 def check(batch, existing):
     exact = {key(q) for q in existing}
     by_answer = collections.defaultdict(list)
@@ -104,6 +117,8 @@ def check(batch, existing):
                         if len(a) > 3 and shared:
                             print("WARN same answer + shared word", sorted(shared), "|", q["prompt"]); break
         if not why:
+            other = shares_key_name(q, existing)
+            if other: print("WARN key name in bank question |", q["prompt"], "| bank:", other)
             # Giveaway: a word of the right answer appears in the prompt.
             pw = set(norm(q["prompt"]))
             aw = {x for x in norm(q["choices"][q["correctIndex"]]) if len(x) > 3 and x not in STOP}
