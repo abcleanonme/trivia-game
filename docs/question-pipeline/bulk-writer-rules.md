@@ -81,4 +81,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | History | 197 written, 187 kept (50/92/45) | 667 |
 | 2026-11-28 | #38 | General | 80 written, 71 kept (29/22/20) | 646 |
 | 2026-11-28 | #38 | Games | 108 written, 104 kept (49/53/2) | 1184 |
-| 2026-11-29 | #38 | Holidays (round 2) | 99 (23/42/34), unreviewed | 373 |
+| 2026-11-29 | #38 | Holidays (round 2) | 99 written, 92 kept | 366 |
