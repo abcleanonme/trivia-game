@@ -10,7 +10,7 @@
 Duplicates are caught on normalized prompts (exact) and on prompt + answer
 word overlap (likely same fact). Rules: docs/question-pipeline/bulk-writer-rules.md
 """
-import json, re, sys, collections
+import json, re, sys, collections, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,7 +39,12 @@ def bank():
         qs += load(bulk_path(c))
     return qs
 
-def norm(s): return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("&", " and ")).split()
+def norm(s):
+    # Drop accents and text in parentheses so "Bifröst" matches "Bifrost"
+    # and "Apep (Apophis)" matches "Apep".
+    s = unicodedata.normalize("NFKD", re.sub(r"\([^)]*\)", " ", s))
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9 ]", "", s.lower().replace("&", " and ")).split()
 
 def key(q): return " ".join(norm(q["prompt"]))
 
