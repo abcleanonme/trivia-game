@@ -91,4 +91,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-29 | #38 | Food (round 2) | 67 written, 55 kept | 414 |
 | 2026-11-29 | #38 | Vehicles (round 2) | 52 written, 32 kept | 385 |
 | 2026-11-29 | #38 | Comics (round 2) | 74 written, 60 kept | 407 |
-| 2026-11-29 | #38 | Cartoons (round 2) | 46, unreviewed | 415 |
+| 2026-11-29 | #38 | Cartoons (round 2) | 46 written, 32 kept | 401 |
