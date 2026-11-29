@@ -86,3 +86,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-29 | #38 | Words (round 2) | 88 written, 85 kept | 397 |
 | 2026-11-29 | #38 | Brands (round 2) | 49 written, 41 kept | 374 |
 | 2026-11-29 | #38 | Pop Culture (round 2) | 76 written; pre-2022, so 71 moved (25 General, 24 TV, 14 Music, 4 Words, 4 Movies), 5 dropped | 333 |
+| 2026-11-29 | #38 | Mythology (round 2) | 45 (7/25/13), unreviewed | 383 |
