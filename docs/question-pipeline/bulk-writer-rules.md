@@ -82,4 +82,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-28 | #38 | General | 80 written, 71 kept (29/22/20) | 646 |
 | 2026-11-28 | #38 | Games | 108 written, 104 kept (49/53/2) | 1184 |
 | 2026-11-29 | #38 | Holidays (round 2) | 99 written, 92 kept | 366 |
-| 2026-11-29 | #38 | Human Body (round 2) | 97 (21/34/42), unreviewed | 406 |
+| 2026-11-29 | #38 | Human Body (round 2) | 97 (21/32/44), unreviewed | 406 |
