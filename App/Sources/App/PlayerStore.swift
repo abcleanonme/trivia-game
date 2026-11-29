@@ -251,8 +251,8 @@ final class PlayerStore {
 
     /// Bundled question files: our own questions (hand-written, then
     /// AI-drafted), then the Open Trivia DB seed (CC BY-SA 4.0, kept in its
-    /// own file; see Credits).
-    nonisolated static let bundledBankFiles = ["originals", "originals-ai", "opentdb"]
+    /// own file; see Credits), then the per-category bulk files.
+    nonisolated static let bundledBankFiles = ["originals", "originals-ai", "opentdb"] + QuestionBank.bulkFileNames
     /// Event-only questions, each tagged with its event (see docs/content-updates.md).
     nonisolated static let bundledEventFiles = ["events"]
 

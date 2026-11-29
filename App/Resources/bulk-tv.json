@@ -1,0 +1,2858 @@
+[
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Friends\", what is Ross's job?",
+    "choices": [
+      "Chef",
+      "Paleontologist",
+      "Actor",
+      "Masseuse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Friends\", what is Joey's famous pickup line?",
+    "choices": [
+      "How you doin'?",
+      "What's up?",
+      "Hey there!",
+      "Nice to meet you"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Friends\", which character is a struggling actor who plays Dr. Drake Ramoray?",
+    "choices": [
+      "Chandler",
+      "Joey",
+      "Ross",
+      "Gunther"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"The Office\" (US), in which Pennsylvania city is the branch?",
+    "choices": [
+      "Scranton",
+      "Pittsburgh",
+      "Philadelphia",
+      "Allentown"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"The Office\", which salesman often plays pranks on Dwight?",
+    "choices": [
+      "Andy Bernard",
+      "Stanley Hudson",
+      "Kevin Malone",
+      "Jim Halpert"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Breaking Bad\", in which US city is the show set?",
+    "choices": [
+      "Phoenix",
+      "Las Vegas",
+      "Albuquerque",
+      "El Paso"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Game of Thrones\", who is called the \"Mother of Dragons\"?",
+    "choices": [
+      "Cersei Lannister",
+      "Sansa Stark",
+      "Daenerys Targaryen",
+      "Arya Stark"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Game of Thrones\", what is the name of the throne everyone fights for?",
+    "choices": [
+      "The Dragon Throne",
+      "The Stone Seat",
+      "The Crown of Winter",
+      "The Iron Throne"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Seinfeld\", who is Jerry's short, bald best friend?",
+    "choices": [
+      "Cosmo Kramer",
+      "George Costanza",
+      "Newman",
+      "Elaine Benes"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"The Big Bang Theory\", what is the name of the know-it-all physicist who has a \"spot\" on the couch?",
+    "choices": [
+      "Sheldon Cooper",
+      "Leonard Hofstadter",
+      "Howard Wolowitz",
+      "Raj Koothrappali"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"The Big Bang Theory\", what is the name of the neighbor who works at the Cheesecake Factory?",
+    "choices": [
+      "Amy",
+      "Penny",
+      "Bernadette",
+      "Leslie"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What does Sheldon in \"The Big Bang Theory\" say after a prank?",
+    "choices": [
+      "Gotcha!",
+      "Booyah!",
+      "Bazinga!",
+      "Zing!"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"How I Met Your Mother\", which character loves suits and says \"Legen—wait for it—dary\"?",
+    "choices": [
+      "Barney Stinson",
+      "Ted Mosby",
+      "Marshall Eriksen",
+      "Robin Scherbatsky"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Parks and Recreation\", who is the cheerful deputy director played by Amy Poehler?",
+    "choices": [
+      "April Ludgate",
+      "Ann Perkins",
+      "Leslie Knope",
+      "Donna Meagle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Parks and Recreation\", which character loves meat and hates government?",
+    "choices": [
+      "Andy Dwyer",
+      "Tom Haverford",
+      "Ben Wyatt",
+      "Ron Swanson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Brooklyn Nine-Nine\", which detective is played by Andy Samberg?",
+    "choices": [
+      "Jake Peralta",
+      "Charles Boyle",
+      "Terry Jeffords",
+      "Rosa Diaz"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Schitt's Creek\", what does the rich family lose at the start?",
+    "choices": [
+      "Their memory",
+      "Their fortune",
+      "Their house in a fire",
+      "Their pet dog"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show follows a group of New York friends including Rachel and Ross?",
+    "choices": [
+      "Seinfeld",
+      "How I Met Your Mother",
+      "New Girl",
+      "Friends"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Grey's Anatomy\", what is Dr. Derek Shepherd's nickname?",
+    "choices": [
+      "McSteamy",
+      "Dr. Love",
+      "McDreamy",
+      "Mr. Charming"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which medical drama starred Hugh Laurie as a grumpy genius doctor?",
+    "choices": [
+      "ER",
+      "Scrubs",
+      "The Good Doctor",
+      "House"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which long-running crime show is about the Behavioral Analysis Unit?",
+    "choices": [
+      "Criminal Minds",
+      "CSI",
+      "NCIS",
+      "Law & Order"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What does \"CSI\" stand for?",
+    "choices": [
+      "Criminal Special Inquiry",
+      "Crime Scene Investigation",
+      "Central Security Intelligence",
+      "Crime Solving Institute"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Doctor Who\", what does the TARDIS look like from the outside?",
+    "choices": [
+      "A red phone booth",
+      "A yellow taxi",
+      "A green mailbox",
+      "A blue police box"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which robotic \"Doctor Who\" villains shout \"Exterminate!\"?",
+    "choices": [
+      "Daleks",
+      "Cybermen",
+      "Sontarans",
+      "Weeping Angels"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Star Trek: The Original Series\", who is the captain of the Enterprise?",
+    "choices": [
+      "Jean-Luc Picard",
+      "James T. Kirk",
+      "Han Solo",
+      "Spock"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What is the Vulcan greeting in \"Star Trek\"?",
+    "choices": [
+      "May the Force be with you",
+      "Make it so",
+      "Engage",
+      "Live long and prosper"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which kids' TV street is home to Big Bird and Elmo?",
+    "choices": [
+      "Sesame Street",
+      "Elm Street",
+      "Mister Rogers' Neighborhood",
+      "Fraggle Rock"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What does the Cookie Monster love to eat?",
+    "choices": [
+      "Cupcakes",
+      "Pizza",
+      "Carrots",
+      "Cookies"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What are the names of the roommate pair on \"Sesame Street\"?",
+    "choices": [
+      "Bert and Ernie",
+      "Elmo and Zoe",
+      "Big Bird and Snuffy",
+      "Oscar and Grover"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which purple dinosaur sang \"I love you, you love me\" on kids' TV?",
+    "choices": [
+      "Dino",
+      "Barney",
+      "Rex",
+      "Yoshi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which colorful TV characters are Tinky Winky, Dipsy, Laa-Laa and Po?",
+    "choices": [
+      "Wiggles",
+      "Fimbles",
+      "Teletubbies",
+      "Boohbah"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV host wore cardigans and said \"Won't you be my neighbor?\"",
+    "choices": [
+      "Bob Ross",
+      "Bill Nye",
+      "LeVar Burton",
+      "Mister Rogers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV painter talked about \"happy little trees\"?",
+    "choices": [
+      "Bob Ross",
+      "Mister Rogers",
+      "Bill Nye",
+      "Steve Irwin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV host was known as \"the Science Guy\"?",
+    "choices": [
+      "Steve Irwin",
+      "Bill Nye",
+      "Neil deGrasse Tyson",
+      "Mr. Wizard"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which Australian TV star was known as \"the Crocodile Hunter\"?",
+    "choices": [
+      "Bear Grylls",
+      "Crocodile Dundee",
+      "Steve Irwin",
+      "Paul Hogan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV game show asks contestants to \"come on down\"?",
+    "choices": [
+      "Jeopardy!",
+      "Wheel of Fortune",
+      "Family Feud",
+      "The Price Is Right"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which game show asks \"survey says\"?",
+    "choices": [
+      "The Price Is Right",
+      "Jeopardy!",
+      "Family Feud",
+      "Match Game"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which game show asks \"Is that your final answer?\"",
+    "choices": [
+      "Jeopardy!",
+      "Deal or No Deal",
+      "The Weakest Link",
+      "Who Wants to Be a Millionaire?"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which reality show's catchphrase is \"The tribe has spoken\"?",
+    "choices": [
+      "Survivor",
+      "Big Brother",
+      "The Amazing Race",
+      "Love Island"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which singing competition show began in 2002 with Simon Cowell as a judge?",
+    "choices": [
+      "The Voice",
+      "American Idol",
+      "The X Factor",
+      "America's Got Talent"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which singing show has judges in spinning chairs who can't see the singers at first?",
+    "choices": [
+      "American Idol",
+      "The Masked Singer",
+      "The Voice",
+      "The X Factor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show has celebrities singing in elaborate costumes while hiding their identity?",
+    "choices": [
+      "The Voice",
+      "Lip Sync Battle",
+      "Dancing with the Stars",
+      "The Masked Singer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show pairs celebrities with professional dancers?",
+    "choices": [
+      "Dancing with the Stars",
+      "So You Think You Can Dance",
+      "Strictly Ballroom",
+      "Dance Moms"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV chef drives a red convertible on \"Diners, Drive-Ins and Dives\"?",
+    "choices": [
+      "Bobby Flay",
+      "Anthony Bourdain",
+      "Emeril Lagasse",
+      "Guy Fieri"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV show has investors called \"Sharks\" hearing business pitches?",
+    "choices": [
+      "Shark Tank",
+      "Dragons' Den",
+      "The Apprentice",
+      "Million Dollar Listing"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show follows the Kardashian family?",
+    "choices": [
+      "The Osbournes",
+      "Keeping Up with the Kardashians",
+      "The Simple Life",
+      "Real Housewives"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV series is set in Hawaii with the famous \"Book 'em, Danno\"?",
+    "choices": [
+      "Magnum, P.I.",
+      "Lost",
+      "Hawaii Five-0",
+      "Baywatch Hawaii"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV series had lifeguards in red swimsuits on a California beach?",
+    "choices": [
+      "Saved by the Bell",
+      "The O.C.",
+      "Beverly Hills, 90210",
+      "Baywatch"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show about plane crash survivors on a mysterious island aired from 2004 to 2010?",
+    "choices": [
+      "Lost",
+      "Survivor",
+      "Manifest",
+      "Lord of the Flies"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which British show follows the aristocratic Crawley family and their servants?",
+    "choices": [
+      "The Crown",
+      "Downton Abbey",
+      "Bridgerton",
+      "Upstairs, Downstairs"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What color is Mr. Bean's car?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Lime green",
+      "Yellow"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV sitcom stars a girl who discovers she's a teenage witch with a talking cat?",
+    "choices": [
+      "Charmed",
+      "Bewitched",
+      "Wizards of Waverly Place",
+      "Sabrina the Teenage Witch"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which Disney Channel show starred Miley Cyrus as a secret pop star?",
+    "choices": [
+      "Hannah Montana",
+      "iCarly",
+      "Lizzie McGuire",
+      "That's So Raven"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which Nickelodeon show followed a girl with a web show and her friends Sam and Freddie?",
+    "choices": [
+      "Victorious",
+      "iCarly",
+      "Drake & Josh",
+      "Zoey 101"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV series' theme says \"Here's the story of a lovely lady\"?",
+    "choices": [
+      "The Partridge Family",
+      "Full House",
+      "The Brady Bunch",
+      "Happy Days"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV sitcom family includes the Tanner girls and Uncle Jesse?",
+    "choices": [
+      "Full House",
+      "Family Matters",
+      "Step by Step",
+      "Growing Pains"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Family Matters\", which nerdy neighbor says \"Did I do that?\"",
+    "choices": [
+      "Carl Winslow",
+      "Steve Urkel",
+      "Eddie Winslow",
+      "Myra"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which sitcom starred Will Smith as a teen sent to live with rich relatives?",
+    "choices": [
+      "Family Matters",
+      "Martin",
+      "The Fresh Prince of Bel-Air",
+      "Everybody Hates Chris"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Friends\", what is the name of Chandler's on-and-off girlfriend known for her laugh?",
+    "choices": [
+      "Emily",
+      "Kathy",
+      "Mona",
+      "Janice"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Friends\", what is the name of Phoebe's twin sister?",
+    "choices": [
+      "Ursula",
+      "Rachel",
+      "Emily",
+      "Jill"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Friends\", what is Chandler's last name?",
+    "choices": [
+      "Geller",
+      "Bing",
+      "Tribbiani",
+      "Buffay"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"Friends\", who says \"We were on a break!\"?",
+    "choices": [
+      "Rachel",
+      "Chandler",
+      "Ross",
+      "Joey"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Friends\", what kind of animal is Hugsy, Joey's stuffed toy?",
+    "choices": [
+      "A bear",
+      "A rabbit",
+      "A dog",
+      "A penguin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Office\", what is the name of Michael Scott's movie project?",
+    "choices": [
+      "Threat Level Midnight",
+      "Agent Scarn",
+      "The Scranton Strangler",
+      "Dundie Night"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"The Office\", what are the office awards Michael hands out called?",
+    "choices": [
+      "The Mifflins",
+      "The Dundies",
+      "The Scrantys",
+      "The Paperies"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"The Office\", what is the name of Dwight's beet farm?",
+    "choices": [
+      "Beet Barn",
+      "Dwight's Acres",
+      "Schrute Farms",
+      "Mose Farms"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What nickname does Andy Bernard give himself in \"The Office\"?",
+    "choices": [
+      "Big Tuna",
+      "Plop",
+      "The Office Ninja",
+      "The Nard Dog"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"The Office\", what nickname does Andy give Jim?",
+    "choices": [
+      "Big Tuna",
+      "Nard Dog",
+      "Jimbo",
+      "Tuna Melt"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"The Office\" (UK), who plays the boss David Brent?",
+    "choices": [
+      "Stephen Merchant",
+      "Ricky Gervais",
+      "Martin Freeman",
+      "Mackenzie Crook"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Breaking Bad\", what is the name of Walt's brother-in-law in the DEA?",
+    "choices": [
+      "Hank Schrader",
+      "Mike Ehrmantraut",
+      "Steve Gomez",
+      "Tuco Salamanca"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Game of Thrones\", what is the name of the giant ice wall in the north?",
+    "choices": [
+      "The Frostgate",
+      "The Ice Barrier",
+      "The Northern Rampart",
+      "The Wall"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Game of Thrones\", what is the motto of House Lannister?",
+    "choices": [
+      "Hear me roar",
+      "Winter is coming",
+      "Fire and blood",
+      "Ours is the fury"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Game of Thrones\", what is the name of the dwarf Lannister played by Peter Dinklage?",
+    "choices": [
+      "Jaime",
+      "Tyrion",
+      "Tywin",
+      "Kevan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What infamous \"Game of Thrones\" wedding massacre happens in season 3?",
+    "choices": [
+      "The Purple Wedding",
+      "The Black Feast",
+      "The Red Wedding",
+      "The Blood Banquet"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV network aired \"Game of Thrones\"?",
+    "choices": [
+      "Netflix",
+      "Showtime",
+      "AMC",
+      "HBO"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which network aired \"Breaking Bad\" and \"Mad Men\"?",
+    "choices": [
+      "AMC",
+      "HBO",
+      "FX",
+      "Showtime"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "In \"The Sopranos\", what is Tony Soprano's job?",
+    "choices": [
+      "Police chief",
+      "Restaurant owner",
+      "Mob boss",
+      "Lawyer"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"The Sopranos\", what is the name of Tony's therapist?",
+    "choices": [
+      "Dr. Crane",
+      "Dr. House",
+      "Dr. Kessler",
+      "Dr. Melfi"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Seinfeld\", what is the name of Elaine's boss's catalog company?",
+    "choices": [
+      "Vandelay Industries",
+      "J. Peterman",
+      "Kruger Industrial",
+      "Pendant Publishing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Seinfeld\", what is Kramer's first name?",
+    "choices": [
+      "Kenny",
+      "Newman",
+      "Cosmo",
+      "Morty"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What made-up holiday did Frank Costanza create in \"Seinfeld\"?",
+    "choices": [
+      "Chrismukkah",
+      "Life Day",
+      "Treat Yo' Self",
+      "Festivus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Frasier\", what is Frasier's job?",
+    "choices": [
+      "Radio psychiatrist",
+      "Bartender",
+      "TV chef",
+      "Lawyer"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which \"Cheers\" character got his own spin-off set in Seattle?",
+    "choices": [
+      "Norm Peterson",
+      "Frasier Crane",
+      "Sam Malone",
+      "Cliff Clavin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Big Bang Theory\", what is the name of the comic book store owner?",
+    "choices": [
+      "Wil Wheaton",
+      "Barry",
+      "Stuart",
+      "Zack"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which \"Big Bang Theory\" prequel follows Sheldon as a child?",
+    "choices": [
+      "Little Sheldon",
+      "Sheldon's World",
+      "Georgie & Mandy",
+      "Young Sheldon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Parks and Recreation\", what holiday do Tom and Donna celebrate with pampering?",
+    "choices": [
+      "Galentine's Day",
+      "Festivus",
+      "Treat Yo' Self",
+      "Palentine's"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Parks and Recreation\", what holiday does Leslie celebrate with her female friends?",
+    "choices": [
+      "Treat Yo' Self",
+      "Friendsgiving",
+      "Ladies' Day",
+      "Galentine's Day"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Brooklyn Nine-Nine\", what is the name of the stern captain?",
+    "choices": [
+      "Raymond Holt",
+      "Terry Jeffords",
+      "Hitchcock",
+      "Scully"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Arrested Development\", what do the Bluths keep in the frozen banana stand?",
+    "choices": [
+      "Frozen bananas",
+      "Money",
+      "Evidence",
+      "A body"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which show's narrator says \"Now the story of a wealthy family who lost everything\"?",
+    "choices": [
+      "Schitt's Creek",
+      "Succession",
+      "Arrested Development",
+      "The Royle Family"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Schitt's Creek\", what is the name of the motel the Roses live in?",
+    "choices": [
+      "Bates Motel",
+      "Schitt's Inn",
+      "The Creekside",
+      "Rosebud Motel"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Schitt's Creek\", what does David open with Patrick?",
+    "choices": [
+      "Rose Apothecary",
+      "Café Tropical",
+      "Rose Video",
+      "The Creek Store"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Modern Family\", what is the name of the family patriarch played by Ed O'Neill?",
+    "choices": [
+      "Phil Dunphy",
+      "Jay Pritchett",
+      "Mitchell Pritchett",
+      "Cameron Tucker"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which actor played Al Bundy in \"Married... with Children\" before \"Modern Family\"?",
+    "choices": [
+      "Ty Burrell",
+      "Eric Stonestreet",
+      "Ed O'Neill",
+      "Jesse Tyler Ferguson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Stranger Things\", what game do the boys play in the basement?",
+    "choices": [
+      "Monopoly",
+      "Magic: The Gathering",
+      "Risk",
+      "Dungeons & Dragons"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Stranger Things\", which character does Winona Ryder play?",
+    "choices": [
+      "Joyce Byers",
+      "Karen Wheeler",
+      "Nancy Wheeler",
+      "Robin Buckley"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which actress played Queen Elizabeth II in the first two seasons of \"The Crown\"?",
+    "choices": [
+      "Olivia Colman",
+      "Imelda Staunton",
+      "Claire Foy",
+      "Helen Mirren"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Downton Abbey\", which actress plays the witty Dowager Countess?",
+    "choices": [
+      "Judi Dench",
+      "Helen Mirren",
+      "Penelope Wilton",
+      "Maggie Smith"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which actor played Basil Fawlty in \"Fawlty Towers\"?",
+    "choices": [
+      "Michael Palin",
+      "Eric Idle",
+      "John Cleese",
+      "Rowan Atkinson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which comedy troupe made \"Flying Circus\" on the BBC?",
+    "choices": [
+      "The Goodies",
+      "The Young Ones",
+      "The Mighty Boosh",
+      "Monty Python"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which TV show follows Carrie Bradshaw writing about sex and dating in New York?",
+    "choices": [
+      "Gossip Girl",
+      "Sex and the City",
+      "Girls",
+      "Ally McBeal"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Gossip Girl\", who is revealed to be Gossip Girl?",
+    "choices": [
+      "Serena van der Woodsen",
+      "Chuck Bass",
+      "Dan Humphrey",
+      "Georgina Sparks"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What is the famous tagline of \"The X-Files\"?",
+    "choices": [
+      "Trust no one",
+      "They are watching",
+      "Believe the impossible",
+      "The truth is out there"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which British anthology series explores dark sides of technology?",
+    "choices": [
+      "Years and Years",
+      "Black Mirror",
+      "Inside No. 9",
+      "Electric Dreams"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Spanish Netflix series follows robbers in Salvador Dalí masks?",
+    "choices": [
+      "Élite",
+      "Narcos",
+      "Money Heist",
+      "Sky Rojo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Netflix series follows Pablo Escobar?",
+    "choices": [
+      "Ozark",
+      "Money Heist",
+      "Queen of the South",
+      "Narcos"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Netflix series stars Jason Bateman laundering money in Missouri?",
+    "choices": [
+      "Ozark",
+      "Breaking Bad",
+      "Bloodline",
+      "Bates Motel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which German Netflix series is about time travel in the town of Winden?",
+    "choices": [
+      "1899",
+      "Dark",
+      "Babylon Berlin",
+      "Barbarians"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Netflix series follows a young chess prodigy named Beth Harmon?",
+    "choices": [
+      "Unorthodox",
+      "Godless",
+      "The Queen's Gambit",
+      "Maid"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Netflix docuseries followed big-cat owner Joe Exotic?",
+    "choices": [
+      "Making a Murderer",
+      "Wild Wild Country",
+      "The Jinx",
+      "Tiger King"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Marvel series on Disney+ starred Tom Hiddleston as a god of mischief?",
+    "choices": [
+      "WandaVision",
+      "Loki",
+      "Hawkeye",
+      "Moon Knight"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Disney+ series is styled like old sitcoms and stars Wanda and Vision?",
+    "choices": [
+      "Loki",
+      "Agatha All Along",
+      "WandaVision",
+      "She-Hulk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Amazon series is about superheroes who abuse their powers?",
+    "choices": [
+      "Invincible",
+      "Gen V",
+      "Peacemaker",
+      "The Boys"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which HBO series is set at a Wild West theme park full of robots?",
+    "choices": [
+      "Westworld",
+      "Lost",
+      "Humans",
+      "Altered Carbon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which HBO comedy follows a tech startup called Pied Piper?",
+    "choices": [
+      "Halt and Catch Fire",
+      "Mr. Robot",
+      "Betas",
+      "Silicon Valley"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show follows Dexter Morgan, a forensic analyst who is secretly a serial killer?",
+    "choices": [
+      "Dexter",
+      "Hannibal",
+      "You",
+      "Mindhunter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which \"Law & Order\" series focuses on the Special Victims Unit?",
+    "choices": [
+      "Law & Order: Criminal Intent",
+      "Law & Order: SVU",
+      "Law & Order: Trial by Jury",
+      "Law & Order: LA"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What does \"NCIS\" stand for?",
+    "choices": [
+      "National Crime Investigation Squad",
+      "Naval Coastal Intelligence Service",
+      "Naval Criminal Investigative Service",
+      "National Criminal Inquiry Section"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What sound plays at the start of every \"Law & Order\" scene change?",
+    "choices": [
+      "A gavel bang",
+      "A siren",
+      "A typewriter",
+      "A \"dun dun\" chord"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which talk show host gave away cars, saying \"You get a car!\"?",
+    "choices": [
+      "Oprah Winfrey",
+      "Ellen DeGeneres",
+      "Jerry Springer",
+      "Rosie O'Donnell"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which late-night host has hosted \"The Tonight Show\" since 2014?",
+    "choices": [
+      "Jay Leno",
+      "Jimmy Fallon",
+      "Conan O'Brien",
+      "Jimmy Kimmel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which late-night host hosted \"The Tonight Show\" for 30 years before 1992?",
+    "choices": [
+      "Jay Leno",
+      "David Letterman",
+      "Johnny Carson",
+      "Jack Paar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which sketch comedy show has aired live from New York since 1975?",
+    "choices": [
+      "In Living Color",
+      "MADtv",
+      "The Kids in the Hall",
+      "Saturday Night Live"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What is SNL's famous opening line?",
+    "choices": [
+      "Live from New York, it's Saturday Night!",
+      "Good evening, America!",
+      "It's showtime!",
+      "Heeere's Johnny!"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which Jeopardy! champion won 74 games in a row in 2004?",
+    "choices": [
+      "Brad Rutter",
+      "Ken Jennings",
+      "James Holzhauer",
+      "Amy Schneider"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which longtime host of \"Jeopardy!\" died in 2020?",
+    "choices": [
+      "Pat Sajak",
+      "Bob Barker",
+      "Alex Trebek",
+      "Regis Philbin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Who hosted \"The Price Is Right\" for 35 years before Drew Carey?",
+    "choices": [
+      "Pat Sajak",
+      "Monty Hall",
+      "Alex Trebek",
+      "Bob Barker"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which game show host said \"Let's make a deal\"?",
+    "choices": [
+      "Monty Hall",
+      "Bob Barker",
+      "Richard Dawson",
+      "Howie Mandel"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which reality show has contestants racing around the world for $1 million?",
+    "choices": [
+      "Survivor",
+      "The Amazing Race",
+      "Big Brother",
+      "The Challenge"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which reality show follows housemates watched by cameras with weekly evictions?",
+    "choices": [
+      "Survivor",
+      "The Real World",
+      "Big Brother",
+      "The Bachelor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Who hosted \"Survivor\" from its first season?",
+    "choices": [
+      "Ryan Seacrest",
+      "Phil Keoghan",
+      "Julie Chen",
+      "Jeff Probst"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Who has hosted \"American Idol\" since 2002?",
+    "choices": [
+      "Ryan Seacrest",
+      "Simon Cowell",
+      "Carson Daly",
+      "Nick Cannon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which country singer won season 4 of \"American Idol\"?",
+    "choices": [
+      "Kelly Clarkson",
+      "Lauren Alaina",
+      "Carrie Underwood",
+      "Scotty McCreery"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV show's characters are stranded on a \"three-hour tour\"?",
+    "choices": [
+      "Lost",
+      "Fantasy Island",
+      "Survivor",
+      "Gilligan's Island"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which sitcom starred Lucille Ball and Desi Arnaz?",
+    "choices": [
+      "The Lucy Show",
+      "Bewitched",
+      "I Love Lucy",
+      "The Honeymooners"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV witch twitches her nose to do magic?",
+    "choices": [
+      "Sabrina",
+      "Jeannie",
+      "Phoebe in \"Charmed\"",
+      "Samantha in \"Bewitched\""
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which sitcom features a genie who lives in a bottle?",
+    "choices": [
+      "I Dream of Jeannie",
+      "Bewitched",
+      "Mork & Mindy",
+      "My Favorite Martian"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which alien from the planet Ork said \"Nanu nanu\"?",
+    "choices": [
+      "ALF",
+      "Mork",
+      "Gordon Shumway",
+      "Uncle Martin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which furry alien sitcom character loved to eat cats?",
+    "choices": [
+      "Mork",
+      "Gizmo",
+      "ALF",
+      "Chewbacca"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What was the name of the orange car in \"The Dukes of Hazzard\"?",
+    "choices": [
+      "The General Lee",
+      "KITT",
+      "Eleanor",
+      "Bandit"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which 1980s TV team was led by Hannibal and included B.A. Baracus?",
+    "choices": [
+      "MacGyver",
+      "The A-Team",
+      "Magnum, P.I.",
+      "Airwolf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV hero could solve any problem with a Swiss Army knife and duct tape?",
+    "choices": [
+      "Magnum",
+      "Rockford",
+      "MacGyver",
+      "Columbo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Friends\", which Central Perk worker is secretly in love with Rachel?",
+    "choices": [
+      "Gunther",
+      "Mike",
+      "Richard",
+      "Paolo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Friends\", what is the name of Ross's second wife, whose name he says wrong at the altar?",
+    "choices": [
+      "Carol",
+      "Emily",
+      "Rachel",
+      "Julie"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Friends\", what is the name of Ross's first wife?",
+    "choices": [
+      "Emily",
+      "Susan",
+      "Carol",
+      "Mona"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Office\", what is the name of Angela's cat that Dwight kills?",
+    "choices": [
+      "Bandit",
+      "Princess Lady",
+      "Garbage",
+      "Sprinkles"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Office\", what is the name of the paper company Michael starts?",
+    "choices": [
+      "Michael Scott Paper Company",
+      "Scranton Paper Co.",
+      "Dunder Scott",
+      "Prestige Paper"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Office\", what is the name of Dwight's cousin who lives on the farm?",
+    "choices": [
+      "Zeke",
+      "Mose",
+      "Jeb",
+      "Rolf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Breaking Bad\", what is the name of the RV Walt and Jesse cook in?",
+    "choices": [
+      "The Pink Pony",
+      "The Blue Bus",
+      "The Krystal Ship",
+      "The Mobile Lab"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Breaking Bad\", what does Walt famously tell Skyler: \"I am the one who ___\"?",
+    "choices": [
+      "Knocks",
+      "Cooks",
+      "Wins",
+      "Decides"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Game of Thrones\", what does Hodor's name come from?",
+    "choices": [
+      "\"Hold the horse\"",
+      "\"Help the boy\"",
+      "\"Hide the door\"",
+      "\"Hold the door\""
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Game of Thrones\", what is the name of Daenerys's largest dragon?",
+    "choices": [
+      "Drogon",
+      "Rhaegal",
+      "Viserion",
+      "Balerion"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Seinfeld\", what is the fake company George pretends to work for?",
+    "choices": [
+      "Kramerica Industries",
+      "Vandelay Industries",
+      "Pendant Publishing",
+      "J. Peterman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"Seinfeld\", what is the name of the coffee shop where the friends meet?",
+    "choices": [
+      "Central Perk",
+      "MacLaren's",
+      "Monk's Café",
+      "Reggie's"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "In \"The Wire\", what is the name of the stick-up man who robs drug dealers?",
+    "choices": [
+      "Omar Little",
+      "Stringer Bell",
+      "Avon Barksdale",
+      "Marlo Stanfield"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which \"Twin Peaks\" FBI agent loves \"a damn fine cup of coffee\"?",
+    "choices": [
+      "Fox Mulder",
+      "Dale Cooper",
+      "Harry Truman",
+      "Albert Rosenfield"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Doctor Who\", what species is the Doctor?",
+    "choices": [
+      "Dalek",
+      "Human",
+      "Sontaran",
+      "Time Lord"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who became the first woman to play the Doctor, in 2017?",
+    "choices": [
+      "Karen Gillan",
+      "Jodie Whittaker",
+      "Billie Piper",
+      "Michelle Gomez"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "In \"Star Trek: The Next Generation\", what is Captain Picard's famous command?",
+    "choices": [
+      "\"Beam me up\"",
+      "\"Engage the shields\"",
+      "\"Make it so\"",
+      "\"Fire at will\""
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "What was the registry number of Captain Kirk's USS Enterprise?",
+    "choices": [
+      "NX-01",
+      "NCC-74656",
+      "NCC-1764",
+      "NCC-1701"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which TV show's final episode in 1983 was watched by over 100 million Americans?",
+    "choices": [
+      "M*A*S*H",
+      "Cheers",
+      "Seinfeld",
+      "Dallas"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV cliffhanger in 1980 asked \"Who shot J.R.?\"",
+    "choices": [
+      "Dynasty",
+      "Dallas",
+      "Falcon Crest",
+      "Knots Landing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV channel launched in 1981 with music videos?",
+    "choices": [
+      "VH1",
+      "BET",
+      "CMT",
+      "MTV"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which network originally aired \"Friends\"?",
+    "choices": [
+      "NBC",
+      "CBS",
+      "ABC",
+      "Fox"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which network airs \"Saturday Night Live\"?",
+    "choices": [
+      "CBS",
+      "NBC",
+      "ABC",
+      "Fox"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV network airs \"The Simpsons\"?",
+    "choices": [
+      "NBC",
+      "CBS",
+      "Fox",
+      "ABC"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which award is the top honor for American TV?",
+    "choices": [
+      "The Oscar",
+      "The Tony",
+      "The Golden Globe",
+      "The Emmy Award"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which show holds the record for most Emmys won by a drama series?",
+    "choices": [
+      "Game of Thrones",
+      "Frasier",
+      "The West Wing",
+      "The Simpsons"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which \"Seinfeld\" co-creator also created \"Curb Your Enthusiasm\"?",
+    "choices": [
+      "Jerry Seinfeld",
+      "Larry David",
+      "Jason Alexander",
+      "Michael Richards"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who created \"Breaking Bad\"?",
+    "choices": [
+      "Peter Gould",
+      "David Chase",
+      "Vince Gilligan",
+      "Matthew Weiner"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who created \"The Sopranos\"?",
+    "choices": [
+      "David Simon",
+      "Vince Gilligan",
+      "Matthew Weiner",
+      "David Chase"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who created \"The Wire\"?",
+    "choices": [
+      "David Simon",
+      "David Chase",
+      "David Milch",
+      "Aaron Sorkin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who created \"The West Wing\"?",
+    "choices": [
+      "David E. Kelley",
+      "Aaron Sorkin",
+      "Shonda Rhimes",
+      "Dick Wolf"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which TV producer created \"Grey's Anatomy\" and \"Scandal\"?",
+    "choices": [
+      "Dick Wolf",
+      "Ryan Murphy",
+      "Shonda Rhimes",
+      "Greg Berlanti"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Who created \"Stranger Things\"?",
+    "choices": [
+      "J.J. Abrams",
+      "Steven Spielberg",
+      "Noah Hawley",
+      "The Duffer Brothers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which TV writer created \"Buffy the Vampire Slayer\"?",
+    "choices": [
+      "Joss Whedon",
+      "J.J. Abrams",
+      "Kevin Williamson",
+      "Chris Carter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which actress played Buffy Summers?",
+    "choices": [
+      "Alyson Hannigan",
+      "Sarah Michelle Gellar",
+      "Charisma Carpenter",
+      "Eliza Dushku"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV show follows Clark Kent's teen years in Kansas?",
+    "choices": [
+      "Lois & Clark",
+      "Superman & Lois",
+      "Krypton",
+      "Smallville"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which actor played Jack Bauer in \"24\"?",
+    "choices": [
+      "Kiefer Sutherland",
+      "Kevin Bacon",
+      "Dennis Haysbert",
+      "Carlos Bernard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "What was the gimmick of the show \"24\"?",
+    "choices": [
+      "It had 24 main characters",
+      "Each season covered one day in real time",
+      "Each episode lasted 24 minutes",
+      "It was filmed in 24 countries"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which British singing show launched One Direction?",
+    "choices": [
+      "Britain's Got Talent",
+      "The X Factor",
+      "Pop Idol",
+      "The Voice UK"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "What famous line ends Survivor's tribal councils for the voted-out player?",
+    "choices": [
+      "\"The tribe has spoken\"",
+      "\"You're fired\"",
+      "\"Pack your knives\"",
+      "\"You are the weakest link\""
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which show's host says \"You're fired!\"?",
+    "choices": [
+      "Shark Tank",
+      "The Apprentice",
+      "Hell's Kitchen",
+      "The Weakest Link"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "easy",
+    "prompt": "Which dating show hands out roses each week?",
+    "choices": [
+      "The Bachelor",
+      "Love Island",
+      "Love Is Blind",
+      "Too Hot to Handle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which late-night host ran \"Carpool Karaoke\"?",
+    "choices": [
+      "Jimmy Fallon",
+      "Jimmy Kimmel",
+      "Seth Meyers",
+      "James Corden"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which late-night host is famous for \"Mean Tweets\" segments?",
+    "choices": [
+      "Jimmy Kimmel",
+      "Jimmy Fallon",
+      "Conan O'Brien",
+      "James Corden"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV host hosted \"The Tonight Show\" from 1992 to 2009 and 2010 to 2014?",
+    "choices": [
+      "David Letterman",
+      "Jay Leno",
+      "Conan O'Brien",
+      "Johnny Carson"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Whom did Kim Kardashian marry in 2014?",
+    "choices": [
+      "Kris Humphries",
+      "Pete Davidson",
+      "Reggie Bush",
+      "Kanye West"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which socialite starred in \"The Simple Life\" with Nicole Richie?",
+    "choices": [
+      "Paris Hilton",
+      "Lindsay Lohan",
+      "Kim Kardashian",
+      "Nicky Hilton"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which MTV show followed teens in Orange County, including Lauren Conrad?",
+    "choices": [
+      "The Hills",
+      "Laguna Beach",
+      "Jersey Shore",
+      "My Super Sweet 16"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which show features the \"Fab Five\" giving makeovers?",
+    "choices": [
+      "What Not to Wear",
+      "Extreme Makeover",
+      "Say Yes to the Dress",
+      "Queer Eye"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which supermodel hosted \"America's Next Top Model\"?",
+    "choices": [
+      "Tyra Banks",
+      "Heidi Klum",
+      "Naomi Campbell",
+      "Gisele Bundchen"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which supermodel hosted \"Project Runway\" with the line \"One day you're in, the next you're out\"?",
+    "choices": [
+      "Tyra Banks",
+      "Heidi Klum",
+      "Kate Moss",
+      "Cindy Crawford"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which reality show has a \"Diary Room\" where houseguests confess?",
+    "choices": [
+      "Survivor",
+      "Big Brother",
+      "The Real World",
+      "Love Island"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which TV dating show sends singles to a villa and has \"recoupling\"?",
+    "choices": [
+      "The Bachelor",
+      "Too Hot to Handle",
+      "Love Island",
+      "Temptation Island"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which woman was Joe Exotic's rival in \"Tiger King\"?",
+    "choices": [
+      "Carole Baskin",
+      "Nicole Baskin",
+      "Rachel Lowe",
+      "Kelci Saffery"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which SNL digital short about Chronicles of Narnia went viral in 2005?",
+    "choices": [
+      "Dick in a Box",
+      "I'm on a Boat",
+      "Jizz in My Pants",
+      "Lazy Sunday"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which comedy trio made SNL Digital Shorts?",
+    "choices": [
+      "The Lonely Island",
+      "Broken Lizard",
+      "The Kids in the Hall",
+      "Upright Citizens Brigade"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which early-2000s MTV reality hit followed Jessica Simpson's marriage to Nick Lachey?",
+    "choices": [
+      "The Simple Life",
+      "Newlyweds",
+      "Til Death Do Us Part",
+      "Being Bobby Brown"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which MTV show featured rich teens planning lavish birthdays?",
+    "choices": [
+      "Cribs",
+      "Pimp My Ride",
+      "My Super Sweet 16",
+      "Next"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "medium",
+    "prompt": "Which MTV show had Xzibit fixing up cars?",
+    "choices": [
+      "Overhaulin'",
+      "Cribs",
+      "Rides",
+      "Pimp My Ride"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which reality show began in 1992 with \"This is the true story of seven strangers\"?",
+    "choices": [
+      "Road Rules",
+      "The Real World",
+      "Big Brother",
+      "Survivor"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "What was the name of the first \"Survivor\" winner in 2000?",
+    "choices": [
+      "Rob Mariano",
+      "Kelly Wiglesworth",
+      "Richard Hatch",
+      "Tina Wesson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "TV",
+    "difficulty": "hard",
+    "prompt": "Which \"Idol\" judge was known for saying \"dawg\"?",
+    "choices": [
+      "Randy Jackson",
+      "Simon Cowell",
+      "Keith Urban",
+      "Lionel Richie"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  }
+]
