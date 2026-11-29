@@ -84,4 +84,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-29 | #38 | Holidays (round 2) | 99 written, 92 kept | 366 |
 | 2026-11-29 | #38 | Human Body (round 2) | 97 written, 90 kept | 399 |
 | 2026-11-29 | #38 | Words (round 2) | 88 written, 85 kept | 397 |
-| 2026-11-29 | #38 | Brands (round 2) | 49 (9/21/19), unreviewed | 382 |
+| 2026-11-29 | #38 | Brands (round 2) | 49 written, 41 kept | 374 |
