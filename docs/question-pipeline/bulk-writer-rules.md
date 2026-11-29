@@ -89,3 +89,4 @@ categories that already have lots of hard questions get new easy and medium only
 | 2026-11-29 | #38 | Mythology (round 2) | 45 written, 31 kept | 369 |
 | 2026-11-29 | #38 | Space (round 2) | 29 written, 16 kept | 357 |
 | 2026-11-29 | #38 | Food (round 2) | 67 written, 55 kept | 414 |
+| 2026-11-29 | #38 | Vehicles (round 2) | 52, unreviewed | 405 |
