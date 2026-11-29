@@ -1,73 +1,1346 @@
 [
-{"category": "General", "difficulty": "easy", "prompt": "What is frozen water called?", "choices": ["Steam", "Frost", "Ice", "Dew"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many months have 31 days?", "choices": ["Seven", "Six", "Five", "Eight"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many cents are in a U.S. quarter?", "choices": ["25", "10", "50", "20"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many cents are in a U.S. dime?", "choices": ["5", "10", "25", "1"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What is half of 100?", "choices": ["50", "25", "40", "60"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What is 7 times 8?", "choices": ["54", "56", "58", "64"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which animal says \"moo\"?", "choices": ["Sheep", "Cow", "Goat", "Pig"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What are the three primary colors of paint?", "choices": ["Red, green and blue", "Red, yellow and blue", "Blue, green and yellow", "Red, orange and purple"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which tool is used to cut paper?", "choices": ["Hammer", "Wrench", "Screwdriver", "Scissors"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What do you use to tell time on your wrist?", "choices": ["Watch", "Compass", "Ruler", "Thermometer"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many players are on a basketball team on the court?", "choices": ["Six", "Seven", "Four", "Five"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What is the name of the toy brick from Denmark?", "choices": ["LEGO", "K'NEX", "Mega Bloks", "Lincoln Logs"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which board game has properties like Boardwalk and Park Place?", "choices": ["Clue", "Monopoly", "Life", "Risk"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which word game scores points for letter tiles on a board?", "choices": ["Boggle", "Bananagrams", "Scrabble", "Wordle"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which flower is famous for being red and given on Valentine's Day?", "choices": ["Rose", "Tulip", "Daisy", "Lily"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What do you call a house made of ice blocks?", "choices": ["Hut", "Igloo", "Tepee", "Cabin"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What is 10 squared?", "choices": ["20", "100", "1,000", "110"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which is heavier, a kilogram of feathers or a kilogram of bricks?", "choices": ["Bricks", "Feathers", "They weigh the same", "It depends on the air"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which country is famous for the Eiffel Tower?", "choices": ["Italy", "Spain", "Germany", "France"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "How many seconds are in an hour?", "choices": ["360", "3,600", "6,000", "1,200"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many days are in a non-leap year's February?", "choices": ["29", "30", "28", "27"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the Roman numeral for 1,000?", "choices": ["D", "M", "C", "K"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "How many sides does a dodecagon have?", "choices": ["10", "12", "11", "20"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many degrees are in a right angle?", "choices": ["45", "180", "90", "100"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many years are in a decade?", "choices": ["100", "10", "5", "12"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What anniversary is celebrated after 50 years of marriage?", "choices": ["Silver", "Diamond", "Golden", "Ruby"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What anniversary is celebrated after 25 years of marriage?", "choices": ["Gold", "Pearl", "Crystal", "Silver"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which gemstone is the birthstone for May?", "choices": ["Pearl", "Emerald", "Opal", "Topaz"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the zodiac sign for someone born on January 1?", "choices": ["Aquarius", "Sagittarius", "Capricorn", "Pisces"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "How many signs are in the Western zodiac?", "choices": ["10", "12", "13", "14"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "In which card game do you try to reach 21 without going over?", "choices": ["Blackjack", "Poker", "Rummy", "Go Fish"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "How many suits are in a standard deck of cards?", "choices": ["Three", "Five", "Four", "Six"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "Which playing card is nicknamed the \"suicide king\"?", "choices": ["King of Spades", "King of Clubs", "King of Diamonds", "King of Hearts"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the highest-ranking hand in poker?", "choices": ["Royal flush", "Four of a kind", "Straight flush", "Full house"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "How many pieces does each player start with in chess?", "choices": ["12", "16", "18", "20"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What does \"RSVP\" ask you to do?", "choices": ["Reply to an invitation", "Bring a gift", "Dress formally", "Arrive early"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What does \"SOS\" signal?", "choices": ["All clear", "Arrived safely", "Ship sinking slowly", "Distress, need help"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What does a barista make?", "choices": ["Cocktails", "Bread", "Coffee drinks", "Pizza"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the study of earthquakes called?", "choices": ["Geology", "Meteorology", "Volcanology", "Seismology"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is a word formed by rearranging another word's letters?", "choices": ["Palindrome", "Anagram", "Synonym", "Pun"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the freezing point of water in Fahrenheit?", "choices": ["0°F", "32°F", "10°F", "40°F"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "What is the name of the galaxy we live in?", "choices": ["Milky Way", "Andromeda", "Whirlpool", "Sombrero"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which country invented paper?", "choices": ["China", "Egypt", "Greece", "India"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "easy", "prompt": "Which puzzle cube was invented by a Hungarian professor in 1974?", "choices": ["Rubik's Cube", "Megaminx", "Soma Cube", "Pyraminx"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "Which famous clock tower's bell is called Big Ben?", "choices": ["Tower of London", "Elizabeth Tower", "Victoria Tower", "Westminster Abbey"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the tallest building in the world as of 2025?", "choices": ["Shanghai Tower", "One World Trade Center", "Burj Khalifa", "Taipei 101"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which ocean liner's sinking inspired a 1997 film?", "choices": ["Lusitania", "Titanic", "Andrea Doria", "Britannic"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the only number that is spelled with its letters in alphabetical order in English?", "choices": ["Forty", "Eight", "Six", "Thirty"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the smallest perfect number?", "choices": ["1", "6", "12", "28"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the sum of all numbers on a roulette wheel?", "choices": ["720", "600", "666", "500"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "How many dimples does a regulation golf ball typically have, roughly?", "choices": ["50 to 100", "1,000 to 1,200", "150 to 200", "300 to 500"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "How many tiles are in a standard English Scrabble set?", "choices": ["98", "104", "100", "120"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the dot over a lowercase \"i\" or \"j\" called?", "choices": ["Serif", "Umlaut", "Tittle", "Kern"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the symbol \"&\" called?", "choices": ["Asterisk", "Octothorpe", "Pilcrow", "Ampersand"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the symbol \"#\" sometimes called besides hashtag?", "choices": ["Octothorpe", "Ampersand", "Caret", "Pilcrow"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the plastic tip on the end of a shoelace called?", "choices": ["Ferrule", "Aglet", "Grommet", "Eyelet"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the indentation between your nose and upper lip called?", "choices": ["Glabella", "Columella", "Philtrum", "Septum"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the space between your eyebrows called?", "choices": ["Philtrum", "Tragus", "Nasion", "Glabella"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the fear of long words, ironically named, called?", "choices": ["Hippopotomonstrosesquippedaliophobia", "Logophobia", "Verbophobia", "Sesquipedalophobia"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which is the only U.S. state with a one-syllable name?", "choices": ["Utah", "Maine", "Ohio", "Iowa"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "Which country's flag is the only one with a map of the country on it, besides Kosovo?", "choices": ["Malta", "Israel", "Cyprus", "Lebanon"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What was the first item ever sold on eBay?", "choices": ["A Beanie Baby", "A used car", "A signed baseball", "A broken laser pointer"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What was the first product scanned with a barcode in 1974?", "choices": ["Wrigley's chewing gum", "Coca-Cola", "Campbell's soup", "Kellogg's cereal"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What does the \"Q\" in \"Q-tips\" stand for?", "choices": ["Quick", "Quiet", "Queen", "Quality"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the most spoken language in the world counting all speakers?", "choices": ["Mandarin Chinese", "Hindi", "English", "Spanish"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "How long is an elephant's pregnancy, roughly?", "choices": ["12 months", "9 months", "18 months", "22 months"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "What is the tallest grass species, which can grow over 30 meters?", "choices": ["Bamboo", "Sugarcane", "Pampas grass", "Elephant grass"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "What is the most-visited museum in the world, usually?", "choices": ["The British Museum", "The Louvre", "The Met", "The Vatican Museums"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "hard", "prompt": "Which country consumes the most coffee per person?", "choices": ["United States", "Italy", "Finland", "Brazil"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which country produces the most coffee?", "choices": ["Colombia", "Vietnam", "Ethiopia", "Brazil"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "General", "difficulty": "medium", "prompt": "Which nut is used to make marzipan?", "choices": ["Almond", "Walnut", "Cashew", "Pistachio"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true}
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is frozen water called?",
+    "choices": [
+      "Steam",
+      "Frost",
+      "Ice",
+      "Dew"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many months have 31 days?",
+    "choices": [
+      "Seven",
+      "Six",
+      "Five",
+      "Eight"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many cents are in a U.S. quarter?",
+    "choices": [
+      "25",
+      "10",
+      "50",
+      "20"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many cents are in a U.S. dime?",
+    "choices": [
+      "5",
+      "10",
+      "25",
+      "1"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is half of 100?",
+    "choices": [
+      "50",
+      "25",
+      "40",
+      "60"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is 7 times 8?",
+    "choices": [
+      "54",
+      "56",
+      "58",
+      "64"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which animal says \"moo\"?",
+    "choices": [
+      "Sheep",
+      "Cow",
+      "Goat",
+      "Pig"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What are the three primary colors of paint?",
+    "choices": [
+      "Red, green and blue",
+      "Red, yellow and blue",
+      "Blue, green and yellow",
+      "Red, orange and purple"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which tool is used to cut paper?",
+    "choices": [
+      "Hammer",
+      "Wrench",
+      "Screwdriver",
+      "Scissors"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What do you use to tell time on your wrist?",
+    "choices": [
+      "Watch",
+      "Compass",
+      "Ruler",
+      "Thermometer"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many players are on a basketball team on the court?",
+    "choices": [
+      "Six",
+      "Seven",
+      "Four",
+      "Five"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is the name of the toy brick from Denmark?",
+    "choices": [
+      "LEGO",
+      "K'NEX",
+      "Mega Bloks",
+      "Lincoln Logs"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which board game has properties like Boardwalk and Park Place?",
+    "choices": [
+      "Clue",
+      "Monopoly",
+      "Life",
+      "Risk"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which word game scores points for letter tiles on a board?",
+    "choices": [
+      "Boggle",
+      "Bananagrams",
+      "Scrabble",
+      "Wordle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which flower is famous for being red and given on Valentine's Day?",
+    "choices": [
+      "Rose",
+      "Tulip",
+      "Daisy",
+      "Lily"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What do you call a house made of ice blocks?",
+    "choices": [
+      "Hut",
+      "Igloo",
+      "Tepee",
+      "Cabin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is 10 squared?",
+    "choices": [
+      "20",
+      "100",
+      "1,000",
+      "110"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which is heavier, a kilogram of feathers or a kilogram of bricks?",
+    "choices": [
+      "Bricks",
+      "Feathers",
+      "They weigh the same",
+      "It depends on the air"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which country is famous for the Eiffel Tower?",
+    "choices": [
+      "Italy",
+      "Spain",
+      "Germany",
+      "France"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "How many seconds are in an hour?",
+    "choices": [
+      "360",
+      "3,600",
+      "6,000",
+      "1,200"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many days are in a non-leap year's February?",
+    "choices": [
+      "29",
+      "30",
+      "28",
+      "27"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the Roman numeral for 1,000?",
+    "choices": [
+      "D",
+      "M",
+      "C",
+      "K"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "How many sides does a dodecagon have?",
+    "choices": [
+      "10",
+      "12",
+      "11",
+      "20"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many degrees are in a right angle?",
+    "choices": [
+      "45",
+      "180",
+      "90",
+      "100"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many years are in a decade?",
+    "choices": [
+      "100",
+      "10",
+      "5",
+      "12"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What anniversary is celebrated after 50 years of marriage?",
+    "choices": [
+      "Silver",
+      "Diamond",
+      "Golden",
+      "Ruby"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What anniversary is celebrated after 25 years of marriage?",
+    "choices": [
+      "Gold",
+      "Pearl",
+      "Crystal",
+      "Silver"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which gemstone is the birthstone for May?",
+    "choices": [
+      "Pearl",
+      "Emerald",
+      "Opal",
+      "Topaz"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the zodiac sign for someone born on January 1?",
+    "choices": [
+      "Aquarius",
+      "Sagittarius",
+      "Capricorn",
+      "Pisces"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "How many signs are in the Western zodiac?",
+    "choices": [
+      "10",
+      "12",
+      "13",
+      "14"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "In which card game do you try to reach 21 without going over?",
+    "choices": [
+      "Blackjack",
+      "Poker",
+      "Rummy",
+      "Go Fish"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "How many suits are in a standard deck of cards?",
+    "choices": [
+      "Three",
+      "Five",
+      "Four",
+      "Six"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which playing card is nicknamed the \"suicide king\"?",
+    "choices": [
+      "King of Spades",
+      "King of Clubs",
+      "King of Diamonds",
+      "King of Hearts"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the highest-ranking hand in poker?",
+    "choices": [
+      "Royal flush",
+      "Four of a kind",
+      "Straight flush",
+      "Full house"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "How many pieces does each player start with in chess?",
+    "choices": [
+      "12",
+      "16",
+      "18",
+      "20"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What does \"RSVP\" ask you to do?",
+    "choices": [
+      "Reply to an invitation",
+      "Bring a gift",
+      "Dress formally",
+      "Arrive early"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What does \"SOS\" signal?",
+    "choices": [
+      "All clear",
+      "Arrived safely",
+      "Ship sinking slowly",
+      "Distress, need help"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What does a barista make?",
+    "choices": [
+      "Cocktails",
+      "Bread",
+      "Coffee drinks",
+      "Pizza"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the study of earthquakes called?",
+    "choices": [
+      "Geology",
+      "Meteorology",
+      "Volcanology",
+      "Seismology"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is a word formed by rearranging another word's letters?",
+    "choices": [
+      "Palindrome",
+      "Anagram",
+      "Synonym",
+      "Pun"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the freezing point of water in Fahrenheit?",
+    "choices": [
+      "0°F",
+      "32°F",
+      "10°F",
+      "40°F"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is the name of the galaxy we live in?",
+    "choices": [
+      "Milky Way",
+      "Andromeda",
+      "Whirlpool",
+      "Sombrero"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which country invented paper?",
+    "choices": [
+      "China",
+      "Egypt",
+      "Greece",
+      "India"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which puzzle cube was invented by a Hungarian professor in 1974?",
+    "choices": [
+      "Rubik's Cube",
+      "Megaminx",
+      "Soma Cube",
+      "Pyraminx"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which famous clock tower's bell is called Big Ben?",
+    "choices": [
+      "Tower of London",
+      "Elizabeth Tower",
+      "Victoria Tower",
+      "Westminster Abbey"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the tallest building in the world as of 2025?",
+    "choices": [
+      "Shanghai Tower",
+      "One World Trade Center",
+      "Burj Khalifa",
+      "Taipei 101"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which ocean liner's sinking inspired a 1997 film?",
+    "choices": [
+      "Lusitania",
+      "Titanic",
+      "Andrea Doria",
+      "Britannic"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the only number that is spelled with its letters in alphabetical order in English?",
+    "choices": [
+      "Forty",
+      "Eight",
+      "Six",
+      "Thirty"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the smallest perfect number?",
+    "choices": [
+      "1",
+      "6",
+      "12",
+      "28"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the sum of all numbers on a roulette wheel?",
+    "choices": [
+      "720",
+      "600",
+      "666",
+      "500"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "How many dimples does a regulation golf ball typically have, roughly?",
+    "choices": [
+      "50 to 100",
+      "1,000 to 1,200",
+      "150 to 200",
+      "300 to 500"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "How many tiles are in a standard English Scrabble set?",
+    "choices": [
+      "98",
+      "104",
+      "100",
+      "120"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the dot over a lowercase \"i\" or \"j\" called?",
+    "choices": [
+      "Serif",
+      "Umlaut",
+      "Tittle",
+      "Kern"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the symbol \"&\" called?",
+    "choices": [
+      "Asterisk",
+      "Octothorpe",
+      "Pilcrow",
+      "Ampersand"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the symbol \"#\" sometimes called besides hashtag?",
+    "choices": [
+      "Octothorpe",
+      "Ampersand",
+      "Caret",
+      "Pilcrow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the plastic tip on the end of a shoelace called?",
+    "choices": [
+      "Ferrule",
+      "Aglet",
+      "Grommet",
+      "Eyelet"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the indentation between your nose and upper lip called?",
+    "choices": [
+      "Glabella",
+      "Columella",
+      "Philtrum",
+      "Septum"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the space between your eyebrows called?",
+    "choices": [
+      "Philtrum",
+      "Tragus",
+      "Nasion",
+      "Glabella"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the fear of long words, ironically named, called?",
+    "choices": [
+      "Hippopotomonstrosesquippedaliophobia",
+      "Logophobia",
+      "Verbophobia",
+      "Sesquipedalophobia"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which is the only U.S. state with a one-syllable name?",
+    "choices": [
+      "Utah",
+      "Maine",
+      "Ohio",
+      "Iowa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which country's flag is the only one with a map of the country on it, besides Kosovo?",
+    "choices": [
+      "Malta",
+      "Israel",
+      "Cyprus",
+      "Lebanon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What was the first item ever sold on eBay?",
+    "choices": [
+      "A Beanie Baby",
+      "A used car",
+      "A signed baseball",
+      "A broken laser pointer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What was the first product scanned with a barcode in 1974?",
+    "choices": [
+      "Wrigley's chewing gum",
+      "Coca-Cola",
+      "Campbell's soup",
+      "Kellogg's cereal"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What does the \"Q\" in \"Q-tips\" stand for?",
+    "choices": [
+      "Quick",
+      "Quiet",
+      "Queen",
+      "Quality"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the most spoken language in the world counting all speakers?",
+    "choices": [
+      "Mandarin Chinese",
+      "Hindi",
+      "English",
+      "Spanish"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "How long is an elephant's pregnancy, roughly?",
+    "choices": [
+      "12 months",
+      "9 months",
+      "18 months",
+      "22 months"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "What is the tallest grass species, which can grow over 30 meters?",
+    "choices": [
+      "Bamboo",
+      "Sugarcane",
+      "Pampas grass",
+      "Elephant grass"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the most-visited museum in the world, usually?",
+    "choices": [
+      "The British Museum",
+      "The Louvre",
+      "The Met",
+      "The Vatican Museums"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which country consumes the most coffee per person?",
+    "choices": [
+      "United States",
+      "Italy",
+      "Finland",
+      "Brazil"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which country produces the most coffee?",
+    "choices": [
+      "Colombia",
+      "Vietnam",
+      "Ethiopia",
+      "Brazil"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which nut is used to make marzipan?",
+    "choices": [
+      "Almond",
+      "Walnut",
+      "Cashew",
+      "Pistachio"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which 2016 trend had people freeze in place while a camera moved around them?",
+    "choices": [
+      "Mannequin Challenge",
+      "Planking",
+      "Ice Bucket Challenge",
+      "Bottle Flip"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which dance by a Fortnite emote went viral, done by swinging arms side to side?",
+    "choices": [
+      "The Dab",
+      "The Floss",
+      "The Whip",
+      "The Nae Nae"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which video-sharing app was famous for 6-second loops before shutting down?",
+    "choices": [
+      "Vine",
+      "Snapchat",
+      "Musical.ly",
+      "Periscope"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which app was merged into TikTok in 2018?",
+    "choices": [
+      "Vine",
+      "Musical.ly",
+      "Dubsmash",
+      "Triller"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which pixel cat with a Pop-Tart body flies leaving a rainbow?",
+    "choices": [
+      "Grumpy Cat",
+      "Keyboard Cat",
+      "Nyan Cat",
+      "Longcat"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Shiba Inu meme dog with \"much wow\" captions?",
+    "choices": [
+      "Kabosu Pup",
+      "Cheems",
+      "Shibe Max",
+      "Doge"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What is \"rickrolling\"?",
+    "choices": [
+      "Tricking someone into clicking Rick Astley's song",
+      "Rolling down a hill",
+      "Pranking with fake money",
+      "Singing at karaoke"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which award show honors music?",
+    "choices": [
+      "Grammy Awards",
+      "Emmy Awards",
+      "Tony Awards",
+      "Oscars"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which award show honors television?",
+    "choices": [
+      "Grammy Awards",
+      "Emmy Awards",
+      "Tony Awards",
+      "Oscars"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which award show honors Broadway theater?",
+    "choices": [
+      "Emmy Awards",
+      "Grammy Awards",
+      "Tony Awards",
+      "Oscars"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "What do you call the four awards Emmy, Grammy, Oscar and Tony won by one person?",
+    "choices": [
+      "Grand Slam",
+      "Triple Crown",
+      "Fab Four",
+      "EGOT"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "easy",
+    "prompt": "Which fashion event at the Metropolitan Museum is held on the first Monday in May?",
+    "choices": [
+      "Met Gala",
+      "Paris Fashion Week",
+      "Vanity Fair Party",
+      "Cannes Gala"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which Swedish YouTuber was the most-subscribed creator for years?",
+    "choices": [
+      "Jacksepticeye",
+      "PewDiePie",
+      "Markiplier",
+      "Ninja"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "What is the real name of the Fortnite streamer known as Ninja?",
+    "choices": [
+      "Ben Lupo",
+      "Félix Kjellberg",
+      "Tyler Blevins",
+      "Imane Anys"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which magazine names a \"Person of the Year\"?",
+    "choices": [
+      "People",
+      "Time",
+      "Newsweek",
+      "Forbes"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which magazine names the \"Sexiest Man Alive\"?",
+    "choices": [
+      "Time",
+      "GQ",
+      "People",
+      "Esquire"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which magazine is famous for its yearly \"rich list\" of billionaires?",
+    "choices": [
+      "Fortune",
+      "The Economist",
+      "Time",
+      "Forbes"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which royal married Meghan Markle in 2018?",
+    "choices": [
+      "Prince William",
+      "Prince Harry",
+      "Prince Andrew",
+      "Prince Edward"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which royal couple married in 2011 in a widely watched wedding?",
+    "choices": [
+      "Prince Harry and Meghan Markle",
+      "Charles and Camilla",
+      "Prince William and Kate Middleton",
+      "Edward and Sophie"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "In what year was the \"Charlie Bit My Finger\" video posted?",
+    "choices": [
+      "2004",
+      "2010",
+      "2007",
+      "2012"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which 2010 interview clip featured Antoine Dodson's \"Hide yo kids\"?",
+    "choices": [
+      "Double Rainbow",
+      "David After Dentist",
+      "Chocolate Rain",
+      "Bed Intruder"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which YouTube video of a man seeing two arcs in the sky went viral in 2010?",
+    "choices": [
+      "Bed Intruder",
+      "Double Rainbow",
+      "Sneezing Panda",
+      "Evolution of Dance"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which video by Judson Laipply was once YouTube's most viewed?",
+    "choices": [
+      "Charlie Bit My Finger",
+      "Lazy Sunday",
+      "Evolution of Dance",
+      "Leave Britney Alone"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "hard",
+    "prompt": "Which Twitch streamer set records with \"Subathons,\" including in 2021?",
+    "choices": [
+      "Ninja",
+      "Pokimane",
+      "Ludwig",
+      "Shroud"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "General",
+    "difficulty": "medium",
+    "prompt": "Which reality TV star launched \"SKIMS\" shapewear?",
+    "choices": [
+      "Kim Kardashian",
+      "Kylie Jenner",
+      "Khloé Kardashian",
+      "Kendall Jenner"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  }
 ]
