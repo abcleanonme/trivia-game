@@ -1,246 +1,4454 @@
 [
-{"category": "Comics", "difficulty": "easy", "prompt": "What is Wonder Woman's secret identity?", "choices": ["Diana Prince", "Diana Ross", "Lois Lane", "Selina Kyle"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is Superman's Kryptonian birth name?", "choices": ["Jor-El", "Kal-El", "Zod", "Kara Zor-El"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "In which small town did Clark Kent grow up?", "choices": ["Metropolis", "Gotham", "Smallville", "Riverdale"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Superman's arctic hideout?", "choices": ["Batcave", "Hall of Justice", "Watchtower", "Fortress of Solitude"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Batman's secret underground base?", "choices": ["The Batcave", "The Bat-Bunker", "The Fortress", "The Lair"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What does the police shine into the sky to call Batman?", "choices": ["A spotlight shaped like a star", "A red flare", "The Bat-Signal", "A bat-shaped balloon"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Batman villain is obsessed with riddles and question marks?", "choices": ["The Joker", "The Penguin", "Two-Face", "The Riddler"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Batman villain has a split, half-scarred face and flips a coin?", "choices": ["Two-Face", "The Riddler", "Bane", "Scarecrow"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Batman villain is a waddling crime boss with an umbrella and top hat?", "choices": ["The Riddler", "The Penguin", "Mr. Freeze", "Hush"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Batman villain is a cat burglar who is also sometimes his love interest?", "choices": ["Poison Ivy", "Harley Quinn", "Catwoman", "Talia al Ghul"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Catwoman's real name?", "choices": ["Harleen Quinzel", "Pamela Isley", "Talia al Ghul", "Selina Kyle"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Batman villain controls plants?", "choices": ["Poison Ivy", "Catwoman", "Killer Croc", "Scarecrow"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which villain, the Joker's partner, was once a psychiatrist named Harleen Quinzel?", "choices": ["Poison Ivy", "Harley Quinn", "Catwoman", "Batgirl"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which masked villain broke Batman's back in the comics?", "choices": ["The Joker", "Ra's al Ghul", "Bane", "Killer Croc"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Batgirl's most famous secret identity?", "choices": ["Stephanie Brown", "Selina Kyle", "Kate Kane", "Barbara Gordon"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Gotham City's police commissioner and Batman's ally?", "choices": ["Jim Gordon", "Harvey Bullock", "Alfred Pennyworth", "Lucius Fox"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What kind of vehicle is Wonder Woman famous for, which is see-through?", "choices": ["A glass car", "An invisible jet", "A ghost ship", "A crystal plane"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What team includes Superman, Batman and Wonder Woman?", "choices": ["The Avengers", "The X-Men", "The Justice League", "The Fantastic Four"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What team includes Iron Man, Captain America and Thor?", "choices": ["The Justice League", "The Defenders", "The Titans", "The Avengers"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Fantastic Four member is made of orange rock and says \"It's clobberin' time!\"?", "choices": ["The Thing", "The Human Torch", "Mr. Fantastic", "Invisible Woman"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Fantastic Four member bursts into flame and yells \"Flame on!\"?", "choices": ["The Thing", "The Human Torch", "Mr. Fantastic", "Firestar"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which metal-masked villain rules the country of Latveria?", "choices": ["Magneto", "Ultron", "Doctor Doom", "Red Skull"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Thor's mischievous adopted brother?", "choices": ["Odin", "Heimdall", "Balder", "Loki"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is Black Panther's real name?", "choices": ["M'Baku", "T'Challa", "N'Jobu", "Erik Killmonger"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Avenger is a former Russian spy named Natasha Romanoff?", "choices": ["Scarlet Witch", "Mockingbird", "Black Widow", "She-Hulk"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Avenger is an expert archer?", "choices": ["Green Arrow", "Black Widow", "Falcon", "Hawkeye"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Guardian of the Galaxy is a talking raccoon?", "choices": ["Rocket", "Groot", "Drax", "Yondu"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Star-Lord's real name?", "choices": ["Peter Parker", "Peter Quill", "Steve Rogers", "Scott Lang"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which X-Men member has metal claws and heals quickly?", "choices": ["Cyclops", "Colossus", "Wolverine", "Beast"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which X-Men member shoots energy beams from his eyes?", "choices": ["Storm", "Iceman", "Gambit", "Cyclops"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which X-Men member controls the weather?", "choices": ["Storm", "Rogue", "Jean Grey", "Psylocke"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which X-Men villain controls metal?", "choices": ["Mystique", "Magneto", "Sabretooth", "Juggernaut"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which blue shapeshifting mutant can look like anyone?", "choices": ["Nightcrawler", "Beast", "Mystique", "Rogue"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which mutant steals powers and memories when she touches someone?", "choices": ["Storm", "Jubilee", "Kitty Pryde", "Rogue"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is Professor X's real name?", "choices": ["Charles Xavier", "Erik Lehnsherr", "Scott Summers", "Hank McCoy"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which wise-cracking antihero in a red suit is known as the \"Merc with a Mouth\"?", "choices": ["Spider-Man", "Deadpool", "Daredevil", "Punisher"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is Deadpool's real name?", "choices": ["Wade Winston", "Logan Howlett", "Wade Wilson", "Frank Castle"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Spider-Man villain has four mechanical arms?", "choices": ["Vulture", "Scorpion", "Rhino", "Doctor Octopus"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the Green Goblin's real name?", "choices": ["Norman Osborn", "Otto Octavius", "Eddie Brock", "Harry Lyman"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which black alien symbiote bonds with Eddie Brock?", "choices": ["Carnage", "Venom", "Toxin", "Riot"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which newspaper does Peter Parker work for as a photographer?", "choices": ["Daily Planet", "Gotham Gazette", "Daily Bugle", "New York Times"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is the Daily Bugle's loud, Spider-Man-hating editor?", "choices": ["Perry White", "Ben Urich", "Robbie Robertson", "J. Jonah Jameson"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Peter Parker's famous red-haired love interest?", "choices": ["Mary Jane Watson", "Gwen Stacy", "Felicia Hardy", "Betty Brant"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What bit Peter Parker and gave him his powers?", "choices": ["A magic bat", "A radioactive spider", "A robot insect", "An alien snake"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What color is Superman's cape?", "choices": ["Blue", "Yellow", "Red", "Black"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What letter is on Superman's chest?", "choices": ["M", "K", "X", "S"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What does Superman shoot from his eyes?", "choices": ["Heat vision (lasers)", "Ice", "Webs", "Lightning"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which DC hero uses a power ring fueled by willpower?", "choices": ["Green Arrow", "Firestorm", "Green Lantern", "Cyborg"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which DC hero is half-man, half-machine?", "choices": ["Robin", "Aquaman", "Hawkman", "Cyborg"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which boy says \"Shazam!\" to become a superhero?", "choices": ["Billy Batson", "Jimmy Olsen", "Dick Grayson", "Wally West"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which DC team of teenage heroes includes Robin, Starfire and Beast Boy?", "choices": ["Young Avengers", "Teen Titans", "Justice Society", "New Mutants"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Superman's young photographer friend at the Daily Planet?", "choices": ["Perry White", "Lex Luthor", "Jimmy Olsen", "Clark Kent"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is the editor of the Daily Planet?", "choices": ["J. Jonah Jameson", "Jimmy Olsen", "Lois Lane", "Perry White"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Superman's cousin with the same powers?", "choices": ["Supergirl", "Power Girl", "Wonder Girl", "Stargirl"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of Superman's backward, chalky-white duplicate?", "choices": ["Brainiac", "Bizarro", "Doomsday", "Parasite"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which monster famously \"killed\" Superman in 1992?", "choices": ["Darkseid", "General Zod", "Doomsday", "Brainiac"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of the comic book town where Archie, Betty and Veronica live?", "choices": ["Smallville", "Springfield", "Sunnydale", "Riverdale"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which rich girl is Betty Cooper's rival for Archie's attention?", "choices": ["Veronica Lodge", "Cheryl Blossom", "Josie McCoy", "Midge Klump"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Archie's hamburger-loving best friend?", "choices": ["Reggie", "Jughead", "Moose", "Dilton"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip family includes Dagwood, famous for his huge sandwiches?", "choices": ["Hi and Lois", "Family Circus", "Blondie", "The Lockhorns"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip follows a lazy army private at Camp Swampy?", "choices": ["Sad Sack", "Hagar the Horrible", "Doonesbury", "Beetle Bailey"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip stars a hungry Viking?", "choices": ["Hagar the Horrible", "Beetle Bailey", "Prince Valiant", "Asterix"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which comic strip by Gary Larson featured odd single-panel jokes, often with cows?", "choices": ["Dilbert", "The Far Side", "Ziggy", "Herman"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which mischievous boy with a slingshot stars in an American comic strip with his neighbor Mr. Wilson?", "choices": ["Calvin", "Charlie Brown", "Dennis the Menace", "Bart Simpson"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Popeye's girlfriend?", "choices": ["Betty Boop", "Minnie", "Daisy", "Olive Oyl"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who is Snoopy's little yellow bird friend?", "choices": ["Woodstock", "Tweety", "Zazu", "Polly"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which \"Peanuts\" character carries a security blanket everywhere?", "choices": ["Charlie Brown", "Linus", "Schroeder", "Pig-Pen"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which bossy \"Peanuts\" girl runs a 5-cent psychiatry booth?", "choices": ["Sally", "Peppermint Patty", "Lucy", "Marcie"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which \"Peanuts\" character plays a toy piano and loves Beethoven?", "choices": ["Linus", "Franklin", "Pig-Pen", "Schroeder"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which \"Peanuts\" character is always surrounded by a cloud of dust?", "choices": ["Pig-Pen", "Linus", "Schroeder", "Rerun"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What does Lucy always pull away just as Charlie Brown tries to kick it?", "choices": ["A baseball", "A football", "A kite", "A soccer ball"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Who created \"Peanuts\"?", "choices": ["Jim Davis", "Bill Watterson", "Charles M. Schulz", "Walt Kelly"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Garfield's dim dog companion?", "choices": ["Snoopy", "Nermal", "Pooky", "Odie"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Garfield's owner?", "choices": ["Jon Arbuckle", "Charlie Brown", "Calvin", "Dagwood"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which day of the week does Garfield famously hate?", "choices": ["Sunday", "Monday", "Friday", "Wednesday"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Tintin's little white dog?", "choices": ["Milou only", "Idefix", "Snowy", "Pluto"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of Asterix's big friend who fell into the magic potion as a baby?", "choices": ["Getafix", "Vitalstatistix", "Dogmatix", "Obelix"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is the name of the Smurfs' evil wizard enemy?", "choices": ["Azrael", "Gargamel", "Papa Smurf", "Brainy"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Spawn's comic publisher, founded by artists in 1992?", "choices": ["Dark Horse", "Vertigo", "Image Comics", "Valiant"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which heroes in a half shell started as a 1984 indie comic?", "choices": ["Battletoads", "Street Sharks", "Biker Mice", "Teenage Mutant Ninja Turtles"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What do you call a long-form comic book story published as a book?", "choices": ["Graphic novel", "Comic strip", "Fanzine", "Manga"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What is a \"sidekick\"?", "choices": ["A villain's henchman", "A hero's helper or partner", "A kick move", "A comic panel"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What are the boxes in a comic book page that hold each picture called?", "choices": ["Frames only", "Slides", "Panels", "Boxes"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What are the bubbles that hold characters' words in comics called?", "choices": ["Thought clouds only", "Captions", "Panels", "Speech balloons"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What famous yearly comic convention is held in San Diego?", "choices": ["Comic-Con", "ComicFest", "Wizard World", "DragonCon"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who co-created Batman with artist Bob Kane?", "choices": ["Stan Lee", "Bill Finger", "Jerry Siegel", "Jack Kirby"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "In which comic book did Batman first appear in 1939?", "choices": ["Action Comics #1", "Batman #1", "Detective Comics #27", "Star-Spangled Comics"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "In which comic book did Superman first appear in 1938?", "choices": ["Detective Comics #27", "Superman #1", "More Fun Comics", "Action Comics #1"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "In which comic did Spider-Man first appear in 1962?", "choices": ["Amazing Fantasy #15", "The Amazing Spider-Man #1", "Tales of Suspense #39", "Strange Tales #110"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which artist co-created Spider-Man with Stan Lee?", "choices": ["Jack Kirby", "Steve Ditko", "John Romita Sr.", "Gil Kane"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who created Wonder Woman and also helped invent an early lie detector?", "choices": ["Bob Kane", "Harry G. Peter", "William Moulton Marston", "Gardner Fox"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What did \"DC\" originally stand for in DC Comics?", "choices": ["Direct Comics", "Dynamic Characters", "Daily Cartoons", "Detective Comics"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What era of comics began with Superman in 1938?", "choices": ["The Golden Age", "The Silver Age", "The Bronze Age", "The Modern Age"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which organization was formed in 1954 to censor comic content in the US?", "choices": ["Marvel Standards Board", "Comics Code Authority", "Comic Book Legal Fund", "Fair Comics Council"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Pulitzer Prize-winning graphic novel depicts the Holocaust with mice and cats?", "choices": ["Persepolis", "Watchmen", "Maus", "Fun Home"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who created \"Maus\"?", "choices": ["Alan Moore", "Will Eisner", "Joe Sacco", "Art Spiegelman"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which graphic memoir by Marjane Satrapi is about growing up in Iran?", "choices": ["Persepolis", "Maus", "Blankets", "Fun Home"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Alan Moore series features Rorschach and Doctor Manhattan?", "choices": ["V for Vendetta", "Watchmen", "From Hell", "The League of Extraordinary Gentlemen"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic writer created \"The Sandman\" series for DC's Vertigo line?", "choices": ["Alan Moore", "Grant Morrison", "Neil Gaiman", "Garth Ennis"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which artist created Hellboy?", "choices": ["Frank Miller", "Jim Lee", "Todd McFarlane", "Mike Mignola"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who created Spawn?", "choices": ["Todd McFarlane", "Jim Lee", "Rob Liefeld", "Erik Larsen"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Frank Miller comic about the Spartans was made into a 2006 film?", "choices": ["Sin City", "300", "Ronin", "Elektra"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Frank Miller miniseries shows an older Batman coming out of retirement?", "choices": ["Batman: Year One", "The Long Halloween", "The Dark Knight Returns", "Hush"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Bryan Lee O'Malley comic hero must defeat seven evil exes?", "choices": ["Kick-Ass", "Jimmy Corrigan", "Bone", "Scott Pilgrim"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Hawkeye's real name?", "choices": ["Clint Barton", "Barry Allen", "Oliver Queen", "Sam Wilson"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Green Arrow's real name?", "choices": ["Clint Barton", "Oliver Queen", "Roy Harper", "Hal Jordan"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the most famous Green Lantern's real name?", "choices": ["Barry Allen", "Kyle Rayner", "Hal Jordan", "Wally West"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who was the original Golden Age Flash, before Barry Allen?", "choices": ["Wally West", "Bart Allen", "Hal Jordan", "Jay Garrick"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Aquaman's real name?", "choices": ["Arthur Curry", "Orin Kent", "Arthur Pendragon", "Victor Stone"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Captain Marvel's real name in the modern Marvel comics and films?", "choices": ["Monica Rambeau", "Carol Danvers", "Kamala Khan", "Jessica Drew"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which teenage hero from Jersey City is Ms. Marvel?", "choices": ["Riri Williams", "Kate Bishop", "Kamala Khan", "America Chavez"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which young genius builds her own armor and becomes Ironheart?", "choices": ["Shuri", "Kamala Khan", "Lunella Lafayette", "Riri Williams"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Afro-Latino teenager becomes Spider-Man after Peter Parker in the Ultimate universe?", "choices": ["Miles Morales", "Miguel O'Hara", "Ben Reilly", "Kaine"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Daredevil's real name?", "choices": ["Frank Castle", "Matt Murdock", "Danny Rand", "Luke Cage"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the Punisher's real name?", "choices": ["Matt Murdock", "Marc Spector", "Frank Castle", "Bucky Barnes"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the Falcon's real name?", "choices": ["James Rhodes", "Clint Barton", "Luke Cage", "Sam Wilson"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is War Machine's real name?", "choices": ["James \"Rhodey\" Rhodes", "Sam Wilson", "Happy Hogan", "Nick Fury"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Ant-Man's original identity in the comics?", "choices": ["Scott Lang", "Hank Pym", "Eric O'Grady", "Bruce Banner"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Scarlet Witch's real name?", "choices": ["Pietro Maximoff", "Jean Grey", "Wanda Maximoff", "Natasha Romanoff"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who is Scarlet Witch's speedster twin brother?", "choices": ["The Flash", "Speedball", "Northstar", "Quicksilver"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the android who loves Scarlet Witch?", "choices": ["Vision", "Ultron", "Jocasta", "Machine Man"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Ghost Rider's best-known identity?", "choices": ["Danny Ketch", "Johnny Blaze", "Robbie Reyes", "Frank Castle"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Moon Knight's best-known identity?", "choices": ["Steven Grant only", "Jake Lockley only", "Marc Spector", "Matt Murdock"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which half-vampire hunts vampires in Marvel comics?", "choices": ["Morbius", "Dracula", "Moon Knight", "Blade"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man villain is a \"living vampire\" scientist?", "choices": ["Morbius", "Kraven", "Vulture", "Lizard"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the real name of Spider-Man's foe the Lizard?", "choices": ["Otto Octavius", "Curt Connors", "Max Dillon", "Adrian Toomes"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man villain is a master of illusions with a fishbowl helmet?", "choices": ["Chameleon", "Sandman", "Mysterio", "Jackal"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man villain can turn into sand?", "choices": ["Shocker", "Rhino", "Electro", "Sandman"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man villain controls electricity?", "choices": ["Electro", "Shocker", "Livewire", "Static"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man villain flies with mechanical wings and is named after a bird?", "choices": ["Falcon", "Vulture", "Hawk", "Raven"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which crime boss of New York is known as the Kingpin?", "choices": ["Hammerhead", "Tombstone", "Wilson Fisk", "Silvermane"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Spider-Man love interest was killed by the Green Goblin in a famous 1973 story?", "choices": ["Mary Jane Watson", "Betty Brant", "Liz Allan", "Gwen Stacy"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the cosmic being who eats planets in Marvel comics?", "choices": ["Galactus", "Thanos", "Ego", "Dormammu"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who is Galactus's shiny herald who rides a board through space?", "choices": ["Nova", "Silver Surfer", "Quasar", "Captain Marvel"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the evil secret organization whose motto is \"Hail...\" its own name?", "choices": ["A.I.M.", "The Hand", "Hydra", "Kree Empire"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "What spy agency does Nick Fury lead?", "choices": ["H.Y.D.R.A.", "A.I.M.", "S.W.O.R.D.", "S.H.I.E.L.D."], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of Tony Stark's AI assistant in the Iron Man films, named after his butler in the comics?", "choices": ["J.A.R.V.I.S.", "F.R.I.D.A.Y.", "Ultron", "Vision"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which Avenger was frozen in ice for decades after World War II?", "choices": ["Thor", "Captain America", "Hulk", "Hawkeye"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men member is a blue, furry genius?", "choices": ["Nightcrawler", "Mystique", "Beast", "Iceman"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men member teleports with a \"bamf\"?", "choices": ["Gambit", "Blink", "Magik", "Nightcrawler"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men member throws charged playing cards?", "choices": ["Gambit", "Cyclops", "Bishop", "Longshot"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men member turns into steel?", "choices": ["Iceman", "Colossus", "Juggernaut", "Cable"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men member can walk through walls?", "choices": ["Jubilee", "Rogue", "Kitty Pryde (Shadowcat)", "Psylocke"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men villain is unstoppable and Professor X's stepbrother?", "choices": ["Sabretooth", "Apocalypse", "Mister Sinister", "Juggernaut"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which giant robots hunt mutants in X-Men comics?", "choices": ["Sentinels", "Ultrons", "Doombots", "Hulkbusters"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which X-Men storyline sees Jean Grey become a cosmic force of destruction?", "choices": ["Days of Future Past", "The Dark Phoenix Saga", "House of M", "Age of Apocalypse"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which ancient mutant villain is named after the end of the world?", "choices": ["Mister Sinister", "Onslaught", "Apocalypse", "Exodus"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Batman villain is an eco-terrorist leader of the League of Assassins?", "choices": ["Bane", "Hush", "Black Mask", "Ra's al Ghul"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of Ra's al Ghul's healing pool?", "choices": ["Lazarus Pit", "Fountain of Youth", "Spring of Life", "Phoenix Pool"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What was the name of the second Robin, killed by the Joker?", "choices": ["Tim Drake", "Jason Todd", "Damian Wayne", "Dick Grayson"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What heroic name did Dick Grayson take after being Robin?", "choices": ["Red Hood", "Batwing", "Nightwing", "Red Robin"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What name did Jason Todd use after returning from the dead?", "choices": ["Nightwing", "Hush", "Azrael", "Red Hood"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Two-Face's real name?", "choices": ["Harvey Dent", "Edward Nygma", "Oswald Cobblepot", "Jonathan Crane"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the Riddler's real name?", "choices": ["Harvey Dent", "Edward Nygma", "Oswald Cobblepot", "Victor Fries"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the Penguin's real name?", "choices": ["Edward Nygma", "Roman Sionis", "Oswald Cobblepot", "Waylon Jones"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is Poison Ivy's real name?", "choices": ["Selina Kyle", "Harleen Quinzel", "Barbara Gordon", "Pamela Isley"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Wayne Enterprises executive supplies Batman's gadgets?", "choices": ["Lucius Fox", "Alfred Pennyworth", "Jim Gordon", "Harvey Bullock"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the evil tyrant ruler of Apokolips in DC comics?", "choices": ["Brainiac", "Darkseid", "Trigon", "Despero"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which green-skinned DC hero is the last son of Mars?", "choices": ["Beast Boy", "Swamp Thing", "Martian Manhunter", "Green Lantern"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the Green Lantern Corps' home planet?", "choices": ["Krypton", "Thanagar", "Rann", "Oa"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the Flash's archenemy who is also a speedster in yellow?", "choices": ["Reverse-Flash", "Captain Cold", "Gorilla Grodd", "Captain Boomerang"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which DC team of villains is sent on deadly government missions?", "choices": ["Injustice League", "Suicide Squad", "Legion of Doom", "Secret Six"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who leads the Suicide Squad's government program?", "choices": ["Lois Lane", "Maxwell Lord", "Amanda Waller", "Lex Luthor"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which shrinking DC hero is the Atom?", "choices": ["Ted Kord", "Michael Holt", "Ralph Dibny", "Ray Palmer"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Greek god is Wonder Woman's father in modern DC comics?", "choices": ["Ares", "Zeus", "Hades", "Apollo"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of the publisher of Hellboy and \"Sin City\"?", "choices": ["Image Comics", "IDW", "Dark Horse Comics", "Boom! Studios"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which British weekly anthology comic introduced Judge Dredd?", "choices": ["The Beano", "The Dandy", "Eagle", "2000 AD"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "In which British comic does Dennis the Menace (with Gnasher the dog) appear?", "choices": ["The Beano", "The Dandy", "2000 AD", "Viz"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which British comic featured the cowboy Desperate Dan?", "choices": ["The Beano", "The Dandy", "Eagle", "Viz"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which British comic hero is \"Pilot of the Future\"?", "choices": ["Judge Dredd", "Roy of the Rovers", "Dan Dare", "Rogue Trooper"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Belgian comic character is a cowboy who shoots faster than his shadow?", "choices": ["Spirou", "Gaston", "Blueberry", "Lucky Luke"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who created the Smurfs?", "choices": ["Peyo", "Hergé", "Goscinny", "Franquin"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Who wrote the Asterix stories with artist Albert Uderzo?", "choices": ["Hergé", "René Goscinny", "Peyo", "Jean Giraud"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which magic potion maker gives Asterix his strength?", "choices": ["Obelix", "Vitalstatistix", "Getafix (Panoramix)", "Cacofonix"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Argentine comic strip follows a thoughtful little girl who hates soup?", "choices": ["Lucky Luke", "Condorito", "Patoruzú", "Mafalda"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip by Scott Adams satirizes office life?", "choices": ["Dilbert", "Doonesbury", "Cathy", "Zits"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which political comic strip by Garry Trudeau won a Pulitzer Prize?", "choices": ["Bloom County", "Doonesbury", "Pogo", "Mallard Fillmore"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip followed a penguin named Opus?", "choices": ["Pogo", "The Far Side", "Bloom County", "Shoe"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip about a swamp possum was by Walt Kelly?", "choices": ["Bloom County", "Li'l Abner", "Krazy Kat", "Pogo"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which famous detective comic strip featured a two-way wrist radio?", "choices": ["Dick Tracy", "The Phantom", "Mandrake", "Steve Canyon"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which purple-suited jungle hero is \"The Ghost Who Walks\"?", "choices": ["Tarzan", "The Phantom", "Sheena", "Jungle Jim"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip follows a knight in King Arthur's time, drawn by Hal Foster?", "choices": ["Flash Gordon", "Brick Bradford", "Prince Valiant", "Captain Easy"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip character is a space hero fighting Ming the Merciless?", "choices": ["Buck Rogers", "Dan Dare", "Space Ghost", "Flash Gordon"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which friendly ghost first appeared in Harvey Comics?", "choices": ["Casper", "Slimer", "Boo", "Spooky"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Image comic series by Robert Kirkman features Mark Grayson?", "choices": ["Saga", "Invincible", "Spawn", "Savage Dragon"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Brian K. Vaughan space-opera comic follows a family on the run?", "choices": ["Paper Girls", "Y: The Last Man", "Saga", "Descender"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic series by Brian K. Vaughan imagines a world where every male mammal but one dies?", "choices": ["Saga", "Paper Girls", "Ex Machina", "Y: The Last Man"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Garth Ennis comic about \"supes\" became an Amazon TV hit?", "choices": ["The Boys", "Preacher", "Invincible", "Kick-Ass"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Mark Millar comic follows a teenager who becomes a real-life costumed hero?", "choices": ["Wanted", "Kick-Ass", "Kingsman", "Nemesis"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Mark Millar comic became the \"Kingsman\" movies?", "choices": ["Wanted", "Kick-Ass", "The Secret Service", "Old Man Logan"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which Jeff Smith comic follows three cartoon cousins from Boneville?", "choices": ["Amulet", "Usagi Yojimbo", "Cerebus", "Bone"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic series follows a samurai rabbit?", "choices": ["Usagi Yojimbo", "Bone", "Cerebus", "Mouse Guard"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "Which classic comic sound effect usually accompanies a punch in the 1960s Batman show?", "choices": ["ZAP only", "POW!", "BOOM only", "SPLASH"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic is considered the first \"graphic novel\" to use the term on its cover, by Will Eisner in 1978?", "choices": ["Maus", "The Spirit", "A Contract with God", "Sin City"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which writer created the Marvel character Wolverine with artists John Romita Sr. and Herb Trimpe?", "choices": ["Chris Claremont", "Stan Lee", "Mark Waid", "Len Wein"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which writer's long run on Uncanny X-Men (1975-1991) defined the team?", "choices": ["Chris Claremont", "Stan Lee", "Grant Morrison", "John Byrne"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "In which comic did Wolverine first appear in 1974?", "choices": ["X-Men #1", "The Incredible Hulk #180-181", "Giant-Size X-Men #1", "Marvel Comics Presents #1"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which artist co-created the Fantastic Four, Hulk and X-Men with Stan Lee?", "choices": ["Steve Ditko", "John Buscema", "Jack Kirby", "Don Heck"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What was Jack Kirby's famous nickname?", "choices": ["\"The Man\"", "\"Sparky\"", "\"Jolly Jack\"", "\"The King\""], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What was Stan Lee's famous catchphrase?", "choices": ["\"Excelsior!\"", "\"Nuff said!\" only", "\"Up, up and away!\"", "\"Avengers assemble!\""], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What was Stan Lee's birth name?", "choices": ["Stanley Leeman", "Stanley Lieber", "Stanley Kirby", "Stanford Lee"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which artist created the Joker's look, by some accounts, along with Bill Finger and Bob Kane?", "choices": ["Steve Ditko", "Neal Adams", "Jim Lee", "Jerry Robinson"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What 1940 comic introduced Robin?", "choices": ["Detective Comics #38", "Batman #1", "Detective Comics #27", "World's Finest #1"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What was the name of Marvel's 1984-85 crossover where heroes and villains fight on Battleworld?", "choices": ["Civil War", "Secret Wars", "Infinity War", "House of M"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which DC 1985 event merged the multiverse and killed the Silver Age Flash?", "choices": ["Infinite Crisis", "Final Crisis", "Crisis on Infinite Earths", "Flashpoint"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which 2006 Marvel crossover split heroes over a Superhuman Registration Act?", "choices": ["Secret Invasion", "Siege", "Fear Itself", "Civil War"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which 1991 comic event saw Thanos wipe out half the universe with a snap?", "choices": ["The Infinity Gauntlet", "Infinity War", "Infinity", "The Thanos Quest"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which Batman story arc by Jeph Loeb features the \"Holiday\" killer?", "choices": ["Hush", "The Long Halloween", "Year One", "Dark Victory"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Who drew \"Batman: Year One\" with Frank Miller writing?", "choices": ["Jim Lee", "Neal Adams", "David Mazzucchelli", "Tim Sale"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which artist drew \"Watchmen\"?", "choices": ["Brian Bolland", "Kevin O'Neill", "Eddie Campbell", "Dave Gibbons"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which artist drew \"The Killing Joke\"?", "choices": ["Brian Bolland", "Dave Gibbons", "Jim Lee", "Alex Ross"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which painter-artist created \"Kingdom Come\" and \"Marvels\"?", "choices": ["Bill Sienkiewicz", "Alex Ross", "Dave McKean", "J. H. Williams III"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which Marvel series showed classic events through the eyes of photographer Phil Sheldon?", "choices": ["Kingdom Come", "Earth X", "Marvels", "Astro City"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which DC/Vertigo series stars the chain-smoking occult detective John Constantine?", "choices": ["The Sandman", "Swamp Thing", "Lucifer", "Hellblazer"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which writer revived Swamp Thing in the 1980s and introduced John Constantine?", "choices": ["Alan Moore", "Neil Gaiman", "Grant Morrison", "Jamie Delano"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is the Sandman's real name in Neil Gaiman's series?", "choices": ["Death", "Dream (Morpheus)", "Desire", "Destiny"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "In \"The Sandman,\" what is the name of the cheerful older sister of Dream?", "choices": ["Delirium", "Despair", "Death", "Destiny"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which Image series by Erik Larsen stars a green-skinned police officer with a fin?", "choices": ["Spawn", "WildC.A.T.s", "Witchblade", "Savage Dragon"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which artist co-founded Image Comics and drew \"WildC.A.T.s\"?", "choices": ["Jim Lee", "Todd McFarlane", "Rob Liefeld", "Marc Silvestri"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which artist co-created Deadpool with writer Fabian Nicieza?", "choices": ["Todd McFarlane", "Rob Liefeld", "Jim Lee", "Joe Madureira"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "In which comic did Deadpool first appear in 1991?", "choices": ["X-Force #1", "Deadpool #1", "The New Mutants #98", "Cable #1"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which Belgian cartoonist drew \"Gaston Lagaffe\" and long ran \"Spirou\"?", "choices": ["Hergé", "Peyo", "Morris", "André Franquin"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Who drew the Lucky Luke comics?", "choices": ["Morris", "Hergé", "Peyo", "Franquin"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which French artist known as Moebius drew the Western comic \"Blueberry\"?", "choices": ["Enki Bilal", "Jean Giraud", "Philippe Druillet", "Jacques Tardi"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is the name of the Moulinsart estate in English Tintin books?", "choices": ["Haddock Manor", "Baskerville Hall", "Marlinspike Hall", "Moulin Rouge"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which detective twins appear in Tintin?", "choices": ["Dupont and Dupond only", "Holmes and Watson", "Hardy and Laurel", "Thomson and Thompson"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic magazine's name is also the name of its long-running hero, a bellhop?", "choices": ["Spirou", "Tintin", "Pilote", "Fluide Glacial"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which 1895 comic strip character is often called the first comic strip star?", "choices": ["Little Nemo", "The Yellow Kid", "Buster Brown", "Happy Hooligan"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic strip by Winsor McCay followed a boy's dreams?", "choices": ["Krazy Kat", "The Yellow Kid", "Little Nemo in Slumberland", "Gasoline Alley"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic strip by George Herriman featured a cat, a mouse and a brick?", "choices": ["Pogo", "Mutt and Jeff", "Bringing Up Father", "Krazy Kat"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic strip is famous for its characters aging in real time since 1918?", "choices": ["Gasoline Alley", "Blondie", "For Better or For Worse", "Peanuts"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is Calvin's two-member club called in \"Calvin and Hobbes\"?", "choices": ["S.M.A.R.T.", "G.R.O.S.S.", "T.I.G.E.R.", "C.L.U.B."], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is the name of Charlie Brown's little sister in \"Peanuts\"?", "choices": ["Lucy", "Marcie", "Sally", "Frieda"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What does Peppermint Patty's friend Marcie call her?", "choices": ["\"Chuck\"", "\"Patty\"", "\"Boss\"", "\"Sir\""], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What does Peppermint Patty call Charlie Brown?", "choices": ["\"Chuck\"", "\"Sir\"", "\"Charlie\"", "\"Brownie\""], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "What is the name of Snoopy's alter ego who fights the Red Baron?", "choices": ["Joe Cool", "The World War I Flying Ace", "The Masked Marvel", "Captain Snoopy"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is the name of Snoopy's brother who lives in the desert?", "choices": ["Olaf", "Andy", "Spike", "Marbles"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which famous \"Peanuts\" special first aired in 1965?", "choices": ["It's the Great Pumpkin, Charlie Brown", "A Charlie Brown Thanksgiving", "Snoopy Come Home", "A Charlie Brown Christmas"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "easy", "prompt": "In \"Peanuts,\" who waits all Halloween night for the Great Pumpkin?", "choices": ["Linus", "Charlie Brown", "Sally", "Schroeder"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which kitten does Garfield constantly try to mail to Abu Dhabi?", "choices": ["Arlene", "Nermal", "Pooky", "Odie"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "What is Garfield's teddy bear called?", "choices": ["Nermal", "Arlene", "Pooky", "Binky"], "correctIndex": 2, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic strip by Lynn Johnston followed the Patterson family?", "choices": ["Baby Blues", "Zits", "Family Circus", "For Better or For Worse"], "correctIndex": 3, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "hard", "prompt": "Which comic strip by Bil Keane uses a single round panel and a dotted-line path?", "choices": ["The Family Circus", "Ziggy", "Marmaduke", "Herman"], "correctIndex": 0, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true},
-{"category": "Comics", "difficulty": "medium", "prompt": "Which comic strip stars a giant Great Dane?", "choices": ["Fred Basset", "Marmaduke", "Odie", "Snoopy"], "correctIndex": 1, "source": "Quizio original (AI-drafted, bulk)", "reviewed": true}
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Wonder Woman's secret identity?",
+    "choices": [
+      "Diana Prince",
+      "Diana Ross",
+      "Lois Lane",
+      "Selina Kyle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Superman's Kryptonian birth name?",
+    "choices": [
+      "Jor-El",
+      "Kal-El",
+      "Zod",
+      "Kara Zor-El"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "In which small town did Clark Kent grow up?",
+    "choices": [
+      "Metropolis",
+      "Gotham",
+      "Smallville",
+      "Riverdale"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Superman's arctic hideout?",
+    "choices": [
+      "Batcave",
+      "Hall of Justice",
+      "Watchtower",
+      "Fortress of Solitude"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Batman's secret underground base?",
+    "choices": [
+      "The Batcave",
+      "The Bat-Bunker",
+      "The Fortress",
+      "The Lair"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What does the police shine into the sky to call Batman?",
+    "choices": [
+      "A spotlight shaped like a star",
+      "A red flare",
+      "The Bat-Signal",
+      "A bat-shaped balloon"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain is obsessed with riddles and question marks?",
+    "choices": [
+      "The Joker",
+      "The Penguin",
+      "Two-Face",
+      "The Riddler"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain has a split, half-scarred face and flips a coin?",
+    "choices": [
+      "Two-Face",
+      "The Riddler",
+      "Bane",
+      "Scarecrow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain is a waddling crime boss with an umbrella and top hat?",
+    "choices": [
+      "The Riddler",
+      "The Penguin",
+      "Mr. Freeze",
+      "Hush"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain is a cat burglar who is also sometimes his love interest?",
+    "choices": [
+      "Poison Ivy",
+      "Harley Quinn",
+      "Catwoman",
+      "Talia al Ghul"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Catwoman's real name?",
+    "choices": [
+      "Harleen Quinzel",
+      "Pamela Isley",
+      "Talia al Ghul",
+      "Selina Kyle"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Batman villain controls plants?",
+    "choices": [
+      "Poison Ivy",
+      "Catwoman",
+      "Killer Croc",
+      "Scarecrow"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which villain, the Joker's partner, was once a psychiatrist named Harleen Quinzel?",
+    "choices": [
+      "Poison Ivy",
+      "Harley Quinn",
+      "Catwoman",
+      "Batgirl"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which masked villain broke Batman's back in the comics?",
+    "choices": [
+      "The Joker",
+      "Ra's al Ghul",
+      "Bane",
+      "Killer Croc"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Batgirl's most famous secret identity?",
+    "choices": [
+      "Stephanie Brown",
+      "Selina Kyle",
+      "Kate Kane",
+      "Barbara Gordon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Gotham City's police commissioner and Batman's ally?",
+    "choices": [
+      "Jim Gordon",
+      "Harvey Bullock",
+      "Alfred Pennyworth",
+      "Lucius Fox"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What kind of vehicle is Wonder Woman famous for, which is see-through?",
+    "choices": [
+      "A glass car",
+      "An invisible jet",
+      "A ghost ship",
+      "A crystal plane"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What team includes Superman, Batman and Wonder Woman?",
+    "choices": [
+      "The Avengers",
+      "The X-Men",
+      "The Justice League",
+      "The Fantastic Four"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What team includes Iron Man, Captain America and Thor?",
+    "choices": [
+      "The Justice League",
+      "The Defenders",
+      "The Titans",
+      "The Avengers"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Fantastic Four member is made of orange rock and says \"It's clobberin' time!\"?",
+    "choices": [
+      "The Thing",
+      "The Human Torch",
+      "Mr. Fantastic",
+      "Invisible Woman"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Fantastic Four member bursts into flame and yells \"Flame on!\"?",
+    "choices": [
+      "The Thing",
+      "The Human Torch",
+      "Mr. Fantastic",
+      "Firestar"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which metal-masked villain rules the country of Latveria?",
+    "choices": [
+      "Magneto",
+      "Ultron",
+      "Doctor Doom",
+      "Red Skull"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Thor's mischievous adopted brother?",
+    "choices": [
+      "Odin",
+      "Heimdall",
+      "Balder",
+      "Loki"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Black Panther's real name?",
+    "choices": [
+      "M'Baku",
+      "T'Challa",
+      "N'Jobu",
+      "Erik Killmonger"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Avenger is a former Russian spy named Natasha Romanoff?",
+    "choices": [
+      "Scarlet Witch",
+      "Mockingbird",
+      "Black Widow",
+      "She-Hulk"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Avenger is an expert archer?",
+    "choices": [
+      "Green Arrow",
+      "Black Widow",
+      "Falcon",
+      "Hawkeye"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Guardian of the Galaxy is a talking raccoon?",
+    "choices": [
+      "Rocket",
+      "Groot",
+      "Drax",
+      "Yondu"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Star-Lord's real name?",
+    "choices": [
+      "Peter Parker",
+      "Peter Quill",
+      "Steve Rogers",
+      "Scott Lang"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which X-Men member has metal claws and heals quickly?",
+    "choices": [
+      "Cyclops",
+      "Colossus",
+      "Wolverine",
+      "Beast"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which X-Men member shoots energy beams from his eyes?",
+    "choices": [
+      "Storm",
+      "Iceman",
+      "Gambit",
+      "Cyclops"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which X-Men member controls the weather?",
+    "choices": [
+      "Storm",
+      "Rogue",
+      "Jean Grey",
+      "Psylocke"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which X-Men villain controls metal?",
+    "choices": [
+      "Mystique",
+      "Magneto",
+      "Sabretooth",
+      "Juggernaut"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which blue shapeshifting mutant can look like anyone?",
+    "choices": [
+      "Nightcrawler",
+      "Beast",
+      "Mystique",
+      "Rogue"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which mutant steals powers and memories when she touches someone?",
+    "choices": [
+      "Storm",
+      "Jubilee",
+      "Kitty Pryde",
+      "Rogue"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Professor X's real name?",
+    "choices": [
+      "Charles Xavier",
+      "Erik Lehnsherr",
+      "Scott Summers",
+      "Hank McCoy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which wise-cracking antihero in a red suit is known as the \"Merc with a Mouth\"?",
+    "choices": [
+      "Spider-Man",
+      "Deadpool",
+      "Daredevil",
+      "Punisher"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Deadpool's real name?",
+    "choices": [
+      "Wade Winston",
+      "Logan Howlett",
+      "Wade Wilson",
+      "Frank Castle"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Spider-Man villain has four mechanical arms?",
+    "choices": [
+      "Vulture",
+      "Scorpion",
+      "Rhino",
+      "Doctor Octopus"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the Green Goblin's real name?",
+    "choices": [
+      "Norman Osborn",
+      "Otto Octavius",
+      "Eddie Brock",
+      "Harry Lyman"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which black alien symbiote bonds with Eddie Brock?",
+    "choices": [
+      "Carnage",
+      "Venom",
+      "Toxin",
+      "Riot"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which newspaper does Peter Parker work for as a photographer?",
+    "choices": [
+      "Daily Planet",
+      "Gotham Gazette",
+      "Daily Bugle",
+      "New York Times"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is the Daily Bugle's loud, Spider-Man-hating editor?",
+    "choices": [
+      "Perry White",
+      "Ben Urich",
+      "Robbie Robertson",
+      "J. Jonah Jameson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Peter Parker's famous red-haired love interest?",
+    "choices": [
+      "Mary Jane Watson",
+      "Gwen Stacy",
+      "Felicia Hardy",
+      "Betty Brant"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What bit Peter Parker and gave him his powers?",
+    "choices": [
+      "A magic bat",
+      "A radioactive spider",
+      "A robot insect",
+      "An alien snake"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What color is Superman's cape?",
+    "choices": [
+      "Blue",
+      "Yellow",
+      "Red",
+      "Black"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What letter is on Superman's chest?",
+    "choices": [
+      "M",
+      "K",
+      "X",
+      "S"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What does Superman shoot from his eyes?",
+    "choices": [
+      "Heat vision (lasers)",
+      "Ice",
+      "Webs",
+      "Lightning"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which DC hero uses a power ring fueled by willpower?",
+    "choices": [
+      "Green Arrow",
+      "Firestorm",
+      "Green Lantern",
+      "Cyborg"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which DC hero is half-man, half-machine?",
+    "choices": [
+      "Robin",
+      "Aquaman",
+      "Hawkman",
+      "Cyborg"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which boy says \"Shazam!\" to become a superhero?",
+    "choices": [
+      "Billy Batson",
+      "Jimmy Olsen",
+      "Dick Grayson",
+      "Wally West"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which DC team of teenage heroes includes Robin, Starfire and Beast Boy?",
+    "choices": [
+      "Young Avengers",
+      "Teen Titans",
+      "Justice Society",
+      "New Mutants"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Superman's young photographer friend at the Daily Planet?",
+    "choices": [
+      "Perry White",
+      "Lex Luthor",
+      "Jimmy Olsen",
+      "Clark Kent"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is the editor of the Daily Planet?",
+    "choices": [
+      "J. Jonah Jameson",
+      "Jimmy Olsen",
+      "Lois Lane",
+      "Perry White"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Superman's cousin with the same powers?",
+    "choices": [
+      "Supergirl",
+      "Power Girl",
+      "Wonder Girl",
+      "Stargirl"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Superman's backward, chalky-white duplicate?",
+    "choices": [
+      "Brainiac",
+      "Bizarro",
+      "Doomsday",
+      "Parasite"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which monster famously \"killed\" Superman in 1992?",
+    "choices": [
+      "Darkseid",
+      "General Zod",
+      "Doomsday",
+      "Brainiac"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of the comic book town where Archie, Betty and Veronica live?",
+    "choices": [
+      "Smallville",
+      "Springfield",
+      "Sunnydale",
+      "Riverdale"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which rich girl is Betty Cooper's rival for Archie's attention?",
+    "choices": [
+      "Veronica Lodge",
+      "Cheryl Blossom",
+      "Josie McCoy",
+      "Midge Klump"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Archie's hamburger-loving best friend?",
+    "choices": [
+      "Reggie",
+      "Jughead",
+      "Moose",
+      "Dilton"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip family includes Dagwood, famous for his huge sandwiches?",
+    "choices": [
+      "Hi and Lois",
+      "Family Circus",
+      "Blondie",
+      "The Lockhorns"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip follows a lazy army private at Camp Swampy?",
+    "choices": [
+      "Sad Sack",
+      "Hagar the Horrible",
+      "Doonesbury",
+      "Beetle Bailey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip stars a hungry Viking?",
+    "choices": [
+      "Hagar the Horrible",
+      "Beetle Bailey",
+      "Prince Valiant",
+      "Asterix"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which comic strip by Gary Larson featured odd single-panel jokes, often with cows?",
+    "choices": [
+      "Dilbert",
+      "The Far Side",
+      "Ziggy",
+      "Herman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which mischievous boy with a slingshot stars in an American comic strip with his neighbor Mr. Wilson?",
+    "choices": [
+      "Calvin",
+      "Charlie Brown",
+      "Dennis the Menace",
+      "Bart Simpson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Popeye's girlfriend?",
+    "choices": [
+      "Betty Boop",
+      "Minnie",
+      "Daisy",
+      "Olive Oyl"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Snoopy's little yellow bird friend?",
+    "choices": [
+      "Woodstock",
+      "Tweety",
+      "Zazu",
+      "Polly"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which \"Peanuts\" character carries a security blanket everywhere?",
+    "choices": [
+      "Charlie Brown",
+      "Linus",
+      "Schroeder",
+      "Pig-Pen"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which bossy \"Peanuts\" girl runs a 5-cent psychiatry booth?",
+    "choices": [
+      "Sally",
+      "Peppermint Patty",
+      "Lucy",
+      "Marcie"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which \"Peanuts\" character plays a toy piano and loves Beethoven?",
+    "choices": [
+      "Linus",
+      "Franklin",
+      "Pig-Pen",
+      "Schroeder"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which \"Peanuts\" character is always surrounded by a cloud of dust?",
+    "choices": [
+      "Pig-Pen",
+      "Linus",
+      "Schroeder",
+      "Rerun"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What does Lucy always pull away just as Charlie Brown tries to kick it?",
+    "choices": [
+      "A baseball",
+      "A football",
+      "A kite",
+      "A soccer ball"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who created \"Peanuts\"?",
+    "choices": [
+      "Jim Davis",
+      "Bill Watterson",
+      "Charles M. Schulz",
+      "Walt Kelly"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Garfield's dim dog companion?",
+    "choices": [
+      "Snoopy",
+      "Nermal",
+      "Pooky",
+      "Odie"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Garfield's owner?",
+    "choices": [
+      "Jon Arbuckle",
+      "Charlie Brown",
+      "Calvin",
+      "Dagwood"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which day of the week does Garfield famously hate?",
+    "choices": [
+      "Sunday",
+      "Monday",
+      "Friday",
+      "Wednesday"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Tintin's little white dog?",
+    "choices": [
+      "Milou only",
+      "Idefix",
+      "Snowy",
+      "Pluto"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of Asterix's big friend who fell into the magic potion as a baby?",
+    "choices": [
+      "Getafix",
+      "Vitalstatistix",
+      "Dogmatix",
+      "Obelix"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is the name of the Smurfs' evil wizard enemy?",
+    "choices": [
+      "Azrael",
+      "Gargamel",
+      "Papa Smurf",
+      "Brainy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Spawn's comic publisher, founded by artists in 1992?",
+    "choices": [
+      "Dark Horse",
+      "Vertigo",
+      "Image Comics",
+      "Valiant"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which heroes in a half shell started as a 1984 indie comic?",
+    "choices": [
+      "Battletoads",
+      "Street Sharks",
+      "Biker Mice",
+      "Teenage Mutant Ninja Turtles"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What do you call a long-form comic book story published as a book?",
+    "choices": [
+      "Graphic novel",
+      "Comic strip",
+      "Fanzine",
+      "Manga"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is a \"sidekick\"?",
+    "choices": [
+      "A villain's henchman",
+      "A hero's helper or partner",
+      "A kick move",
+      "A comic panel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What are the boxes in a comic book page that hold each picture called?",
+    "choices": [
+      "Frames only",
+      "Slides",
+      "Panels",
+      "Boxes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What are the bubbles that hold characters' words in comics called?",
+    "choices": [
+      "Thought clouds only",
+      "Captions",
+      "Panels",
+      "Speech balloons"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What famous yearly comic convention is held in San Diego?",
+    "choices": [
+      "Comic-Con",
+      "ComicFest",
+      "Wizard World",
+      "DragonCon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who co-created Batman with artist Bob Kane?",
+    "choices": [
+      "Stan Lee",
+      "Bill Finger",
+      "Jerry Siegel",
+      "Jack Kirby"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "In which comic book did Batman first appear in 1939?",
+    "choices": [
+      "Action Comics #1",
+      "Batman #1",
+      "Detective Comics #27",
+      "Star-Spangled Comics"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "In which comic book did Superman first appear in 1938?",
+    "choices": [
+      "Detective Comics #27",
+      "Superman #1",
+      "More Fun Comics",
+      "Action Comics #1"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "In which comic did Spider-Man first appear in 1962?",
+    "choices": [
+      "Amazing Fantasy #15",
+      "The Amazing Spider-Man #1",
+      "Tales of Suspense #39",
+      "Strange Tales #110"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which artist co-created Spider-Man with Stan Lee?",
+    "choices": [
+      "Jack Kirby",
+      "Steve Ditko",
+      "John Romita Sr.",
+      "Gil Kane"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who created Wonder Woman and also helped invent an early lie detector?",
+    "choices": [
+      "Bob Kane",
+      "Harry G. Peter",
+      "William Moulton Marston",
+      "Gardner Fox"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What did \"DC\" originally stand for in DC Comics?",
+    "choices": [
+      "Direct Comics",
+      "Dynamic Characters",
+      "Daily Cartoons",
+      "Detective Comics"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What era of comics began with Superman in 1938?",
+    "choices": [
+      "The Golden Age",
+      "The Silver Age",
+      "The Bronze Age",
+      "The Modern Age"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which organization was formed in 1954 to censor comic content in the US?",
+    "choices": [
+      "Marvel Standards Board",
+      "Comics Code Authority",
+      "Comic Book Legal Fund",
+      "Fair Comics Council"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Pulitzer Prize-winning graphic novel depicts the Holocaust with mice and cats?",
+    "choices": [
+      "Persepolis",
+      "Watchmen",
+      "Maus",
+      "Fun Home"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who created \"Maus\"?",
+    "choices": [
+      "Alan Moore",
+      "Will Eisner",
+      "Joe Sacco",
+      "Art Spiegelman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which graphic memoir by Marjane Satrapi is about growing up in Iran?",
+    "choices": [
+      "Persepolis",
+      "Maus",
+      "Blankets",
+      "Fun Home"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Alan Moore series features Rorschach and Doctor Manhattan?",
+    "choices": [
+      "V for Vendetta",
+      "Watchmen",
+      "From Hell",
+      "The League of Extraordinary Gentlemen"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic writer created \"The Sandman\" series for DC's Vertigo line?",
+    "choices": [
+      "Alan Moore",
+      "Grant Morrison",
+      "Neil Gaiman",
+      "Garth Ennis"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which artist created Hellboy?",
+    "choices": [
+      "Frank Miller",
+      "Jim Lee",
+      "Todd McFarlane",
+      "Mike Mignola"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who created Spawn?",
+    "choices": [
+      "Todd McFarlane",
+      "Jim Lee",
+      "Rob Liefeld",
+      "Erik Larsen"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Frank Miller comic about the Spartans was made into a 2006 film?",
+    "choices": [
+      "Sin City",
+      "300",
+      "Ronin",
+      "Elektra"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Frank Miller miniseries shows an older Batman coming out of retirement?",
+    "choices": [
+      "Batman: Year One",
+      "The Long Halloween",
+      "The Dark Knight Returns",
+      "Hush"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Bryan Lee O'Malley comic hero must defeat seven evil exes?",
+    "choices": [
+      "Kick-Ass",
+      "Jimmy Corrigan",
+      "Bone",
+      "Scott Pilgrim"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Hawkeye's real name?",
+    "choices": [
+      "Clint Barton",
+      "Barry Allen",
+      "Oliver Queen",
+      "Sam Wilson"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Green Arrow's real name?",
+    "choices": [
+      "Clint Barton",
+      "Oliver Queen",
+      "Roy Harper",
+      "Hal Jordan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the most famous Green Lantern's real name?",
+    "choices": [
+      "Barry Allen",
+      "Kyle Rayner",
+      "Hal Jordan",
+      "Wally West"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who was the original Golden Age Flash, before Barry Allen?",
+    "choices": [
+      "Wally West",
+      "Bart Allen",
+      "Hal Jordan",
+      "Jay Garrick"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Aquaman's real name?",
+    "choices": [
+      "Arthur Curry",
+      "Orin Kent",
+      "Arthur Pendragon",
+      "Victor Stone"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Captain Marvel's real name in the modern Marvel comics and films?",
+    "choices": [
+      "Monica Rambeau",
+      "Carol Danvers",
+      "Kamala Khan",
+      "Jessica Drew"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which teenage hero from Jersey City is Ms. Marvel?",
+    "choices": [
+      "Riri Williams",
+      "Kate Bishop",
+      "Kamala Khan",
+      "America Chavez"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which young genius builds her own armor and becomes Ironheart?",
+    "choices": [
+      "Shuri",
+      "Kamala Khan",
+      "Lunella Lafayette",
+      "Riri Williams"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Afro-Latino teenager becomes Spider-Man after Peter Parker in the Ultimate universe?",
+    "choices": [
+      "Miles Morales",
+      "Miguel O'Hara",
+      "Ben Reilly",
+      "Kaine"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Daredevil's real name?",
+    "choices": [
+      "Frank Castle",
+      "Matt Murdock",
+      "Danny Rand",
+      "Luke Cage"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Punisher's real name?",
+    "choices": [
+      "Matt Murdock",
+      "Marc Spector",
+      "Frank Castle",
+      "Bucky Barnes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Falcon's real name?",
+    "choices": [
+      "James Rhodes",
+      "Clint Barton",
+      "Luke Cage",
+      "Sam Wilson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is War Machine's real name?",
+    "choices": [
+      "James \"Rhodey\" Rhodes",
+      "Sam Wilson",
+      "Happy Hogan",
+      "Nick Fury"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Ant-Man's original identity in the comics?",
+    "choices": [
+      "Scott Lang",
+      "Hank Pym",
+      "Eric O'Grady",
+      "Bruce Banner"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Scarlet Witch's real name?",
+    "choices": [
+      "Pietro Maximoff",
+      "Jean Grey",
+      "Wanda Maximoff",
+      "Natasha Romanoff"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is Scarlet Witch's speedster twin brother?",
+    "choices": [
+      "The Flash",
+      "Speedball",
+      "Northstar",
+      "Quicksilver"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the android who loves Scarlet Witch?",
+    "choices": [
+      "Vision",
+      "Ultron",
+      "Jocasta",
+      "Machine Man"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Ghost Rider's best-known identity?",
+    "choices": [
+      "Danny Ketch",
+      "Johnny Blaze",
+      "Robbie Reyes",
+      "Frank Castle"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Moon Knight's best-known identity?",
+    "choices": [
+      "Steven Grant only",
+      "Jake Lockley only",
+      "Marc Spector",
+      "Matt Murdock"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which half-vampire hunts vampires in Marvel comics?",
+    "choices": [
+      "Morbius",
+      "Dracula",
+      "Moon Knight",
+      "Blade"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain is a \"living vampire\" scientist?",
+    "choices": [
+      "Morbius",
+      "Kraven",
+      "Vulture",
+      "Lizard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the real name of Spider-Man's foe the Lizard?",
+    "choices": [
+      "Otto Octavius",
+      "Curt Connors",
+      "Max Dillon",
+      "Adrian Toomes"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain is a master of illusions with a fishbowl helmet?",
+    "choices": [
+      "Chameleon",
+      "Sandman",
+      "Mysterio",
+      "Jackal"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain can turn into sand?",
+    "choices": [
+      "Shocker",
+      "Rhino",
+      "Electro",
+      "Sandman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain controls electricity?",
+    "choices": [
+      "Electro",
+      "Shocker",
+      "Livewire",
+      "Static"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain flies with mechanical wings and is named after a bird?",
+    "choices": [
+      "Falcon",
+      "Vulture",
+      "Hawk",
+      "Raven"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which crime boss of New York is known as the Kingpin?",
+    "choices": [
+      "Hammerhead",
+      "Tombstone",
+      "Wilson Fisk",
+      "Silvermane"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man love interest was killed by the Green Goblin in a famous 1973 story?",
+    "choices": [
+      "Mary Jane Watson",
+      "Betty Brant",
+      "Liz Allan",
+      "Gwen Stacy"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the cosmic being who eats planets in Marvel comics?",
+    "choices": [
+      "Galactus",
+      "Thanos",
+      "Ego",
+      "Dormammu"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is Galactus's shiny herald who rides a board through space?",
+    "choices": [
+      "Nova",
+      "Silver Surfer",
+      "Quasar",
+      "Captain Marvel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the evil secret organization whose motto is \"Hail...\" its own name?",
+    "choices": [
+      "A.I.M.",
+      "The Hand",
+      "Hydra",
+      "Kree Empire"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What spy agency does Nick Fury lead?",
+    "choices": [
+      "H.Y.D.R.A.",
+      "A.I.M.",
+      "S.W.O.R.D.",
+      "S.H.I.E.L.D."
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Tony Stark's AI assistant in the Iron Man films, named after his butler in the comics?",
+    "choices": [
+      "J.A.R.V.I.S.",
+      "F.R.I.D.A.Y.",
+      "Ultron",
+      "Vision"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Avenger was frozen in ice for decades after World War II?",
+    "choices": [
+      "Thor",
+      "Captain America",
+      "Hulk",
+      "Hawkeye"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men member is a blue, furry genius?",
+    "choices": [
+      "Nightcrawler",
+      "Mystique",
+      "Beast",
+      "Iceman"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men member teleports with a \"bamf\"?",
+    "choices": [
+      "Gambit",
+      "Blink",
+      "Magik",
+      "Nightcrawler"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men member throws charged playing cards?",
+    "choices": [
+      "Gambit",
+      "Cyclops",
+      "Bishop",
+      "Longshot"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men member turns into steel?",
+    "choices": [
+      "Iceman",
+      "Colossus",
+      "Juggernaut",
+      "Cable"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men member can walk through walls?",
+    "choices": [
+      "Jubilee",
+      "Rogue",
+      "Kitty Pryde (Shadowcat)",
+      "Psylocke"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men villain is unstoppable and Professor X's stepbrother?",
+    "choices": [
+      "Sabretooth",
+      "Apocalypse",
+      "Mister Sinister",
+      "Juggernaut"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which giant robots hunt mutants in X-Men comics?",
+    "choices": [
+      "Sentinels",
+      "Ultrons",
+      "Doombots",
+      "Hulkbusters"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which X-Men storyline sees Jean Grey become a cosmic force of destruction?",
+    "choices": [
+      "Days of Future Past",
+      "The Dark Phoenix Saga",
+      "House of M",
+      "Age of Apocalypse"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which ancient mutant villain is named after the end of the world?",
+    "choices": [
+      "Mister Sinister",
+      "Onslaught",
+      "Apocalypse",
+      "Exodus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Batman villain is an eco-terrorist leader of the League of Assassins?",
+    "choices": [
+      "Bane",
+      "Hush",
+      "Black Mask",
+      "Ra's al Ghul"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Ra's al Ghul's healing pool?",
+    "choices": [
+      "Lazarus Pit",
+      "Fountain of Youth",
+      "Spring of Life",
+      "Phoenix Pool"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What was the name of the second Robin, killed by the Joker?",
+    "choices": [
+      "Tim Drake",
+      "Jason Todd",
+      "Damian Wayne",
+      "Dick Grayson"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What heroic name did Dick Grayson take after being Robin?",
+    "choices": [
+      "Red Hood",
+      "Batwing",
+      "Nightwing",
+      "Red Robin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What name did Jason Todd use after returning from the dead?",
+    "choices": [
+      "Nightwing",
+      "Hush",
+      "Azrael",
+      "Red Hood"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Two-Face's real name?",
+    "choices": [
+      "Harvey Dent",
+      "Edward Nygma",
+      "Oswald Cobblepot",
+      "Jonathan Crane"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Riddler's real name?",
+    "choices": [
+      "Harvey Dent",
+      "Edward Nygma",
+      "Oswald Cobblepot",
+      "Victor Fries"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Penguin's real name?",
+    "choices": [
+      "Edward Nygma",
+      "Roman Sionis",
+      "Oswald Cobblepot",
+      "Waylon Jones"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Poison Ivy's real name?",
+    "choices": [
+      "Selina Kyle",
+      "Harleen Quinzel",
+      "Barbara Gordon",
+      "Pamela Isley"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Wayne Enterprises executive supplies Batman's gadgets?",
+    "choices": [
+      "Lucius Fox",
+      "Alfred Pennyworth",
+      "Jim Gordon",
+      "Harvey Bullock"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the evil tyrant ruler of Apokolips in DC comics?",
+    "choices": [
+      "Brainiac",
+      "Darkseid",
+      "Trigon",
+      "Despero"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which green-skinned DC hero is the last son of Mars?",
+    "choices": [
+      "Beast Boy",
+      "Swamp Thing",
+      "Martian Manhunter",
+      "Green Lantern"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the Green Lantern Corps' home planet?",
+    "choices": [
+      "Krypton",
+      "Thanagar",
+      "Rann",
+      "Oa"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Flash's archenemy who is also a speedster in yellow?",
+    "choices": [
+      "Reverse-Flash",
+      "Captain Cold",
+      "Gorilla Grodd",
+      "Captain Boomerang"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which DC team of villains is sent on deadly government missions?",
+    "choices": [
+      "Injustice League",
+      "Suicide Squad",
+      "Legion of Doom",
+      "Secret Six"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who leads the Suicide Squad's government program?",
+    "choices": [
+      "Lois Lane",
+      "Maxwell Lord",
+      "Amanda Waller",
+      "Lex Luthor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which shrinking DC hero is the Atom?",
+    "choices": [
+      "Ted Kord",
+      "Michael Holt",
+      "Ralph Dibny",
+      "Ray Palmer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Greek god is Wonder Woman's father in modern DC comics?",
+    "choices": [
+      "Ares",
+      "Zeus",
+      "Hades",
+      "Apollo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the publisher of Hellboy and \"Sin City\"?",
+    "choices": [
+      "Image Comics",
+      "IDW",
+      "Dark Horse Comics",
+      "Boom! Studios"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which British weekly anthology comic introduced Judge Dredd?",
+    "choices": [
+      "The Beano",
+      "The Dandy",
+      "Eagle",
+      "2000 AD"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "In which British comic does Dennis the Menace (with Gnasher the dog) appear?",
+    "choices": [
+      "The Beano",
+      "The Dandy",
+      "2000 AD",
+      "Viz"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which British comic featured the cowboy Desperate Dan?",
+    "choices": [
+      "The Beano",
+      "The Dandy",
+      "Eagle",
+      "Viz"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which British comic hero is \"Pilot of the Future\"?",
+    "choices": [
+      "Judge Dredd",
+      "Roy of the Rovers",
+      "Dan Dare",
+      "Rogue Trooper"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Belgian comic character is a cowboy who shoots faster than his shadow?",
+    "choices": [
+      "Spirou",
+      "Gaston",
+      "Blueberry",
+      "Lucky Luke"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who created the Smurfs?",
+    "choices": [
+      "Peyo",
+      "Hergé",
+      "Goscinny",
+      "Franquin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who wrote the Asterix stories with artist Albert Uderzo?",
+    "choices": [
+      "Hergé",
+      "René Goscinny",
+      "Peyo",
+      "Jean Giraud"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which magic potion maker gives Asterix his strength?",
+    "choices": [
+      "Obelix",
+      "Vitalstatistix",
+      "Getafix (Panoramix)",
+      "Cacofonix"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Argentine comic strip follows a thoughtful little girl who hates soup?",
+    "choices": [
+      "Lucky Luke",
+      "Condorito",
+      "Patoruzú",
+      "Mafalda"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip by Scott Adams satirizes office life?",
+    "choices": [
+      "Dilbert",
+      "Doonesbury",
+      "Cathy",
+      "Zits"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which political comic strip by Garry Trudeau won a Pulitzer Prize?",
+    "choices": [
+      "Bloom County",
+      "Doonesbury",
+      "Pogo",
+      "Mallard Fillmore"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip followed a penguin named Opus?",
+    "choices": [
+      "Pogo",
+      "The Far Side",
+      "Bloom County",
+      "Shoe"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip about a swamp possum was by Walt Kelly?",
+    "choices": [
+      "Bloom County",
+      "Li'l Abner",
+      "Krazy Kat",
+      "Pogo"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which famous detective comic strip featured a two-way wrist radio?",
+    "choices": [
+      "Dick Tracy",
+      "The Phantom",
+      "Mandrake",
+      "Steve Canyon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which purple-suited jungle hero is \"The Ghost Who Walks\"?",
+    "choices": [
+      "Tarzan",
+      "The Phantom",
+      "Sheena",
+      "Jungle Jim"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip follows a knight in King Arthur's time, drawn by Hal Foster?",
+    "choices": [
+      "Flash Gordon",
+      "Brick Bradford",
+      "Prince Valiant",
+      "Captain Easy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip character is a space hero fighting Ming the Merciless?",
+    "choices": [
+      "Buck Rogers",
+      "Dan Dare",
+      "Space Ghost",
+      "Flash Gordon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which friendly ghost first appeared in Harvey Comics?",
+    "choices": [
+      "Casper",
+      "Slimer",
+      "Boo",
+      "Spooky"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Image comic series by Robert Kirkman features Mark Grayson?",
+    "choices": [
+      "Saga",
+      "Invincible",
+      "Spawn",
+      "Savage Dragon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Brian K. Vaughan space-opera comic follows a family on the run?",
+    "choices": [
+      "Paper Girls",
+      "Y: The Last Man",
+      "Saga",
+      "Descender"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic series by Brian K. Vaughan imagines a world where every male mammal but one dies?",
+    "choices": [
+      "Saga",
+      "Paper Girls",
+      "Ex Machina",
+      "Y: The Last Man"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Garth Ennis comic about \"supes\" became an Amazon TV hit?",
+    "choices": [
+      "The Boys",
+      "Preacher",
+      "Invincible",
+      "Kick-Ass"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Mark Millar comic follows a teenager who becomes a real-life costumed hero?",
+    "choices": [
+      "Wanted",
+      "Kick-Ass",
+      "Kingsman",
+      "Nemesis"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Mark Millar comic became the \"Kingsman\" movies?",
+    "choices": [
+      "Wanted",
+      "Kick-Ass",
+      "The Secret Service",
+      "Old Man Logan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Jeff Smith comic follows three cartoon cousins from Boneville?",
+    "choices": [
+      "Amulet",
+      "Usagi Yojimbo",
+      "Cerebus",
+      "Bone"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic series follows a samurai rabbit?",
+    "choices": [
+      "Usagi Yojimbo",
+      "Bone",
+      "Cerebus",
+      "Mouse Guard"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which classic comic sound effect usually accompanies a punch in the 1960s Batman show?",
+    "choices": [
+      "ZAP only",
+      "POW!",
+      "BOOM only",
+      "SPLASH"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic is considered the first \"graphic novel\" to use the term on its cover, by Will Eisner in 1978?",
+    "choices": [
+      "Maus",
+      "The Spirit",
+      "A Contract with God",
+      "Sin City"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which writer created the Marvel character Wolverine with artists John Romita Sr. and Herb Trimpe?",
+    "choices": [
+      "Chris Claremont",
+      "Stan Lee",
+      "Mark Waid",
+      "Len Wein"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which writer's long run on Uncanny X-Men (1975-1991) defined the team?",
+    "choices": [
+      "Chris Claremont",
+      "Stan Lee",
+      "Grant Morrison",
+      "John Byrne"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "In which comic did Wolverine first appear in 1974?",
+    "choices": [
+      "X-Men #1",
+      "The Incredible Hulk #180-181",
+      "Giant-Size X-Men #1",
+      "Marvel Comics Presents #1"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which artist co-created the Fantastic Four, Hulk and X-Men with Stan Lee?",
+    "choices": [
+      "Steve Ditko",
+      "John Buscema",
+      "Jack Kirby",
+      "Don Heck"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What was Jack Kirby's famous nickname?",
+    "choices": [
+      "\"The Man\"",
+      "\"Sparky\"",
+      "\"Jolly Jack\"",
+      "\"The King\""
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What was Stan Lee's famous catchphrase?",
+    "choices": [
+      "\"Excelsior!\"",
+      "\"Nuff said!\" only",
+      "\"Up, up and away!\"",
+      "\"Avengers assemble!\""
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What was Stan Lee's birth name?",
+    "choices": [
+      "Stanley Leeman",
+      "Stanley Lieber",
+      "Stanley Kirby",
+      "Stanford Lee"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which artist created the Joker's look, by some accounts, along with Bill Finger and Bob Kane?",
+    "choices": [
+      "Steve Ditko",
+      "Neal Adams",
+      "Jim Lee",
+      "Jerry Robinson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What 1940 comic introduced Robin?",
+    "choices": [
+      "Detective Comics #38",
+      "Batman #1",
+      "Detective Comics #27",
+      "World's Finest #1"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What was the name of Marvel's 1984-85 crossover where heroes and villains fight on Battleworld?",
+    "choices": [
+      "Civil War",
+      "Secret Wars",
+      "Infinity War",
+      "House of M"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which DC 1985 event merged the multiverse and killed the Silver Age Flash?",
+    "choices": [
+      "Infinite Crisis",
+      "Final Crisis",
+      "Crisis on Infinite Earths",
+      "Flashpoint"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which 2006 Marvel crossover split heroes over a Superhuman Registration Act?",
+    "choices": [
+      "Secret Invasion",
+      "Siege",
+      "Fear Itself",
+      "Civil War"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which 1991 comic event saw Thanos wipe out half the universe with a snap?",
+    "choices": [
+      "The Infinity Gauntlet",
+      "Infinity War",
+      "Infinity",
+      "The Thanos Quest"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Batman story arc by Jeph Loeb features the \"Holiday\" killer?",
+    "choices": [
+      "Hush",
+      "The Long Halloween",
+      "Year One",
+      "Dark Victory"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Who drew \"Batman: Year One\" with Frank Miller writing?",
+    "choices": [
+      "Jim Lee",
+      "Neal Adams",
+      "David Mazzucchelli",
+      "Tim Sale"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which artist drew \"Watchmen\"?",
+    "choices": [
+      "Brian Bolland",
+      "Kevin O'Neill",
+      "Eddie Campbell",
+      "Dave Gibbons"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which artist drew \"The Killing Joke\"?",
+    "choices": [
+      "Brian Bolland",
+      "Dave Gibbons",
+      "Jim Lee",
+      "Alex Ross"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which painter-artist created \"Kingdom Come\" and \"Marvels\"?",
+    "choices": [
+      "Bill Sienkiewicz",
+      "Alex Ross",
+      "Dave McKean",
+      "J. H. Williams III"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Marvel series showed classic events through the eyes of photographer Phil Sheldon?",
+    "choices": [
+      "Kingdom Come",
+      "Earth X",
+      "Marvels",
+      "Astro City"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which DC/Vertigo series stars the chain-smoking occult detective John Constantine?",
+    "choices": [
+      "The Sandman",
+      "Swamp Thing",
+      "Lucifer",
+      "Hellblazer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which writer revived Swamp Thing in the 1980s and introduced John Constantine?",
+    "choices": [
+      "Alan Moore",
+      "Neil Gaiman",
+      "Grant Morrison",
+      "Jamie Delano"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the Sandman's real name in Neil Gaiman's series?",
+    "choices": [
+      "Death",
+      "Dream (Morpheus)",
+      "Desire",
+      "Destiny"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "In \"The Sandman,\" what is the name of the cheerful older sister of Dream?",
+    "choices": [
+      "Delirium",
+      "Despair",
+      "Death",
+      "Destiny"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Image series by Erik Larsen stars a green-skinned police officer with a fin?",
+    "choices": [
+      "Spawn",
+      "WildC.A.T.s",
+      "Witchblade",
+      "Savage Dragon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which artist co-founded Image Comics and drew \"WildC.A.T.s\"?",
+    "choices": [
+      "Jim Lee",
+      "Todd McFarlane",
+      "Rob Liefeld",
+      "Marc Silvestri"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which artist co-created Deadpool with writer Fabian Nicieza?",
+    "choices": [
+      "Todd McFarlane",
+      "Rob Liefeld",
+      "Jim Lee",
+      "Joe Madureira"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "In which comic did Deadpool first appear in 1991?",
+    "choices": [
+      "X-Force #1",
+      "Deadpool #1",
+      "The New Mutants #98",
+      "Cable #1"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Belgian cartoonist drew \"Gaston Lagaffe\" and long ran \"Spirou\"?",
+    "choices": [
+      "Hergé",
+      "Peyo",
+      "Morris",
+      "André Franquin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Who drew the Lucky Luke comics?",
+    "choices": [
+      "Morris",
+      "Hergé",
+      "Peyo",
+      "Franquin"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which French artist known as Moebius drew the Western comic \"Blueberry\"?",
+    "choices": [
+      "Enki Bilal",
+      "Jean Giraud",
+      "Philippe Druillet",
+      "Jacques Tardi"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of the Moulinsart estate in English Tintin books?",
+    "choices": [
+      "Haddock Manor",
+      "Baskerville Hall",
+      "Marlinspike Hall",
+      "Moulin Rouge"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which detective twins appear in Tintin?",
+    "choices": [
+      "Dupont and Dupond only",
+      "Holmes and Watson",
+      "Hardy and Laurel",
+      "Thomson and Thompson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic magazine's name is also the name of its long-running hero, a bellhop?",
+    "choices": [
+      "Spirou",
+      "Tintin",
+      "Pilote",
+      "Fluide Glacial"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which 1895 comic strip character is often called the first comic strip star?",
+    "choices": [
+      "Little Nemo",
+      "The Yellow Kid",
+      "Buster Brown",
+      "Happy Hooligan"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic strip by Winsor McCay followed a boy's dreams?",
+    "choices": [
+      "Krazy Kat",
+      "The Yellow Kid",
+      "Little Nemo in Slumberland",
+      "Gasoline Alley"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic strip by George Herriman featured a cat, a mouse and a brick?",
+    "choices": [
+      "Pogo",
+      "Mutt and Jeff",
+      "Bringing Up Father",
+      "Krazy Kat"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic strip is famous for its characters aging in real time since 1918?",
+    "choices": [
+      "Gasoline Alley",
+      "Blondie",
+      "For Better or For Worse",
+      "Peanuts"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is Calvin's two-member club called in \"Calvin and Hobbes\"?",
+    "choices": [
+      "S.M.A.R.T.",
+      "G.R.O.S.S.",
+      "T.I.G.E.R.",
+      "C.L.U.B."
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of Charlie Brown's little sister in \"Peanuts\"?",
+    "choices": [
+      "Lucy",
+      "Marcie",
+      "Sally",
+      "Frieda"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What does Peppermint Patty's friend Marcie call her?",
+    "choices": [
+      "\"Chuck\"",
+      "\"Patty\"",
+      "\"Boss\"",
+      "\"Sir\""
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What does Peppermint Patty call Charlie Brown?",
+    "choices": [
+      "\"Chuck\"",
+      "\"Sir\"",
+      "\"Charlie\"",
+      "\"Brownie\""
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Snoopy's alter ego who fights the Red Baron?",
+    "choices": [
+      "Joe Cool",
+      "The World War I Flying Ace",
+      "The Masked Marvel",
+      "Captain Snoopy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of Snoopy's brother who lives in the desert?",
+    "choices": [
+      "Olaf",
+      "Andy",
+      "Spike",
+      "Marbles"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which famous \"Peanuts\" special first aired in 1965?",
+    "choices": [
+      "It's the Great Pumpkin, Charlie Brown",
+      "A Charlie Brown Thanksgiving",
+      "Snoopy Come Home",
+      "A Charlie Brown Christmas"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "In \"Peanuts,\" who waits all Halloween night for the Great Pumpkin?",
+    "choices": [
+      "Linus",
+      "Charlie Brown",
+      "Sally",
+      "Schroeder"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which kitten does Garfield constantly try to mail to Abu Dhabi?",
+    "choices": [
+      "Arlene",
+      "Nermal",
+      "Pooky",
+      "Odie"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is Garfield's teddy bear called?",
+    "choices": [
+      "Nermal",
+      "Arlene",
+      "Pooky",
+      "Binky"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic strip by Lynn Johnston followed the Patterson family?",
+    "choices": [
+      "Baby Blues",
+      "Zits",
+      "Family Circus",
+      "For Better or For Worse"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic strip by Bil Keane uses a single round panel and a dotted-line path?",
+    "choices": [
+      "The Family Circus",
+      "Ziggy",
+      "Marmaduke",
+      "Herman"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip stars a giant Great Dane?",
+    "choices": [
+      "Fred Basset",
+      "Marmaduke",
+      "Odie",
+      "Snoopy"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which superhero shoots webs?",
+    "choices": [
+      "Batman",
+      "Black Panther",
+      "Spider-Man",
+      "Ant-Man"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which hero uses a magic lasso of truth?",
+    "choices": [
+      "Supergirl",
+      "Wonder Woman",
+      "Catwoman",
+      "Black Canary"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which hero is the fastest man alive in DC Comics?",
+    "choices": [
+      "Quicksilver",
+      "Superman",
+      "Kid Flash",
+      "The Flash"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which hero uses a bow and arrows in the Avengers?",
+    "choices": [
+      "Green Arrow",
+      "Hawkeye",
+      "Black Widow",
+      "Falcon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which hero has metal claws that come out of his hands?",
+    "choices": [
+      "Sabretooth",
+      "Deadpool",
+      "Wolverine",
+      "Black Panther"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which Avenger flies with mechanical wings?",
+    "choices": [
+      "Iron Man",
+      "Vision",
+      "Hawkeye",
+      "Falcon"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Who is Batman's young sidekick?",
+    "choices": [
+      "Robin",
+      "Bucky",
+      "Kid Flash",
+      "Speedy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What city does Spider-Man live in?",
+    "choices": [
+      "Gotham City",
+      "New York City",
+      "Metropolis",
+      "Chicago"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What is Thor's home world?",
+    "choices": [
+      "Asgard",
+      "Krypton",
+      "Wakanda",
+      "Xandar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which superhero team includes Batman, Superman and Wonder Woman?",
+    "choices": [
+      "Avengers",
+      "Teen Titans",
+      "Suicide Squad",
+      "Justice League"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which company publishes Superman?",
+    "choices": [
+      "DC Comics",
+      "Marvel Comics",
+      "Image Comics",
+      "Dark Horse"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "Which company publishes Spider-Man?",
+    "choices": [
+      "DC Comics",
+      "Marvel Comics",
+      "Image Comics",
+      "Archie Comics"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "easy",
+    "prompt": "What do you call the pictures in a row that tell a story in a comic strip?",
+    "choices": [
+      "Pages",
+      "Frames",
+      "Panels",
+      "Boxes"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Fantastic Four's Mr. Fantastic's real name?",
+    "choices": [
+      "Ben Grimm",
+      "Johnny Storm",
+      "Reed Richards",
+      "Victor von Doom"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Thing's real name?",
+    "choices": [
+      "Reed Richards",
+      "Johnny Storm",
+      "Bruce Banner",
+      "Ben Grimm"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Invisible Woman's real name?",
+    "choices": [
+      "Sue Storm",
+      "Jean Grey",
+      "Janet van Dyne",
+      "Wanda Maximoff"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Human Torch's real name?",
+    "choices": [
+      "Reed Richards",
+      "Johnny Storm",
+      "Ben Grimm",
+      "Franklin Richards"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Doctor Strange's first name?",
+    "choices": [
+      "Steven",
+      "Simon",
+      "Stephen",
+      "Samuel"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Black Widow's real name?",
+    "choices": [
+      "Yelena Belova",
+      "Carol Danvers",
+      "Maria Hill",
+      "Natasha Romanoff"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Storm's real name?",
+    "choices": [
+      "Ororo Munroe",
+      "Jean Grey",
+      "Rogue",
+      "Monica Rambeau"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Cyclops's real name?",
+    "choices": [
+      "Alex Summers",
+      "Scott Summers",
+      "Hank McCoy",
+      "Bobby Drake"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Jean Grey's powerful cosmic alter ego called?",
+    "choices": [
+      "Dark Star",
+      "White Queen",
+      "Phoenix",
+      "Firestar"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Iceman's real name?",
+    "choices": [
+      "Hank McCoy",
+      "Warren Worthington",
+      "Kurt Wagner",
+      "Bobby Drake"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Beast's real name?",
+    "choices": [
+      "Hank McCoy",
+      "Bobby Drake",
+      "Logan",
+      "Kurt Wagner"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Nightcrawler's power?",
+    "choices": [
+      "Invisibility",
+      "Teleportation",
+      "Super speed",
+      "Mind reading"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Rogue's power?",
+    "choices": [
+      "Controlling weather",
+      "Teleporting",
+      "Absorbing others' powers by touch",
+      "Shape-shifting"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of the X-Men's training room?",
+    "choices": [
+      "The Batcave",
+      "The War Room",
+      "The Pit",
+      "The Danger Room"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the X-Men's jet called?",
+    "choices": [
+      "The Blackbird",
+      "The Quinjet",
+      "The Bat-Wing",
+      "The Milano"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the Avengers' jet called?",
+    "choices": [
+      "Blackbird",
+      "Quinjet",
+      "Helicarrier",
+      "Javelin"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is S.H.I.E.L.D.'s flying aircraft carrier called?",
+    "choices": [
+      "Quinjet",
+      "Watchtower",
+      "Helicarrier",
+      "Starjammer"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is the Flash's best-known alter ego?",
+    "choices": [
+      "Wally West",
+      "Jay Garrick",
+      "Bart Allen",
+      "Barry Allen"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Cyborg's real name?",
+    "choices": [
+      "Victor Stone",
+      "Garfield Logan",
+      "Dick Grayson",
+      "John Stewart"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Beast Boy's real name?",
+    "choices": [
+      "Victor Stone",
+      "Garfield Logan",
+      "Wally West",
+      "Roy Harper"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Supergirl's Kryptonian name?",
+    "choices": [
+      "Kal-El",
+      "Zor-El",
+      "Kara Zor-El",
+      "Lara Lor-Van"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Kryptonian military leader was exiled to the Phantom Zone?",
+    "choices": [
+      "General Zod",
+      "Brainiac",
+      "Doomsday",
+      "Darkseid"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Wonder Woman's home island?",
+    "choices": [
+      "Atlantis",
+      "Themyscira",
+      "Paradise Bay",
+      "Krakoa"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is the name of Aquaman's undersea kingdom?",
+    "choices": [
+      "Themyscira",
+      "Lemuria",
+      "Atlantis",
+      "Wakanda"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Batman villain is a scientist who uses ice to keep his wife alive?",
+    "choices": [
+      "Killer Frost",
+      "Mr. Freeze",
+      "Captain Cold",
+      "Iceberg"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What is Deathstroke's real name?",
+    "choices": [
+      "Floyd Lawton",
+      "Wade Wilson",
+      "Jason Todd",
+      "Slade Wilson"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which DC villain is a sharpshooter who never misses?",
+    "choices": [
+      "Deadshot",
+      "Bullseye",
+      "Deathstroke",
+      "Hawkeye"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Marvel villain is a sharpshooter who never misses?",
+    "choices": [
+      "Deadshot",
+      "Bullseye",
+      "Crossbones",
+      "Taskmaster"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which villain is Venom's human host in the classic comics?",
+    "choices": [
+      "Cletus Kasady",
+      "Harry Osborn",
+      "Eddie Brock",
+      "Flash Thompson"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which symbiote villain is bonded to Cletus Kasady?",
+    "choices": [
+      "Venom",
+      "Toxin",
+      "Riot",
+      "Carnage"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Spider-Man villain is a rhino-suited thug?",
+    "choices": [
+      "Rhino",
+      "Scorpion",
+      "Vulture",
+      "Shocker"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is Peter Parker's elderly aunt?",
+    "choices": [
+      "Aunt Harriet",
+      "Aunt Polly",
+      "Aunt May",
+      "Aunt Ruth"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "What phrase did Uncle Ben teach Peter Parker?",
+    "choices": [
+      "\"Never give up\"",
+      "\"Heroes are made\"",
+      "\"Always do good\"",
+      "\"With great power comes great responsibility\""
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Avenger is an android with a gem in his forehead?",
+    "choices": [
+      "Vision",
+      "Ultron",
+      "Jocasta",
+      "Machine Man"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which robot villain was created by Hank Pym (or Tony Stark in the films)?",
+    "choices": [
+      "Vision",
+      "Ultron",
+      "Sentinel",
+      "Arnim Zola"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is the leader of the Guardians of the Galaxy?",
+    "choices": [
+      "Gamora",
+      "Rocket",
+      "Star-Lord",
+      "Drax"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Marvel hero is blind but has heightened senses?",
+    "choices": [
+      "Daredevil",
+      "Iron Fist",
+      "Moon Knight",
+      "Echo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Marvel hero is a vampire hunter who is half vampire?",
+    "choices": [
+      "Morbius",
+      "Blade",
+      "Moon Knight",
+      "Ghost Rider"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Marvel hero has a flaming skull?",
+    "choices": [
+      "Human Torch",
+      "Firestar",
+      "Ghost Rider",
+      "Firebrand"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which Image Comics series follows Rick Grimes in a zombie apocalypse?",
+    "choices": [
+      "Invincible",
+      "Saga",
+      "Spawn",
+      "The Walking Dead"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which ninja turtle uses two katanas?",
+    "choices": [
+      "Raphael",
+      "Donatello",
+      "Leonardo",
+      "Michelangelo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which ninja turtle uses a bo staff?",
+    "choices": [
+      "Leonardo",
+      "Michelangelo",
+      "Raphael",
+      "Donatello"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Who is the Ninja Turtles' main enemy?",
+    "choices": [
+      "Splinter",
+      "Shredder",
+      "Bebop",
+      "Baxter Stockman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "medium",
+    "prompt": "Which comic strip character is a bossy girl who charges 5 cents for advice?",
+    "choices": [
+      "Peppermint Patty",
+      "Sally Brown",
+      "Lucy van Pelt",
+      "Marcie"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "In which comic did Wolverine first appear?",
+    "choices": [
+      "X-Men #1",
+      "The Incredible Hulk #181",
+      "Giant-Size X-Men #1",
+      "Marvel Comics Presents #1"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which comic introduced the Punisher in 1974?",
+    "choices": [
+      "Daredevil #183",
+      "Marvel Preview #2",
+      "The Amazing Spider-Man #129",
+      "The Punisher #1"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Who was the third Robin, known for detective skills?",
+    "choices": [
+      "Jason Todd",
+      "Damian Wayne",
+      "Carrie Kelley",
+      "Tim Drake"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Who is the Batman of the future in \"Batman Beyond\"?",
+    "choices": [
+      "Dick Grayson",
+      "Terry McGinnis",
+      "Damian Wayne",
+      "Tim Drake"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of Superman's adoptive father?",
+    "choices": [
+      "Jor-El",
+      "Perry White",
+      "Jonathan Kent",
+      "Ben Kent"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of Superman's Kryptonian father?",
+    "choices": [
+      "Zor-El",
+      "Kal-El",
+      "Jax-Ur",
+      "Jor-El"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of Darkseid's planet?",
+    "choices": [
+      "Apokolips",
+      "New Genesis",
+      "Krypton",
+      "Thanagar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the formula Darkseid seeks to control all life?",
+    "choices": [
+      "The Infinity Formula",
+      "The Anti-Life Equation",
+      "The Omega Code",
+      "The Life Matrix"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Green Lantern is an architect from Detroit?",
+    "choices": [
+      "Hal Jordan",
+      "Guy Gardner",
+      "John Stewart",
+      "Kyle Rayner"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Green Lantern was an artist who replaced Hal Jordan in 1994?",
+    "choices": [
+      "John Stewart",
+      "Guy Gardner",
+      "Alan Scott",
+      "Kyle Rayner"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "What is the name of the Lantern Corps powered by rage?",
+    "choices": [
+      "Sinestro Corps",
+      "Red Lanterns",
+      "Black Lanterns",
+      "Orange Lanterns"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Marvel event had Scarlet Witch say \"No more mutants\"?",
+    "choices": [
+      "Avengers vs. X-Men",
+      "Civil War",
+      "Secret Wars",
+      "House of M"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which shape-shifting alien race invaded in Marvel's \"Secret Invasion\"?",
+    "choices": [
+      "Skrulls",
+      "Kree",
+      "Chitauri",
+      "Brood"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which alien race created Captain Marvel (Mar-Vell) in Marvel?",
+    "choices": [
+      "Skrulls",
+      "Kree",
+      "Shi'ar",
+      "Badoon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which living island is a mutant nation in recent X-Men comics?",
+    "choices": [
+      "Genosha",
+      "Utopia",
+      "Krakoa",
+      "Madripoor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Belgian comic hero has a dog named Snowy?",
+    "choices": [
+      "Spirou",
+      "Lucky Luke",
+      "Gaston",
+      "Tintin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  },
+  {
+    "category": "Comics",
+    "difficulty": "hard",
+    "prompt": "Which Marvel hero says \"Sweet Christmas!\"?",
+    "choices": [
+      "Iron Fist",
+      "Falcon",
+      "Luke Cage",
+      "Blade"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": false
+  }
 ]
