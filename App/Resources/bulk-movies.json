@@ -1,0 +1,2606 @@
+[
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of Han Solo's ship in \"Star Wars\"?",
+    "choices": [
+      "X-Wing",
+      "Star Destroyer",
+      "Millennium Falcon",
+      "Slave I"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which tall, furry \"Star Wars\" character is Han Solo's co-pilot?",
+    "choices": [
+      "Yoda",
+      "Jabba",
+      "Lando",
+      "Chewbacca"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which small green Jedi Master trains Luke in \"The Empire Strikes Back\"?",
+    "choices": [
+      "Yoda",
+      "Obi-Wan",
+      "Mace Windu",
+      "Qui-Gon"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of the golden protocol droid in \"Star Wars\"?",
+    "choices": [
+      "R2-D2",
+      "BB-8",
+      "C-3PO",
+      "K-2SO"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which princess is Luke's twin sister in \"Star Wars\"?",
+    "choices": [
+      "Padmé",
+      "Rey",
+      "Jyn",
+      "Leia"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What giant space station can destroy planets in \"Star Wars\"?",
+    "choices": [
+      "The Death Star",
+      "The Starkiller",
+      "The Executor",
+      "The Ghost"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Jurassic Park\", what kind of park is it?",
+    "choices": [
+      "A safari park",
+      "A dinosaur theme park",
+      "A water park",
+      "A robot zoo"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What kind of animal is the villain in \"Jaws\"?",
+    "choices": [
+      "A killer whale",
+      "A giant squid",
+      "A crocodile",
+      "A great white shark"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What does E.T. want to do in the movie?",
+    "choices": [
+      "Find treasure",
+      "Phone home",
+      "Become human",
+      "Destroy Earth"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of Dorothy's dog in \"The Wizard of Oz\"?",
+    "choices": [
+      "Rex",
+      "Toto",
+      "Spot",
+      "Benji"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Titanic\" (1997), which actor plays Jack?",
+    "choices": [
+      "Brad Pitt",
+      "Matt Damon",
+      "Leonardo DiCaprio",
+      "Johnny Depp"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What does the ship hit in \"Titanic\"?",
+    "choices": [
+      "Another ship",
+      "A reef",
+      "A whale",
+      "An iceberg"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Home Alone\", where do Kevin's family fly without him?",
+    "choices": [
+      "Paris",
+      "London",
+      "Miami",
+      "Rome"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features a young wizard who attends Hogwarts?",
+    "choices": [
+      "The Hobbit",
+      "Percy Jackson",
+      "Harry Potter and the Sorcerer's Stone",
+      "The Chronicles of Narnia"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actress played Hermione Granger in the \"Harry Potter\" films?",
+    "choices": [
+      "Emma Watson",
+      "Emma Stone",
+      "Bonnie Wright",
+      "Evanna Lynch"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "What is the name of Jack Sparrow's ship?",
+    "choices": [
+      "The Flying Dutchman",
+      "The Queen Anne's Revenge",
+      "The Black Pearl",
+      "The Interceptor"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Iron Man in the Marvel films?",
+    "choices": [
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Robert Downey Jr.",
+      "Mark Ruffalo"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Thor in the Marvel films?",
+    "choices": [
+      "Chris Pratt",
+      "Chris Evans",
+      "Tom Hiddleston",
+      "Chris Hemsworth"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Captain America in the Marvel films?",
+    "choices": [
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Chris Pratt",
+      "Sebastian Stan"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features a giant ape climbing the Empire State Building?",
+    "choices": [
+      "Godzilla",
+      "Mighty Joe Young",
+      "King Kong",
+      "Rampage"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which giant monster attacks Tokyo in many Japanese films?",
+    "choices": [
+      "King Kong",
+      "Mothra",
+      "Rodan",
+      "Godzilla"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features the line \"I'll be back\"?",
+    "choices": [
+      "The Terminator",
+      "RoboCop",
+      "Predator",
+      "Total Recall"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played the Terminator?",
+    "choices": [
+      "Sylvester Stallone",
+      "Arnold Schwarzenegger",
+      "Dolph Lundgren",
+      "Jean-Claude Van Damme"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which boxer did Sylvester Stallone play in a famous film series?",
+    "choices": [
+      "Apollo Creed",
+      "Ivan Drago",
+      "Rocky Balboa",
+      "Clubber Lang"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Rocky\", what landmark's steps does Rocky run up?",
+    "choices": [
+      "Lincoln Memorial",
+      "Capitol Building",
+      "Empire State Building",
+      "Philadelphia Museum of Art"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Forrest Gump?",
+    "choices": [
+      "Tom Cruise",
+      "Tom Hanks",
+      "Kevin Costner",
+      "Robin Williams"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Ghostbusters\", who are you supposed to call?",
+    "choices": [
+      "The police",
+      "Your mom",
+      "Ghostbusters",
+      "The Men in Black"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Neo in \"The Matrix\"?",
+    "choices": [
+      "Tom Cruise",
+      "Will Smith",
+      "Keanu Reeves",
+      "Brad Pitt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Men in Black\", what do the agents use to erase memories?",
+    "choices": [
+      "The memory gun",
+      "The flasher",
+      "The blinker",
+      "The neuralyzer"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor stars with Tommy Lee Jones in \"Men in Black\"?",
+    "choices": [
+      "Will Smith",
+      "Martin Lawrence",
+      "Chris Rock",
+      "Eddie Murphy"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features a man shrinking his kids by accident?",
+    "choices": [
+      "Ant-Man",
+      "Honey, I Shrunk the Kids",
+      "Innerspace",
+      "Downsizing"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features a family of superheroes called the Parrs?",
+    "choices": [
+      "Sky High",
+      "Megamind",
+      "The Incredibles",
+      "Big Hero 6"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie series stars Vin Diesel and features street racing?",
+    "choices": [
+      "Need for Speed",
+      "Gone in 60 Seconds",
+      "Drive",
+      "The Fast and the Furious"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "How does James Bond like his martini?",
+    "choices": [
+      "Stirred, not shaken",
+      "Shaken, not stirred",
+      "On the rocks",
+      "With a twist"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played James Bond in \"Casino Royale\" (2006)?",
+    "choices": [
+      "Pierce Brosnan",
+      "Sean Connery",
+      "Daniel Craig",
+      "Roger Moore"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"The Sound of Music\", how many von Trapp children are there?",
+    "choices": [
+      "Five",
+      "Seven",
+      "Six",
+      "Eight"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie musical features the song \"Do-Re-Mi\"?",
+    "choices": [
+      "Mary Poppins",
+      "The King and I",
+      "The Sound of Music",
+      "Oliver!"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which magical nanny flies with an umbrella?",
+    "choices": [
+      "Nanny McPhee",
+      "Mrs. Doubtfire",
+      "Maria",
+      "Mary Poppins"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which 2009 film is about blue aliens on the moon Pandora?",
+    "choices": [
+      "Avatar",
+      "Dune",
+      "Prometheus",
+      "District 9"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film is the highest-grossing movie of all time (not adjusted for inflation)?",
+    "choices": [
+      "Avengers: Endgame",
+      "Avatar",
+      "Titanic",
+      "Star Wars: The Force Awakens"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Shrek\", which animal is Shrek's talkative sidekick?",
+    "choices": [
+      "A cat",
+      "A dragon",
+      "A horse",
+      "A donkey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film features a talking pig who wants to be a sheepdog?",
+    "choices": [
+      "Babe",
+      "Charlotte's Web",
+      "Gordy",
+      "Arthur Christmas"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which movie features toys that come to life when humans aren't looking?",
+    "choices": [
+      "Small Soldiers",
+      "Night at the Museum",
+      "Toy Story",
+      "The Indian in the Cupboard"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film features museum exhibits that come to life at night?",
+    "choices": [
+      "Jumanji",
+      "Toy Story",
+      "The Mummy",
+      "Night at the Museum"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"Jumanji\", what kind of object sucks the players in?",
+    "choices": [
+      "A board game",
+      "A video game",
+      "A book",
+      "A mirror"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film follows a group of kids hunting for One-Eyed Willy's treasure?",
+    "choices": [
+      "Stand by Me",
+      "The Goonies",
+      "Hook",
+      "The Sandlot"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film features Bill Murray and Dan Aykroyd catching ghosts in New York?",
+    "choices": [
+      "Beetlejuice",
+      "Casper",
+      "Ghostbusters",
+      "The Frighteners"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film's poster shows a boy on a bike flying past the moon?",
+    "choices": [
+      "The Goonies",
+      "Super 8",
+      "Close Encounters of the Third Kind",
+      "E.T. the Extra-Terrestrial"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "In \"The Princess Bride\", what does Westley always say to Buttercup?",
+    "choices": [
+      "As you wish",
+      "I love you",
+      "My lady",
+      "Of course"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film features a family vacation to Walley World?",
+    "choices": [
+      "RV",
+      "National Lampoon's Vacation",
+      "We're the Millers",
+      "The Great Outdoors"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which holiday movie features Buddy, a human raised by elves?",
+    "choices": [
+      "The Santa Clause",
+      "Jingle All the Way",
+      "Elf",
+      "Fred Claus"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which horror film features a killer doll named Chucky?",
+    "choices": [
+      "Annabelle",
+      "Child's Play",
+      "Dead Silence",
+      "Puppet Master"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which horror villain wears a hockey mask?",
+    "choices": [
+      "Michael Myers",
+      "Freddy Krueger",
+      "Jason Voorhees",
+      "Leatherface"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which horror villain has knives on his glove and attacks in dreams?",
+    "choices": [
+      "Jason Voorhees",
+      "Chucky",
+      "Pinhead",
+      "Freddy Krueger"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which horror villain wears a white mask in \"Halloween\"?",
+    "choices": [
+      "Michael Myers",
+      "Jason Voorhees",
+      "Ghostface",
+      "Leatherface"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which horror film series features the Ghostface killer?",
+    "choices": [
+      "Halloween",
+      "Scream",
+      "Saw",
+      "Friday the 13th"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which clown terrorizes kids in the town of Derry?",
+    "choices": [
+      "Art the Clown",
+      "Captain Spaulding",
+      "Pennywise",
+      "Twisty"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has the line \"Here's Johnny!\"?",
+    "choices": [
+      "Psycho",
+      "The Shining",
+      "Carrie",
+      "Misery"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor voiced Darth Vader?",
+    "choices": [
+      "David Prowse",
+      "Hayden Christensen",
+      "James Earl Jones",
+      "Morgan Freeman"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Who played Princess Leia in the original \"Star Wars\"?",
+    "choices": [
+      "Natalie Portman",
+      "Daisy Ridley",
+      "Sigourney Weaver",
+      "Carrie Fisher"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of Luke Skywalker's home planet?",
+    "choices": [
+      "Naboo",
+      "Tatooine",
+      "Hoth",
+      "Endor"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of the ice planet at the start of \"The Empire Strikes Back\"?",
+    "choices": [
+      "Endor",
+      "Dagobah",
+      "Hoth",
+      "Bespin"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What are the furry creatures that help the rebels on Endor?",
+    "choices": [
+      "Wookiees",
+      "Jawas",
+      "Porgs",
+      "Ewoks"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which \"Star Wars\" film introduced Rey and Finn?",
+    "choices": [
+      "The Force Awakens",
+      "Rogue One",
+      "The Last Jedi",
+      "Solo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which actor played Indiana Jones?",
+    "choices": [
+      "Tom Selleck",
+      "Harrison Ford",
+      "Kevin Costner",
+      "Mel Gibson"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What animal is Indiana Jones afraid of?",
+    "choices": [
+      "Spiders",
+      "Rats",
+      "Snakes",
+      "Bats"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "In \"Back to the Future\", what power is needed, measured in \"jigawatts\"?",
+    "choices": [
+      "2.21",
+      "1.21",
+      "3.14",
+      "0.88"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "In \"The Wizard of Oz\" film, which actress played Dorothy?",
+    "choices": [
+      "Shirley Temple",
+      "Julie Andrews",
+      "Judy Garland",
+      "Liza Minnelli"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "In \"Titanic\", what is the name of the blue diamond necklace?",
+    "choices": [
+      "The Star of India",
+      "The Hope Diamond",
+      "The Blue Pearl",
+      "The Heart of the Ocean"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Who directed \"Titanic\" (1997) and \"Avatar\"?",
+    "choices": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Peter Jackson"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Gandalf in \"The Lord of the Rings\" films?",
+    "choices": [
+      "Christopher Lee",
+      "Patrick Stewart",
+      "Michael Gambon",
+      "Ian McKellen"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Frodo in \"The Lord of the Rings\" films?",
+    "choices": [
+      "Elijah Wood",
+      "Sean Astin",
+      "Dominic Monaghan",
+      "Orlando Bloom"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Aragorn in \"The Lord of the Rings\" films?",
+    "choices": [
+      "Orlando Bloom",
+      "Viggo Mortensen",
+      "Sean Bean",
+      "Karl Urban"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actor played Dumbledore in the first two \"Harry Potter\" films?",
+    "choices": [
+      "Michael Gambon",
+      "Ian McKellen",
+      "Richard Harris",
+      "Alan Rickman"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Severus Snape in the \"Harry Potter\" films?",
+    "choices": [
+      "Gary Oldman",
+      "Ralph Fiennes",
+      "Jason Isaacs",
+      "Alan Rickman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Lord Voldemort in the \"Harry Potter\" films?",
+    "choices": [
+      "Ralph Fiennes",
+      "Gary Oldman",
+      "Jason Isaacs",
+      "Alan Rickman"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film was the first in the Marvel Cinematic Universe, in 2008?",
+    "choices": [
+      "The Incredible Hulk",
+      "Iron Man",
+      "Thor",
+      "Captain America: The First Avenger"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which \"Avengers\" film became the highest-grossing film of 2019?",
+    "choices": [
+      "Avengers: Infinity War",
+      "Captain Marvel",
+      "Avengers: Endgame",
+      "Spider-Man: Far From Home"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Black Panther in the 2018 film?",
+    "choices": [
+      "Michael B. Jordan",
+      "Daniel Kaluuya",
+      "Winston Duke",
+      "Chadwick Boseman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played the Joker in \"The Dark Knight\" (2008)?",
+    "choices": [
+      "Heath Ledger",
+      "Jack Nicholson",
+      "Joaquin Phoenix",
+      "Jared Leto"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Who directed \"The Dark Knight\" trilogy?",
+    "choices": [
+      "Zack Snyder",
+      "Christopher Nolan",
+      "Tim Burton",
+      "Matt Reeves"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Christopher Nolan film is about dreams within dreams?",
+    "choices": [
+      "Interstellar",
+      "Memento",
+      "Tenet",
+      "Inception"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What does Cobb use to tell if he's dreaming in \"Inception\"?",
+    "choices": [
+      "A spinning top",
+      "A coin",
+      "A ring",
+      "A watch"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Christopher Nolan film is about astronauts traveling through a wormhole?",
+    "choices": [
+      "Gravity",
+      "Interstellar",
+      "The Martian",
+      "Ad Astra"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor stranded on Mars grows potatoes in \"The Martian\"?",
+    "choices": [
+      "Tom Hanks",
+      "Ryan Gosling",
+      "Matt Damon",
+      "Brad Pitt"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Tom Hanks film has a boy wake up in a grown-up's body?",
+    "choices": [
+      "Big",
+      "Splash",
+      "The Money Pit",
+      "Bachelor Party"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features a man living inside a TV show without knowing it?",
+    "choices": [
+      "Pleasantville",
+      "EDtv",
+      "The Truman Show",
+      "Free Guy"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor stars in \"The Truman Show\"?",
+    "choices": [
+      "Robin Williams",
+      "Adam Sandler",
+      "Ben Stiller",
+      "Jim Carrey"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which comedy stars Jim Carrey as a pet detective?",
+    "choices": [
+      "Ace Ventura: Pet Detective",
+      "The Mask",
+      "Dumb and Dumber",
+      "Liar Liar"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "In \"The Mask\", what object turns Stanley into a cartoonish character?",
+    "choices": [
+      "A magic ring",
+      "A wooden mask",
+      "A hat",
+      "A comic book"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the famous line \"You can't handle the truth!\"?",
+    "choices": [
+      "The Firm",
+      "Jerry Maguire",
+      "A Few Good Men",
+      "Top Gun"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"Show me the money!\"?",
+    "choices": [
+      "Wall Street",
+      "The Wolf of Wall Street",
+      "Moneyball",
+      "Jerry Maguire"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"Frankly, my dear, I don't give a damn\"?",
+    "choices": [
+      "Casablanca",
+      "Gone with the Wind",
+      "Citizen Kane",
+      "The Philadelphia Story"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"I'm gonna make him an offer he can't refuse\"?",
+    "choices": [
+      "Goodfellas",
+      "Scarface",
+      "The Godfather",
+      "The Untouchables"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"You talkin' to me?\"?",
+    "choices": [
+      "Raging Bull",
+      "Goodfellas",
+      "Mean Streets",
+      "Taxi Driver"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has the line \"Why so serious?\"?",
+    "choices": [
+      "Joker",
+      "Batman (1989)",
+      "Suicide Squad",
+      "The Dark Knight"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"Wax on, wax off\"?",
+    "choices": [
+      "The Karate Kid",
+      "Rocky",
+      "Kickboxer",
+      "Bloodsport"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"Hasta la vista, baby\"?",
+    "choices": [
+      "The Terminator",
+      "Terminator 2: Judgment Day",
+      "Predator",
+      "True Lies"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has the line \"Just keep swimming\"?",
+    "choices": [
+      "The Little Mermaid",
+      "Shark Tale",
+      "Finding Nemo",
+      "Moana"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has the line \"There's no place like home\"?",
+    "choices": [
+      "E.T.",
+      "Home Alone",
+      "Coraline",
+      "The Wizard of Oz"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film has the line \"Life finds a way\"?",
+    "choices": [
+      "Jurassic Park",
+      "Interstellar",
+      "Contagion",
+      "Twister"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has the line \"You're gonna need a bigger boat\"?",
+    "choices": [
+      "The Perfect Storm",
+      "Jaws",
+      "Moby Dick",
+      "Deep Blue Sea"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Vito Corleone in \"The Godfather\"?",
+    "choices": [
+      "Al Pacino",
+      "Robert De Niro",
+      "Marlon Brando",
+      "James Caan"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played Michael Corleone in \"The Godfather\"?",
+    "choices": [
+      "Robert De Niro",
+      "Marlon Brando",
+      "John Cazale",
+      "Al Pacino"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film won Best Picture at the 1998 Oscars and tied the record with 11 wins?",
+    "choices": [
+      "Titanic",
+      "Ben-Hur",
+      "The Lord of the Rings: The Return of the King",
+      "Forrest Gump"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film franchise features Dominic Toretto?",
+    "choices": [
+      "Transformers",
+      "Fast & Furious",
+      "xXx",
+      "The Expendables"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film franchise features Autobots and Decepticons?",
+    "choices": [
+      "Pacific Rim",
+      "Real Steel",
+      "Transformers",
+      "G.I. Joe"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What sets John Wick on his path of revenge in the first film?",
+    "choices": [
+      "His dog is killed",
+      "His car is stolen",
+      "His wife is kidnapped",
+      "His house is burned"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Mel Gibson film is about Scottish hero William Wallace?",
+    "choices": [
+      "Rob Roy",
+      "Highlander",
+      "Braveheart",
+      "The Patriot"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Spartan warriors at Thermopylae?",
+    "choices": [
+      "Troy",
+      "Gladiator",
+      "Alexander",
+      "300"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film stars Leonardo DiCaprio surviving a bear attack?",
+    "choices": [
+      "The Revenant",
+      "The Departed",
+      "Blood Diamond",
+      "Shutter Island"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Jack Nicholson in a mental hospital with Nurse Ratched?",
+    "choices": [
+      "Shutter Island",
+      "Girl, Interrupted",
+      "The Shining",
+      "One Flew Over the Cuckoo's Nest"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Anthony Hopkins as Hannibal Lecter?",
+    "choices": [
+      "The Silence of the Lambs",
+      "Se7en",
+      "Zodiac",
+      "Manhunter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Brad Pitt asking \"What's in the box?\"",
+    "choices": [
+      "Fight Club",
+      "Se7en",
+      "Snatch",
+      "Babel"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features a prisoner named Andy Dufresne?",
+    "choices": [
+      "The Green Mile",
+      "Escape from Alcatraz",
+      "Cool Hand Luke",
+      "The Shawshank Redemption"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Stephen King adaptation features John Coffey on death row?",
+    "choices": [
+      "The Green Mile",
+      "The Shawshank Redemption",
+      "Dead Man Walking",
+      "Misery"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor teams with Jim Carrey in \"Dumb and Dumber\"?",
+    "choices": [
+      "Ben Stiller",
+      "Jeff Daniels",
+      "Adam Sandler",
+      "Chris Farley"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which comedy follows a bachelor party gone wrong in Las Vegas?",
+    "choices": [
+      "Old School",
+      "Bridesmaids",
+      "The Hangover",
+      "Superbad"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which 2011 comedy stars Kristen Wiig as a maid of honor?",
+    "choices": [
+      "The Proposal",
+      "27 Dresses",
+      "Bride Wars",
+      "Bridesmaids"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Lindsay Lohan joining \"the Plastics\" at high school?",
+    "choices": [
+      "Mean Girls",
+      "Clueless",
+      "Freaky Friday",
+      "She's All That"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which 1995 film features Cher Horowitz in Beverly Hills?",
+    "choices": [
+      "Mean Girls",
+      "Clueless",
+      "Heathers",
+      "10 Things I Hate About You"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Ferris skipping school in Chicago?",
+    "choices": [
+      "The Breakfast Club",
+      "Sixteen Candles",
+      "Ferris Bueller's Day Off",
+      "Pretty in Pink"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features five teens in Saturday detention?",
+    "choices": [
+      "Ferris Bueller's Day Off",
+      "Dazed and Confused",
+      "Sixteen Candles",
+      "The Breakfast Club"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Reese Witherspoon as a Harvard law student named Elle Woods?",
+    "choices": [
+      "Legally Blonde",
+      "Sweet Home Alabama",
+      "Election",
+      "Cruel Intentions"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film stars Julia Roberts as a Hollywood actress who falls for a London bookseller?",
+    "choices": [
+      "Pretty Woman",
+      "Notting Hill",
+      "Runaway Bride",
+      "My Best Friend's Wedding"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which 1989 film asks whether men and women can just be friends?",
+    "choices": [
+      "Sleepless in Seattle",
+      "You've Got Mail",
+      "The Holiday",
+      "When Harry Met Sally..."
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film has Ryan Gosling and Emma Stone dancing in Los Angeles?",
+    "choices": [
+      "La La Land",
+      "Crazy, Stupid, Love",
+      "Gangster Squad",
+      "Drive"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features drumming student Andrew and a harsh teacher?",
+    "choices": [
+      "La La Land",
+      "Whiplash",
+      "Black Swan",
+      "Sound of Metal"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features Natalie Portman as a ballerina?",
+    "choices": [
+      "The Red Shoes",
+      "Center Stage",
+      "Black Swan",
+      "Suspiria"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Jordan Peele horror film follows a man meeting his girlfriend's family?",
+    "choices": [
+      "Us",
+      "Nope",
+      "Candyman",
+      "Get Out"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which 2019 South Korean film won Best Picture at the Oscars?",
+    "choices": [
+      "Parasite",
+      "Burning",
+      "Oldboy",
+      "The Handmaiden"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Who directed \"Parasite\"?",
+    "choices": [
+      "Park Chan-wook",
+      "Bong Joon-ho",
+      "Lee Chang-dong",
+      "Kim Jee-woon"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film follows a boy growing up, filmed over 12 years?",
+    "choices": [
+      "Moonlight",
+      "Lady Bird",
+      "Boyhood",
+      "The Florida Project"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film won Best Picture in 2017 after a famous envelope mix-up?",
+    "choices": [
+      "La La Land",
+      "Manchester by the Sea",
+      "Hidden Figures",
+      "Moonlight"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film is about the African American women mathematicians at NASA?",
+    "choices": [
+      "Hidden Figures",
+      "The Help",
+      "Selma",
+      "Apollo 13"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "easy",
+    "prompt": "Which film tells the story of Queen and Freddie Mercury?",
+    "choices": [
+      "Rocketman",
+      "Bohemian Rhapsody",
+      "Walk the Line",
+      "Ray"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor won an Oscar for playing Freddie Mercury?",
+    "choices": [
+      "Taron Egerton",
+      "Joaquin Phoenix",
+      "Rami Malek",
+      "Austin Butler"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film is about Elton John's life?",
+    "choices": [
+      "Bohemian Rhapsody",
+      "Elvis",
+      "Yesterday",
+      "Rocketman"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film musical is about P.T. Barnum?",
+    "choices": [
+      "The Greatest Showman",
+      "Moulin Rouge!",
+      "Chicago",
+      "Les Misérables"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "In \"Citizen Kane\", what is \"Rosebud\"?",
+    "choices": [
+      "A woman",
+      "A horse",
+      "A childhood sled",
+      "A rose garden"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which film won the first Academy Award for Best Picture?",
+    "choices": [
+      "Wings",
+      "Sunrise",
+      "The Jazz Singer",
+      "All Quiet on the Western Front"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which three films share the record of 11 Oscar wins?",
+    "choices": [
+      "Gone with the Wind, Ben-Hur and Titanic",
+      "Ben-Hur, Titanic and The Return of the King",
+      "Titanic, West Side Story and Gigi",
+      "The Godfather, Titanic and Ben-Hur"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which silent comedian played the Little Tramp?",
+    "choices": [
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel",
+      "Charlie Chaplin"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which silent film star hung from a clock in \"Safety Last!\"?",
+    "choices": [
+      "Harold Lloyd",
+      "Buster Keaton",
+      "Charlie Chaplin",
+      "Fatty Arbuckle"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which German silent film features the robot Maria?",
+    "choices": [
+      "Nosferatu",
+      "Metropolis",
+      "The Cabinet of Dr. Caligari",
+      "M"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Western was a remake of \"Seven Samurai\"?",
+    "choices": [
+      "The Magnificent Seven",
+      "A Fistful of Dollars",
+      "Rio Bravo",
+      "The Wild Bunch"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "What is the full title of Kubrick's \"Dr. Strangelove\"?",
+    "choices": [
+      "Dr. Strangelove: The War Room",
+      "Dr. Strangelove and the Doomsday Machine",
+      "Dr. Strangelove, or the Cold War",
+      "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Italian film features a father and son searching for a stolen bicycle?",
+    "choices": [
+      "Rome, Open City",
+      "Umberto D.",
+      "Bicycle Thieves",
+      "La Strada"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which French New Wave film by François Truffaut follows a boy named Antoine Doinel?",
+    "choices": [
+      "Breathless",
+      "Jules and Jim",
+      "Day for Night",
+      "The 400 Blows"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Swedish director made \"The Seventh Seal\" with a knight playing chess with Death?",
+    "choices": [
+      "Ingmar Bergman",
+      "Lars von Trier",
+      "Carl Dreyer",
+      "Andrei Tarkovsky"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which 1939 film won Best Picture and was then the highest-grossing film?",
+    "choices": [
+      "The Wizard of Oz",
+      "Gone with the Wind",
+      "Stagecoach",
+      "Mr. Smith Goes to Washington"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actress has won the most acting Oscars, with four?",
+    "choices": [
+      "Meryl Streep",
+      "Frances McDormand",
+      "Katharine Hepburn",
+      "Ingrid Bergman"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actor has won three Best Actor Oscars?",
+    "choices": [
+      "Jack Nicholson",
+      "Tom Hanks",
+      "Marlon Brando",
+      "Daniel Day-Lewis"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actress has the most Oscar nominations?",
+    "choices": [
+      "Meryl Streep",
+      "Katharine Hepburn",
+      "Bette Davis",
+      "Judi Dench"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Who was the first Black woman to win Best Actress at the Oscars?",
+    "choices": [
+      "Whoopi Goldberg",
+      "Halle Berry",
+      "Viola Davis",
+      "Lupita Nyong'o"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Who was the first woman to win the Oscar for Best Director?",
+    "choices": [
+      "Chloé Zhao",
+      "Jane Campion",
+      "Kathryn Bigelow",
+      "Greta Gerwig"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "For which film did Kathryn Bigelow win Best Director?",
+    "choices": [
+      "Zero Dark Thirty",
+      "Point Break",
+      "Detroit",
+      "The Hurt Locker"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film's \"bullet time\" effect became famous in 1999?",
+    "choices": [
+      "Equilibrium",
+      "The Matrix",
+      "Blade",
+      "Fight Club"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which 1993 film was among the first to use CGI for realistic living creatures?",
+    "choices": [
+      "Terminator 2",
+      "The Abyss",
+      "Jurassic Park",
+      "Casper"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actor played the T-1000 in \"Terminator 2\"?",
+    "choices": [
+      "Michael Biehn",
+      "Lance Henriksen",
+      "Kristanna Loken",
+      "Robert Patrick"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which film's alien was designed by H.R. Giger?",
+    "choices": [
+      "Alien",
+      "Predator",
+      "The Thing",
+      "Independence Day"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Who plays Ellen Ripley in \"Alien\"?",
+    "choices": [
+      "Jamie Lee Curtis",
+      "Sigourney Weaver",
+      "Linda Hamilton",
+      "Carrie Fisher"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "In which film does Han Solo first boast that the Falcon made the Kessel Run in less than twelve parsecs?",
+    "choices": [
+      "The Empire Strikes Back",
+      "Solo",
+      "Return of the Jedi",
+      "Star Wars"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of the bounty hunter who captures Han Solo?",
+    "choices": [
+      "Boba Fett",
+      "Jango Fett",
+      "Bossk",
+      "Greedo"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of the gangster who keeps Han Solo frozen in carbonite?",
+    "choices": [
+      "Lando Calrissian",
+      "Jabba the Hutt",
+      "Boba Fett",
+      "Watto"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Indiana Jones film features the Holy Grail?",
+    "choices": [
+      "Raiders of the Lost Ark",
+      "Temple of Doom",
+      "Indiana Jones and the Last Crusade",
+      "Kingdom of the Crystal Skull"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actor plays Indiana Jones's father in \"The Last Crusade\"?",
+    "choices": [
+      "Denholm Elliott",
+      "John Rhys-Davies",
+      "Michael Caine",
+      "Sean Connery"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actor played the first James Bond in the film series?",
+    "choices": [
+      "Sean Connery",
+      "George Lazenby",
+      "Roger Moore",
+      "David Niven"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Bond film features the villain with metal teeth, Jaws?",
+    "choices": [
+      "Goldfinger",
+      "The Spy Who Loved Me",
+      "Thunderball",
+      "Live and Let Die"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Bond villain has a hat with a razor-sharp brim?",
+    "choices": [
+      "Jaws",
+      "Scaramanga",
+      "Oddjob",
+      "Blofeld"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Bond film features a woman covered in gold paint?",
+    "choices": [
+      "GoldenEye",
+      "The Man with the Golden Gun",
+      "Dr. No",
+      "Goldfinger"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "What is the name of Bond's gadget-maker?",
+    "choices": [
+      "Q",
+      "M",
+      "Moneypenny",
+      "Felix Leiter"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "In which fictional country is \"The Grand Budapest Hotel\" set?",
+    "choices": [
+      "Latveria",
+      "Zubrowka",
+      "Freedonia",
+      "Genovia"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Wes Anderson film follows the Tenenbaum family?",
+    "choices": [
+      "Rushmore",
+      "Moonrise Kingdom",
+      "The Royal Tenenbaums",
+      "Bottle Rocket"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which Coen Brothers film features \"The Dude\"?",
+    "choices": [
+      "The Big Lebowski",
+      "Fargo",
+      "Barton Fink",
+      "Burn After Reading"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which actor plays the villain Anton Chigurh in \"No Country for Old Men\"?",
+    "choices": [
+      "Josh Brolin",
+      "Javier Bardem",
+      "Tommy Lee Jones",
+      "Woody Harrelson"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Martin Scorsese film features the line \"Funny how? Funny like a clown?\"?",
+    "choices": [
+      "Casino",
+      "Mean Streets",
+      "Goodfellas",
+      "The Departed"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which Martin Scorsese film won him his only Best Director Oscar?",
+    "choices": [
+      "Goodfellas",
+      "The Aviator",
+      "Hugo",
+      "The Departed"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film features the monolith and \"Thus Spoke Zarathustra\" music?",
+    "choices": [
+      "2001: A Space Odyssey",
+      "Interstellar",
+      "Contact",
+      "Solaris"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which composer scored \"Inception\" and \"The Lion King\" (1994)?",
+    "choices": [
+      "John Williams",
+      "James Horner",
+      "Hans Zimmer",
+      "Alan Silvestri"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which composer wrote the famous music for \"The Good, the Bad and the Ugly\"?",
+    "choices": [
+      "Bernard Herrmann",
+      "Henry Mancini",
+      "Nino Rota",
+      "Ennio Morricone"
+    ],
+    "correctIndex": 3,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which composer wrote the screeching violins for \"Psycho\"'s shower scene?",
+    "choices": [
+      "Bernard Herrmann",
+      "John Williams",
+      "Jerry Goldsmith",
+      "Max Steiner"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which film was wrongly announced as Best Picture in 2017 before \"Moonlight\"?",
+    "choices": [
+      "La La Land",
+      "Hidden Figures",
+      "Arrival",
+      "Manchester by the Sea"
+    ],
+    "correctIndex": 0,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Which actress tripped on the stairs while accepting her 2013 Best Actress Oscar?",
+    "choices": [
+      "Anne Hathaway",
+      "Jennifer Lawrence",
+      "Emma Stone",
+      "Natalie Portman"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "medium",
+    "prompt": "Who hosted the 2014 Oscars, where Bradley Cooper took the famous group selfie?",
+    "choices": [
+      "Seth MacFarlane",
+      "Jimmy Kimmel",
+      "Ellen DeGeneres",
+      "Neil Patrick Harris"
+    ],
+    "correctIndex": 2,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  },
+  {
+    "category": "Movies",
+    "difficulty": "hard",
+    "prompt": "Which 2006 comedy character's catchphrase was \"Very nice!\"?",
+    "choices": [
+      "Ali G",
+      "Borat",
+      "Bruno",
+      "Austin Powers"
+    ],
+    "correctIndex": 1,
+    "source": "Quizio original (AI-drafted, bulk)",
+    "reviewed": true
+  }
+]
