@@ -3,7 +3,15 @@
 Player-facing notes for each TestFlight build. The current build's notes are
 also in `scripts/testflight-notes.txt` (pasted into TestFlight "What to Test").
 
-## Next build
+## Next build: 1.0.2 (15)
+
+QUESTIONS
+- Nearly twice the trivia: over 10,000 questions, with every category filled out, from Space and Food to Comics, Mythology and Words.
+- Hard questions are now hard for the right reasons. About 1,800 obscure stats and dates were retired.
+- Fresh questions for Christmas, New Year, Dream Week, the Big Game, Valentine's Day and Lunar New Year.
+- Fixed a few questions where more than one answer was right.
+
+## Earlier notes (shipped by 1.0.1 (14))
 
 GROUP MATCHES
 - Fixed "Couldn't send your score" in group matches. If you play before it's your turn, your score is saved and joins the group by itself when the turn gets to you.
