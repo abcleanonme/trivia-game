@@ -28277,7 +28277,7 @@
 {
 "category": "Science",
 "difficulty": "medium",
-"prompt": "How many teeth does the average adult mouth have (except for wisdom teeth)?",
+"prompt": "How many teeth are in a full set of adult teeth, including wisdom teeth?",
 "choices": [
 "32",
 "36",
